@@ -1,0 +1,95 @@
+{
+  "_nota": "Orox aparcado (T-364, CEO 2026-12-17). No se lee con use_orox = false. T-145.9 v2 (ajuste a brief T-145.8). Copiar a game/data/orox/chips.json (L-011). Sockets segun T-153 (una sola tabla id->socket en codigo). Modelos de chips: placeholder hasta tenerlos. Acento unico azul #2364FF; ambar solo cinta sin emision.",
+  "version": 2,
+  "install": {
+    "detail_shot_s": 1.2,
+    "click_to_eyes_pattern_s": 0.8,
+    "chapter_card_s": 2.0,
+    "controls_locked_s": 4.0,
+    "skippable_after_s": 1.5
+  },
+  "chips": [
+    {
+      "id": "palm",
+      "order": 1,
+      "name_es": "SONDEO",
+      "chapter_es": "CAPITULO 1: EL SONDEO",
+      "won_in": "minesweeper3d",
+      "socket": "socket_forearm_R",
+      "palm_patch": { "weighted_to": "hand_R", "note": "Parche ovalado en la palma (0,07 x 0,05 m) y ultimos 3 cm de cable, con pesos a la mano; oculto hasta montar." },
+      "look": "Placa plana con cincha en el antebrazo derecho; cable de 5 cm por la muneca hasta un parche ovalado de lona en la palma, donde la tela se abre y asoma una placa gris con una inicial grabada. Cobre solo en la punta del cable y un tornillo.",
+      "ability_id": "pulse_read",
+      "ability_es": "Pulso: apoyar la palma 0,6 s en una superficie con mecanismo detras muestra de 1 a 4 latidos de luz azul en la palma (estado o fase del mecanismo).",
+      "ability": { "hold_s": 0.6, "max_beats": 4, "range_m": 0.4, "cooldown_s": 0.0 },
+      "feedback": {
+        "beat_on_s": 0.2, "beat_off_s": 0.2, "beat_on_emission": [1.0, 1.4], "beat_off_emission": 0.3,
+        "idle_emission": [0.3, 0.5],
+        "fail_blink": { "duration_s": 0.35, "emission_keys": [0.4, 0.9, 0.3, 0.4] }
+      },
+      "applies_to_minesweeper": false,
+      "changes_probe_audio": false
+    },
+    {
+      "id": "reticle",
+      "order": 2,
+      "name_es": "RETICULA",
+      "chapter_es": "CAPITULO 2: LA RETICULA",
+      "won_in": "[DECISION PENDIENTE: puzzle 2]",
+      "socket": "socket_temple_R",
+      "look": "Placa en la sien derecha de la capucha con canon de lente de 8 caras y costura de hilo ceniza. El ojo izquierdo (el defectuoso, D-019) conserva su tic. Al usarla, cambia a un patron de retícula.",
+      "ability_id": "outline_sight",
+      "ability_es": "Ver en frio: mantener el boton marca con contorno azul lo interactuable de la sala.",
+      "ability": { "duration_s": 6.0, "cooldown_s": 12.0, "range_m": 8.0, "controls_locked": false },
+      "applies_to_minesweeper": false
+    },
+    {
+      "id": "capacitor",
+      "order": 3,
+      "name_es": "ACUMULADOR",
+      "chapter_es": "CAPITULO 3: LA CARGA",
+      "won_in": "[DECISION PENDIENTE: puzzle 3]",
+      "socket": "socket_back",
+      "look": "Caja del tamano de una cajetilla atada a la espalda con correas de cinta aislante; etiqueta de inventario medio arrancada y un indicador azul de 3 segmentos (uno por carga, sin parpadeo propio); la cinta ambar no emite.",
+      "ability_id": "spark",
+      "ability_es": "Chispa: activa un circuito apagado a menos de 1,5 m. 3 cargas; se recargan en puntos de enchufe de cada sala.",
+      "ability": { "charges": 3, "range_m": 1.5, "recharge": "plug_points" },
+      "feedback": {
+        "indicator": { "segments": 3, "color": "#2364FF", "full_emission": [1.0, 1.4], "spent_emission": 0.3, "recharge_step_s": 0.4 },
+        "fail_blink": { "duration_s": 0.35, "emission_keys": [0.3, 0.9, 0.3] }
+      },
+      "applies_to_minesweeper": false
+    },
+    {
+      "id": "claw",
+      "order": 4,
+      "name_es": "GARRA",
+      "chapter_es": "CAPITULO 4: EL AGARRE",
+      "won_in": "[DECISION PENDIENTE: puzzle 4]",
+      "socket": "socket_forearm_L",
+      "look": "Antebrazo izquierdo vendado sobre un tubo de metal con dos dedos de gancho que asoman; remiendo de otro negro y un numero de lote pintado.",
+      "ability_id": "ledge_grab",
+      "ability_es": "Agarre: colgarse de bordes de hasta 0,8 m sobre la cabeza y subir.",
+      "ability": { "ledge_max_m": 0.8, "climb_s": 1.0 },
+      "applies_to_minesweeper": false
+    }
+  ],
+  "probe_audio": {
+    "_nota": "T-160. Refleja audio.gd (T-155b, D-018). Es accion base del buscaminas, no depende de ningun chip. Fuente de verdad en codigo: Audio.palm_db / palm_gap_s; aqui solo documentado.",
+    "clips": ["orox_palm_press_01", "orox_palm_pulse_01", "orox_palm_lift_01"],
+    "palm_db": 3.0,
+    "palm_db_max": 3.4,
+    "palm_gap_s": 0.08,
+    "first_pulse_at_s": 0.63,
+    "pulse_step_s": 0.36,
+    "only_pressed_tile": true,
+    "cut_by": ["board_reset", "mine_exploded", "new_sequence"],
+    "proposal_fast_pulses": { "_estado": "PROPUESTA, no implementada", "from_number": 5, "gap_min_s": 0.02, "gap_step_s": 0.015 }
+  },
+  "rules": {
+    "permanent": true,
+    "reward_on_defeat": false,
+    "reward_on_replay": false,
+    "max_chips_v1": 4,
+    "max_per_socket": 1
+  }
+}

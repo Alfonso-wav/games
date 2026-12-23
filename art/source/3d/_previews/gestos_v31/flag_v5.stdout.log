@@ -1,0 +1,43 @@
+00:01.734  blend            | Read blend: "C:\Users\usuario\AppData\Local\Temp\tento_v31_build\flag5\04.blend"
+BlenderMCP addon registered
+FLAG5 START v5 fecha=C:\Users\usuario\AppData\Local\Temp\tento_v31_build\flag5\04.blend argv=['--flag5', '--save']
+FLAG5 DIMS {"axis_rest": [-0.4199, 0.0484, 0.9063], "e0": 0.0, "top0": 0.88, "flag_top": 0.542, "T": 0.77, "total": 1.65, "ext_axis_dev_deg": 0.0, "gd": 0.25}
+FLAG5 REST mast_root (-0.078, 0.423, 0.896) eje (-0.544, -0.069, 0.836) tilt 33.3
+FLAG5 SOLVE it=0 evals=35 cost=0.165 p={"lean": -6.0, "roll": 3.0, "dz": -0.04, "fwd": -0.03, "shx": -0.15, "gd": 0.1, "dy": 0.0} hand_err=0.0000 neck=15.2 knee=7.7/0.0 clear=0.592 H=0.870
+FLAG5 SOLVE it=1 evals=66 cost=0.135 p={"lean": -6.0, "roll": 3.0, "dz": -0.07, "fwd": 0.0, "shx": -0.12, "gd": 0.1, "dy": 0.0} hand_err=0.0000 neck=15.2 knee=52.6/43.4 clear=0.622 H=0.870
+FLAG5 SOLVE it=2 evals=96 cost=0.135 p={"lean": -6.0, "roll": 3.0, "dz": -0.07, "fwd": 0.0, "shx": -0.12, "gd": 0.1, "dy": 0.0} hand_err=0.0000 neck=15.2 knee=52.6/43.4 clear=0.622 H=0.870
+FLAG5 BUILD flag ok
+FLAG5 BUILD unflag ok
+FLAG5 CHECK flag marcas OK {'collar': 2, 'banner': 3, 'plant': 4, 'release': 5}
+FLAG5 CHECK flag frame_range_fps OK (0, 12, 30)
+FLAG5 CHECK flag tronco_max_17 OK {3: 16.6, 4: 15.2, 5: 15.2, 6: 15.3, 7: 15.3, 8: 15.4}
+FLAG5 CHECK flag punta_sobre_cabeza_f4_f8_min_0.40 OK {4: 0.622, 5: 0.622, 6: 0.622, 7: 0.621, 8: 0.619}
+FLAG5 CHECK flag mastil_x_f4 OK -0.56
+FLAG5 CHECK flag mastil_vertical_f4_f8_max_3 OK {4: 1.5, 5: 1.5, 6: 1.5, 7: 1.5, 8: 1.5}
+FLAG5 CHECK flag mastil_no_inclina_hacia_el_cuerpo OK {4: -0.0432, 5: -0.0432, 6: -0.0432, 7: -0.0432, 8: -0.0432}
+FLAG5 CHECK flag base_en_el_suelo_f4 OK 0.0
+FLAG5 CHECK flag base_sobre_suelo_f1_f3_min_0.03 OK {1: 0.69, 2: 0.127, 3: 0.03}
+FLAG5 CHECK flag mano_en_la_cinta_f0_max_25cm_f1_f4_max_1cm OK {0: 0.2044, 1: 0.0, 2: 0.0, 3: 0.001, 4: 0.0}
+FLAG5 CHECK flag mano_lejos_de_la_cinta_f5_f11_min_5cm OK {5: 0.053, 6: 0.172, 7: 0.246, 8: 0.312, 9: 0.308, 10: 0.303, 11: 0.306}
+FLAG5 CHECK flag mastil_no_atraviesa_cabeza_f1_f3_min_0.06 OK {1: 0.184, 2: 0.394, 3: 0.358}
+FLAG5 CHECK flag aire_barra_cuerpo_f4_f8_aprox_min_0.01 OK {4: 0.184, 5: 0.185, 6: 0.187, 7: 0.189, 8: 0.191}
+FLAG5 CHECK flag extension_s_f0_0_f2_1 OK {0: 0.0, 1: 0.58, 2: 1.0, 3: 1.039, 4: 1.0, 5: 1.0, 6: 1.0, 7: 1.0, 8: 1.0, 9: 1.0, 10: 1.0, 11: 1.0, 12: 0.0}
+FLAG5 CHECK flag f12_igual_idle_f0 OK None
+FLAG5 CHECK unflag marcas OK {'grab': 3, 'stow': 13}
+FLAG5 CHECK unflag frame_range_fps OK (0, 15, 30)
+FLAG5 CHECK unflag tronco_max_18_5 OK {1: 17.1, 2: 15.5, 3: 15.2, 4: 15.9, 5: 16.6, 6: 17.3, 7: 18.0, 8: 18.2}
+FLAG5 CHECK unflag mano_en_la_cinta_f3_max_1cm OK 0.0
+FLAG5 CHECK unflag grab_sin_salto_f2_f3_max_5mm OK 0.0
+FLAG5 CHECK unflag mastil_igual_que_plant_de_flag_max_5mm OK 0.0
+FLAG5 CHECK unflag base_arranca_del_suelo_f5 OK 0.089
+FLAG5 CHECK unflag plegado_f8_s0 OK 0.0
+FLAG5 CHECK unflag mastil_reposo_f13 OK 0.0
+FLAG5 CHECK unflag f15_igual_idle_f0 OK None
+Info: Saved as "tento_v31_mast_rig.blend"
+FLAG5 STRIP blender.exe -b "./art/source/3d/characters/tento_v31_mast_rig.blend" --python tools/lib/blender/anim_strips.py -- --src "./art/source/3d/characters/tento_v31_mast_rig.blend" --clip flag --frames 0,1,2,3,4,5,6,8,12 --views lateral,q34,sil,top --out "./art/source/3d/_previews/gestos_v31/flag_v5.png"
+FLAG5 STRIP blender.exe -b "./art/source/3d/characters/tento_v31_mast_rig.blend" --python tools/lib/blender/anim_strips.py -- --src "./art/source/3d/characters/tento_v31_mast_rig.blend" --clip unflag --frames 0,3,5,7,8,10,13,15 --views lateral,q34,sil,top --out "./art/source/3d/_previews/gestos_v31/unflag.png"
+FLAG5 END ok=True code=0 json=./art/source/3d/_previews/gestos_v31/flag_v5_checks.json
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

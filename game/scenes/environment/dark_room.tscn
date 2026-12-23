@@ -1,0 +1,558 @@
+[gd_scene format=3 uid="uid://dsa87vno0sgei"]
+
+[ext_resource type="Script" uid="uid://5oid3w7ri2ap" path="res://scripts/vfx/light_swing.gd" id="1_swing"]
+[ext_resource type="Script" uid="uid://c6srq8440g8d3" path="res://scripts/vfx/light_flicker.gd" id="2_flicker"]
+[ext_resource type="Material" path="res://materials/environment/room_floor.tres" id="3_floor"]
+[ext_resource type="Material" path="res://materials/environment/room_wall.tres" id="4_wall"]
+[ext_resource type="Material" path="res://materials/environment/room_ceiling.tres" id="5_ceil"]
+[ext_resource type="Shader" uid="uid://c5f2mg1u1oai7" path="res://shaders/post/dy_post.gdshader" id="6_post"]
+[ext_resource type="Script" uid="uid://bwajfe51xdy5v" path="res://scripts/vfx/post_fx.gd" id="7_postfx"]
+[ext_resource type="Script" uid="uid://bvccmsubssedy" path="res://scripts/vfx/crt_screens.gd" id="8_crt"]
+[ext_resource type="Material" path="res://materials/environment/pipe_metal.tres" id="9_pipe"]
+
+[sub_resource type="Environment" id="Env_dark"]
+background_mode = 1
+background_color = Color(0, 0, 0, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.055, 0.071, 0.094, 1)
+ambient_light_energy = 0.012
+reflected_light_source = 1
+tonemap_mode = 4
+tonemap_exposure = 1.85
+tonemap_agx_contrast = 1.6
+ssr_enabled = false
+ssr_max_steps = 48
+ssr_fade_in = 0.2
+ssr_fade_out = 1.5
+ssr_depth_tolerance = 0.3
+ssao_enabled = true
+ssao_radius = 0.8
+ssao_detail = 0.6
+ssao_intensity = 2.6
+ssao_light_affect = 0.35
+ssil_enabled = false
+ssil_radius = 2.5
+ssil_intensity = 0.8
+glow_enabled = true
+glow_levels/2 = 0.6
+glow_levels/3 = 0.8
+glow_levels/4 = 0.4
+glow_levels/5 = 0.2
+glow_intensity = 0.6
+glow_strength = 0.75
+glow_bloom = 0.02
+glow_blend_mode = 2
+glow_hdr_threshold = 1.4
+glow_hdr_scale = 1.2
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0
+volumetric_fog_albedo = Color(0.639, 0.612, 0.58, 1)
+volumetric_fog_emission = Color(0.012, 0.014, 0.018, 1)
+volumetric_fog_anisotropy = 0.6
+volumetric_fog_length = 40.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_floor"]
+albedo_color = Color(0.075, 0.064, 0.055, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="Mesh_floor"]
+material = SubResource("Mat_floor")
+size = Vector3(22.4, 0.2, 22.4)
+
+[sub_resource type="StandardMaterial3D" id="Mat_ceiling"]
+albedo_color = Color(0.06, 0.055, 0.05, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_ceiling"]
+material = SubResource("Mat_ceiling")
+size = Vector3(22.4, 0.2, 22.4)
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.11, 0.095, 0.082, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="Mesh_wall_ns"]
+material = SubResource("Mat_wall")
+size = Vector3(22.4, 16.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_south_w"]
+size = Vector3(9.2, 16.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_south_e"]
+size = Vector3(11.2, 16.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_gate_lintel"]
+size = Vector3(2, 13.1, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_niche_back"]
+size = Vector3(2.4, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_niche_side"]
+size = Vector3(0.2, 3.2, 3.3)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_ew"]
+material = SubResource("Mat_wall")
+size = Vector3(0.2, 16.2, 22.4)
+
+[sub_resource type="CylinderMesh" id="Mesh_pipe_big"]
+top_radius = 0.2
+bottom_radius = 0.2
+height = 22.0
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh_pipe_small"]
+top_radius = 0.08
+bottom_radius = 0.08
+height = 22.0
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="Mesh_pipe_down"]
+top_radius = 0.12
+bottom_radius = 0.12
+height = 16.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_bulb"]
+albedo_color = Color(1, 0.85, 0.6, 1)
+emission_enabled = true
+emission = Color(1, 0.78, 0.5, 1)
+emission_energy_multiplier = 28.0
+
+[sub_resource type="SphereMesh" id="Mesh_bulb"]
+material = SubResource("Mat_bulb")
+radius = 0.09
+height = 0.2
+radial_segments = 16
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="Mat_cable"]
+albedo_color = Color(0.02, 0.02, 0.02, 1)
+roughness = 0.85
+
+[sub_resource type="CylinderMesh" id="Mesh_cable"]
+material = SubResource("Mat_cable")
+top_radius = 0.012
+bottom_radius = 0.012
+height = 11.8
+radial_segments = 6
+rings = 1
+
+[sub_resource type="BoxShape3D" id="Shape_wall_ns"]
+size = Vector3(22.4, 16.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_south_w"]
+size = Vector3(9.2, 16.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_south_e"]
+size = Vector3(11.2, 16.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_gate_lintel"]
+size = Vector3(2, 13.1, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_niche_back"]
+size = Vector3(2.4, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_niche_side"]
+size = Vector3(0.2, 3.2, 3.3)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_ew"]
+size = Vector3(0.2, 16.2, 22.4)
+
+[sub_resource type="BoxShape3D" id="Shape_ceiling"]
+size = Vector3(22.4, 0.2, 22.4)
+
+[sub_resource type="StandardMaterial3D" id="Mat_crt_case"]
+albedo_color = Color(0.09, 0.085, 0.075, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="Mesh_crt_case"]
+material = SubResource("Mat_crt_case")
+size = Vector3(1.6, 1.3, 1.2)
+
+[sub_resource type="StandardMaterial3D" id="Mat_crt_green"]
+albedo_color = Color(0.02, 0.05, 0.03, 1)
+emission_enabled = true
+emission = Color(0.25, 1, 0.55, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="QuadMesh" id="Mesh_crt_green"]
+material = SubResource("Mat_crt_green")
+size = Vector2(1.3, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_crt_blue"]
+albedo_color = Color(0.02, 0.03, 0.05, 1)
+emission_enabled = true
+emission = Color(0.3, 0.6, 1, 1)
+emission_energy_multiplier = 1.5
+
+[sub_resource type="QuadMesh" id="Mesh_crt_blue"]
+material = SubResource("Mat_crt_blue")
+size = Vector2(1.3, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_vent_grille"]
+material = SubResource("Mat_crt_case")
+size = Vector3(0.15, 1.4, 2.4)
+
+[sub_resource type="StandardMaterial3D" id="Mat_neon_pink"]
+albedo_color = Color(0.1, 0.02, 0.06, 1)
+emission_enabled = true
+emission = Color(1, 0.2, 0.65, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="BoxMesh" id="Mesh_vent_neon"]
+material = SubResource("Mat_neon_pink")
+size = Vector3(0.05, 1.2, 2.2)
+
+[sub_resource type="FogMaterial" id="Fog_floor"]
+density = 0.035
+albedo = Color(0.62, 0.6, 0.57, 1)
+height_falloff = 0.6
+edge_fade = 0.4
+
+[sub_resource type="FogMaterial" id="Fog_bulb"]
+density = 0.04
+albedo = Color(0.68, 0.64, 0.6, 1)
+edge_fade = 0.8
+
+[sub_resource type="FogMaterial" id="Fog_beam"]
+density = 0.07
+albedo = Color(0.7, 0.66, 0.66, 1)
+edge_fade = 0.6
+
+[sub_resource type="ShaderMaterial" id="Mat_post"]
+shader = ExtResource("6_post")
+shader_parameter/grain_amount = 0.045
+shader_parameter/grain_size_px = 1.5
+shader_parameter/grain_fps = 24.0
+shader_parameter/aberration_px = 1.6
+shader_parameter/vignette = 0.5
+shader_parameter/vignette_softness = 0.75
+shader_parameter/black_lift = 0.0
+shader_parameter/shadow_tint = Vector3(0.9, 1, 1.06)
+shader_parameter/highlight_tint = Vector3(1.05, 1, 0.92)
+shader_parameter/grade_strength = 0.6
+shader_parameter/s_curve = 0.32
+shader_parameter/use_lut = false
+shader_parameter/lut_size = 32.0
+shader_parameter/crt_amount = 0.0
+shader_parameter/scanline_opacity = 0.13
+shader_parameter/crt_grain = 0.08
+shader_parameter/crt_vignette = 0.45
+shader_parameter/crt_saturation = 0.85
+shader_parameter/rec_color = Color(1, 0.125, 0.125, 1)
+
+[node name="DarkRoom" type="Node3D" unique_id=654987741]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=366294580]
+environment = SubResource("Env_dark")
+
+[node name="Room" type="Node3D" parent="." unique_id=1136157963]
+
+[node name="PLACEHOLDER_Floor" type="MeshInstance3D" parent="Room" unique_id=790783459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -0.22, -10)
+material_override = ExtResource("3_floor")
+mesh = SubResource("Mesh_floor")
+
+[node name="PLACEHOLDER_Ceiling" type="MeshInstance3D" parent="Room" unique_id=1070206443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 16.1, -10)
+material_override = ExtResource("5_ceil")
+mesh = SubResource("Mesh_ceiling")
+
+[node name="PLACEHOLDER_WallNorth" type="MeshInstance3D" parent="Room" unique_id=1067534553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 8, -21.1)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_wall_ns")
+
+[node name="PLACEHOLDER_WallSouth" type="MeshInstance3D" parent="Room" unique_id=596358066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 8, 1.1)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_wall_south_w")
+
+[node name="PLACEHOLDER_WallSouthEast" type="MeshInstance3D" parent="Room" unique_id=1342907618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 8, 1.1)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_wall_south_e")
+
+[node name="PLACEHOLDER_GateLintel" type="MeshInstance3D" parent="Room" unique_id=1305395179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 9.55, 1.1)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_gate_lintel")
+
+[node name="PLACEHOLDER_GateLeaf" type="MeshInstance3D" parent="Room" unique_id=1475866208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.5, 4.4)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_niche_back")
+
+[node name="PLACEHOLDER_NicheWest" type="MeshInstance3D" parent="Room" unique_id=1186035965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9, 1.5, 2.75)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_niche_side")
+
+[node name="PLACEHOLDER_NicheEast" type="MeshInstance3D" parent="Room" unique_id=1469580779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.1, 1.5, 2.75)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_niche_side")
+
+[node name="PLACEHOLDER_WallWest" type="MeshInstance3D" parent="Room" unique_id=860093705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 8, -10)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_wall_ew")
+
+[node name="PLACEHOLDER_WallEast" type="MeshInstance3D" parent="Room" unique_id=2089782402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.1, 8, -10)
+material_override = ExtResource("4_wall")
+mesh = SubResource("Mesh_wall_ew")
+
+[node name="PLACEHOLDER_Pipes" type="Node3D" parent="Room" unique_id=1668242277]
+
+[node name="NorthMain" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=1852645776]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 10, 6.2, -20.72)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_big")
+
+[node name="NorthSmallA" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=409780401]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 10, 6.75, -20.86)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_small")
+
+[node name="NorthSmallB" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=2001285127]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 10, 9.4, -20.86)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_small")
+
+[node name="WestMain" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=1056918599]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.72, 5.1, -10)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_big")
+
+[node name="WestSmall" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=1925902148]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.86, 5.65, -10)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_small")
+
+[node name="EastSmall" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=733221814]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 20.86, 7.2, -10)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_small")
+
+[node name="DownNW" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=1303940140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 8, -20.5)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_down")
+
+[node name="DownNE" type="MeshInstance3D" parent="Room/PLACEHOLDER_Pipes" unique_id=526411233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.4, 8, -20.8)
+material_override = ExtResource("9_pipe")
+mesh = SubResource("Mesh_pipe_down")
+
+[node name="BulbAnchor" type="Node3D" parent="." unique_id=64420522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 16, -10)
+script = ExtResource("1_swing")
+
+[node name="Bulb" type="Node3D" parent="BulbAnchor" unique_id=329993520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -11.8, 0)
+
+[node name="BulbLight" type="OmniLight3D" parent="BulbAnchor/Bulb" unique_id=889380296 groups=["room_lights"]]
+light_color = Color(1, 0.706, 0.42, 1)
+light_energy = 230.0
+light_volumetric_fog_energy = 1.4
+light_size = 0.12
+light_cull_mask = 524288
+light_specular = 0.45
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 0.6
+shadow_blur = 1.2
+omni_range = 16.0
+omni_attenuation = 2.4
+
+[node name="FocusCone" type="SpotLight3D" parent="BulbAnchor/Bulb" unique_id=1900000624 groups=["room_lights"]]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, -0.12, 0)
+light_color = Color(1, 0.706, 0.42, 1)
+light_energy = 430.0
+light_volumetric_fog_energy = 3.0
+light_specular = 0.3
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 1.0
+shadow_blur = 0.2
+spot_range = 6.5
+spot_attenuation = 1.6
+spot_angle = 17.0
+spot_angle_attenuation = 0.35
+
+[node name="BulbMesh" type="MeshInstance3D" parent="BulbAnchor/Bulb" unique_id=15703433]
+cast_shadow = 0
+mesh = SubResource("Mesh_bulb")
+
+[node name="Cable" type="MeshInstance3D" parent="BulbAnchor/Bulb" unique_id=1848808968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.99, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_cable")
+
+[node name="RoomCollision" type="StaticBody3D" parent="." unique_id=1738558258]
+collision_layer = 256
+collision_mask = 0
+
+[node name="North" type="CollisionShape3D" parent="RoomCollision" unique_id=392638339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 8, -21.1)
+shape = SubResource("Shape_wall_ns")
+
+[node name="South" type="CollisionShape3D" parent="RoomCollision" unique_id=60231270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 8, 1.1)
+shape = SubResource("Shape_wall_south_w")
+
+[node name="SouthEast" type="CollisionShape3D" parent="RoomCollision" unique_id=391547360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 8, 1.1)
+shape = SubResource("Shape_wall_south_e")
+
+[node name="GateLintel" type="CollisionShape3D" parent="RoomCollision" unique_id=2120608262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 9.55, 1.1)
+shape = SubResource("Shape_gate_lintel")
+
+[node name="GateLeaf" type="CollisionShape3D" parent="RoomCollision" unique_id=458621217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.5, 4.4)
+shape = SubResource("Shape_niche_back")
+
+[node name="NicheWest" type="CollisionShape3D" parent="RoomCollision" unique_id=58337744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9, 1.5, 2.75)
+shape = SubResource("Shape_niche_side")
+
+[node name="NicheEast" type="CollisionShape3D" parent="RoomCollision" unique_id=612330720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.1, 1.5, 2.75)
+shape = SubResource("Shape_niche_side")
+
+[node name="West" type="CollisionShape3D" parent="RoomCollision" unique_id=587935730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 8, -10)
+shape = SubResource("Shape_wall_ew")
+
+[node name="East" type="CollisionShape3D" parent="RoomCollision" unique_id=186623133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.1, 8, -10)
+shape = SubResource("Shape_wall_ew")
+
+[node name="Ceiling" type="CollisionShape3D" parent="RoomCollision" unique_id=1816014633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 16.1, -10)
+shape = SubResource("Shape_ceiling")
+
+[node name="Monitors" type="Node3D" parent="." unique_id=1027558658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -20.4)
+script = ExtResource("8_crt")
+
+[node name="PLACEHOLDER_Crt0" type="MeshInstance3D" parent="Monitors" unique_id=743012098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 2, 0)
+mesh = SubResource("Mesh_crt_case")
+
+[node name="Screen" type="MeshInstance3D" parent="Monitors/PLACEHOLDER_Crt0" unique_id=1670139163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.61)
+cast_shadow = 0
+mesh = SubResource("Mesh_crt_green")
+
+[node name="PLACEHOLDER_Crt1" type="MeshInstance3D" parent="Monitors" unique_id=1745963845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("Mesh_crt_case")
+
+[node name="Screen" type="MeshInstance3D" parent="Monitors/PLACEHOLDER_Crt1" unique_id=704005826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.61)
+cast_shadow = 0
+mesh = SubResource("Mesh_crt_blue")
+
+[node name="PLACEHOLDER_Crt2" type="MeshInstance3D" parent="Monitors" unique_id=1215055335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 2, 0)
+mesh = SubResource("Mesh_crt_case")
+
+[node name="Screen" type="MeshInstance3D" parent="Monitors/PLACEHOLDER_Crt2" unique_id=710070359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.61)
+cast_shadow = 0
+mesh = SubResource("Mesh_crt_green")
+
+[node name="PLACEHOLDER_Crt3" type="MeshInstance3D" parent="Monitors" unique_id=216262025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 3.35, 0)
+mesh = SubResource("Mesh_crt_case")
+
+[node name="Screen" type="MeshInstance3D" parent="Monitors/PLACEHOLDER_Crt3" unique_id=1733672063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.61)
+cast_shadow = 0
+mesh = SubResource("Mesh_crt_blue")
+
+[node name="PLACEHOLDER_Crt4" type="MeshInstance3D" parent="Monitors" unique_id=1259662969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 3.35, 0)
+mesh = SubResource("Mesh_crt_case")
+
+[node name="Screen" type="MeshInstance3D" parent="Monitors/PLACEHOLDER_Crt4" unique_id=1527798026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.61)
+cast_shadow = 0
+mesh = SubResource("Mesh_crt_green")
+
+[node name="CrtLight" type="OmniLight3D" parent="Monitors" unique_id=1964915643 groups=["room_lights"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 1.5)
+light_color = Color(0.49, 0.8, 0.75, 1)
+light_energy = 0.35
+light_volumetric_fog_energy = 0.0
+omni_range = 3.5
+omni_attenuation = 1.5
+script = ExtResource("2_flicker")
+
+[node name="Vent" type="Node3D" parent="." unique_id=753981994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.95, 3.4, -8)
+
+[node name="PLACEHOLDER_VentGrille" type="MeshInstance3D" parent="Vent" unique_id=2011390323]
+mesh = SubResource("Mesh_vent_grille")
+
+[node name="PLACEHOLDER_VentNeon" type="MeshInstance3D" parent="Vent" unique_id=34736117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0, 0)
+cast_shadow = 0
+mesh = SubResource("Mesh_vent_neon")
+
+[node name="VentLight" type="SpotLight3D" parent="Vent" unique_id=480366043 groups=["room_lights"]]
+transform = Transform3D(0, 0, -1, -0.42261827, 0.9063078, 0, 0.9063078, 0.42261827, 0, -0.3, 0, 0)
+light_color = Color(1, 0.18, 0.533, 1)
+light_energy = 1.2
+light_volumetric_fog_energy = 4.0
+shadow_enabled = true
+shadow_blur = 0.6
+spot_range = 24.0
+spot_attenuation = 0.9
+spot_angle = 16.0
+
+[node name="FogVolumes" type="Node3D" parent="." unique_id=1444404959]
+
+[node name="FloorMist" type="FogVolume" parent="FogVolumes" unique_id=701342147]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.2, -10)
+size = Vector3(22, 2.4, 22)
+material = SubResource("Fog_floor")
+
+[node name="BulbHaze" type="FogVolume" parent="FogVolumes" unique_id=799820985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.1, -10)
+size = Vector3(4.6, 4.2, 4.6)
+shape = 2
+material = SubResource("Fog_bulb")
+
+[node name="VentBeam" type="FogVolume" parent="FogVolumes" unique_id=107199830]
+transform = Transform3D(0.42261827, -0.9063078, 0, 0.9063078, 0.42261827, 0, 0, 0, 1, 17.5, 1.9, -8)
+size = Vector3(2.6, 9, 3.2)
+shape = 0
+material = SubResource("Fog_beam")
+
+[node name="Post" type="CanvasLayer" parent="." unique_id=1168066895]
+layer = -1
+
+[node name="DyPost" type="ColorRect" parent="Post" unique_id=1778060869]
+material = SubResource("Mat_post")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("7_postfx")
+
+[node name="BoardFill" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.353, 0.353, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 8, 0)
+light_color = Color(0.62, 0.7, 0.86, 1)
+light_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_specular = 0.0
+shadow_enabled = false

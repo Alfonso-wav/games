@@ -1,0 +1,24 @@
+{
+  "_doc": "Tabla PBR por token de material (guia de estilo 6.3.7, T-027). Lo lee extract_pbr_materials.gd. Los colores no se tocan salvo la clave opcional albedo de una familia (v1.10: cesped): solo roughness, metallic, specular y el borde del pelaje.",
+  "glbs": [
+    "board/tile_covered", "board/tile_open", "board/curb_straight", "board/curb_corner", "board/curb",
+    "board/start_platform", "characters/mole_v2_block", "characters/mole_v2_rig",
+    "environment/diorama", "props/flag", "props/mine"
+  ],
+  "families": [
+    {"name": "lid_painted", "tokens": ["pal_tile_lid", "pal_tile_lid_side"], "roughness": 0.60, "metallic": 0.0, "specular": 0.35},
+    {"name": "wood_painted", "tokens": ["pal_platform_stripe", "pal_ink", "pal_tile_boom"], "roughness": 0.50, "metallic": 0.0, "specular": 0.5},
+    {"name": "wood_raw", "tokens": ["pal_tile_open", "pal_tile_open_side", "pal_platform", "pal_stick_wood"], "roughness": 0.80, "metallic": 0.0, "specular": 0.35},
+    {"name": "walnut_varnish", "tokens": ["pal_curb", "pal_curb_cap", "pal_flag_base"], "roughness": 0.40, "metallic": 0.0, "specular": 0.5},
+    {"name": "table_varnish", "tokens": ["pal_table"], "roughness": 0.55, "metallic": 0.0, "specular": 0.4},
+    {"name": "toy_enamel", "tokens": ["pal_mine_body", "pal_mine_button"], "roughness": 0.35, "metallic": 0.0, "specular": 0.5},
+    {"name": "fur", "tokens": ["pal_mole_fur", "pal_mole_fur_light"], "roughness": 0.90, "metallic": 0.0, "specular": 0.2, "rim": 0.3, "rim_tint": 0.5},
+    {"name": "skin", "tokens": ["pal_mole_skin"], "roughness": 0.55, "metallic": 0.0, "specular": 0.4},
+    {"name": "eyes", "tokens": ["pal_cream", "pal_mole_eye"], "roughness": 0.15, "metallic": 0.0, "specular": 0.6},
+    {"name": "cloth", "tokens": ["pal_flag_cloth", "pal_stick_grip"], "roughness": 0.85, "metallic": 0.0, "specular": 0.3},
+    {"name": "metal", "tokens": ["pal_stick_metal", "pal_mine_stud"], "roughness": 0.35, "metallic": 1.0, "specular": 0.5},
+    {"name": "flock_grass", "tokens": ["pal_grass", "pal_grass_dark"], "albedo": {"pal_grass": "#8AA761", "pal_grass_dark": "#738C4F"}, "roughness": 0.95, "metallic": 0.0, "specular": 0.2},
+    {"name": "soil", "tokens": ["pal_soil", "pal_soil_dark", "pal_rock"], "roughness": 0.90, "metallic": 0.0, "specular": 0.3},
+    {"name": "table_props", "tokens": ["pal_prop_blue", "pal_prop_cream"], "roughness": 0.45, "metallic": 0.0, "specular": 0.5}
+  ]
+}

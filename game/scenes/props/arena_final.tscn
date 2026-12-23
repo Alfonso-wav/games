@@ -1,0 +1,190 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/blockout/arena_blockout.tscn" id="1_base"]
+[ext_resource type="PackedScene" path="res://assets/models/board/curb_straight.glb" id="3_straight"]
+[ext_resource type="PackedScene" path="res://assets/models/board/curb_corner.glb" id="4_corner"]
+[ext_resource type="PackedScene" path="res://assets/models/environment/diorama.glb" id="5_diorama"]
+[ext_resource type="Material" path="res://assets/materials/table_wood.tres" id="6_table"]
+
+
+[sub_resource type="StandardMaterial3D" id="Mat_gate_grate"]
+albedo_color = Color(0.055, 0.055, 0.06, 1)
+metallic = 0.7
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="Mesh_gate_grate"]
+material = SubResource("Mat_gate_grate")
+size = Vector3(2, 0.1, 2)
+
+[node name="ArenaFinal" instance=ExtResource("1_base")]
+
+[node name="Visual" parent="." index="2"]
+visible = false
+
+[node name="Diorama" parent="." index="4" instance=ExtResource("5_diorama")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -10)
+visible = false
+
+[node name="diorama_top" parent="Diorama/diorama" index="7"]
+cast_shadow = 0
+
+[node name="PLACEHOLDER_GateGrate" type="MeshInstance3D" parent="." index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 1)
+mesh = SubResource("Mesh_gate_grate")
+
+[node name="Curbs" type="Node3D" parent="." index="6"]
+
+[node name="CurbN0" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.1, -20.15)
+
+[node name="CurbW0" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -1)
+
+[node name="CurbE0" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -1)
+
+[node name="CurbN1" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.1, -20.15)
+
+[node name="CurbW1" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -3)
+
+[node name="CurbE1" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -3)
+
+[node name="CurbN2" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.1, -20.15)
+
+[node name="CurbW2" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -5)
+
+[node name="CurbE2" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -5)
+
+[node name="CurbN3" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.1, -20.15)
+
+[node name="CurbW3" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -7)
+
+[node name="CurbE3" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -7)
+
+[node name="CurbN4" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.1, -20.15)
+
+[node name="CurbW4" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -9)
+
+[node name="CurbE4" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -9)
+
+[node name="CurbN5" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.1, -20.15)
+
+[node name="CurbW5" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -11)
+
+[node name="CurbE5" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -11)
+
+[node name="CurbN6" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.1, -20.15)
+
+[node name="CurbW6" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -13)
+
+[node name="CurbE6" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -13)
+
+[node name="CurbN7" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -0.1, -20.15)
+
+[node name="CurbW7" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -15)
+
+[node name="CurbE7" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -15)
+
+[node name="CurbN8" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -0.1, -20.15)
+
+[node name="CurbW8" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -17)
+
+[node name="CurbE8" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -17)
+
+[node name="CurbN9" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -0.1, -20.15)
+
+[node name="CurbW9" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.15, -0.1, -19)
+
+[node name="CurbE9" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.15, -0.1, -19)
+
+[node name="CurbSW0" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.1, 0.15)
+
+[node name="CurbSW1" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.1, 0.15)
+
+[node name="CurbSW2" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.1, 0.15)
+
+[node name="CurbSW3" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.1, 0.15)
+
+[node name="CurbSE0" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.1, 0.15)
+
+[node name="CurbSE1" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.1, 0.15)
+
+[node name="CurbSE2" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, -0.1, 0.15)
+
+[node name="CurbSE3" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, -0.1, 0.15)
+
+[node name="CurbSE4" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, -0.1, 0.15)
+
+[node name="CurbPlatW" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 7.85, -0.1, 1.15)
+
+[node name="CurbPlatE" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10.15, -0.1, 1.15)
+
+[node name="CurbPlatS" parent="Curbs" instance=ExtResource("3_straight")]
+transform = Transform3D(1.3, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.1, 2.15)
+
+[node name="Post0" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, -0.1, -20.15)
+
+[node name="Post1" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.15, -0.1, -20.15)
+
+[node name="Post2" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, -0.1, 0.15)
+
+[node name="Post3" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.15, -0.1, 0.15)
+
+[node name="Post4" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, -0.1, 0.15)
+
+[node name="Post5" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, -0.1, 0.15)
+
+[node name="Post6" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, -0.1, 2.15)
+
+[node name="Post7" parent="Curbs" instance=ExtResource("4_corner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, -0.1, 2.15)
+
+[node name="diorama_table" parent="Diorama/diorama" index="6"]
+surface_material_override/0 = ExtResource("6_table")
+
+[editable path="Diorama"]

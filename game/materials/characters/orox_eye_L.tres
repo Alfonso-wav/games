@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dq7kx2m4v9eyl"]
+
+[resource]
+resource_name = "orox_eye_L"
+cull_mode = 2
+albedo_color = Color(0, 0, 0, 1)
+metallic_specular = 0.0
+roughness = 0.5
+emission_enabled = true
+emission = Color(0.1, 0.45, 1, 1)
+emission_energy_multiplier = 3.6

@@ -1,0 +1,14 @@
+{
+  "title": "orox_pilot_on",
+  "tarea": "T-360",
+  "prompt_used": "TrackType: SFX, Close-up dry recording of a small electromechanical relay clacking and a short electrical buzz as a tiny indicator lamp switches on inside a dark metal control box. (sound_source/action/material/space de T-360, piloto)",
+  "seed": 1265722064,
+  "raw_source": "audio/source/_generated/orox_pilot_on_v1.wav",
+  "candidates": {"v1": "elegido: chasquido nítido y mayor energía en 0-0,1 s", "v2": "chasquido más flojo (descartado)", "v3": "chasquido más flojo y más corto (descartado)", "b_v1": "segunda tanda, zumbido de 0,5 s pedido: el zumbido muere antes de 0,25 s (descartado)", "b_v2": "segunda tanda, pico -21 dBFS (descartado)", "b_v3": "segunda tanda, zumbido muere antes de 0,25 s (descartado)"},
+  "post": "corte 0-0,5 s, fade in 3 ms, fade out 100 ms desde 0,4 s, ganancia -9,72 dB (pico a -12 dBFS), 44,1 kHz estéreo 24 bit",
+  "post_notes": "Limitación del modelo: ningún candidato sostiene el zumbido más de ~0,25 s; el resto del clip (0,8 s pedidos) es silencio. Se entrega recortado a 0,5 s. Si el CEO quiere un zumbido de 0,8 s sostenido, hay que añadir una cola de zumbido de otra fuente (p. ej. un hum en bucle), no generarla de nuevo. Sin escucha.",
+  "ogg": "game/assets/audio/sfx/orox_pilot_on.ogg",
+  "ogg_quality_libvorbis": 6,
+  "measured": {"lufs_I_ogg": -34.2, "ogg_peak_dbfs": -12.1},
+  "seed_status": "verificada por generación (seed registrado en raw)"
+}

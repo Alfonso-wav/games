@@ -1,0 +1,13 @@
+{
+  "title": "orox_chip_fit",
+  "tarea": "T-314",
+  "prompt_used": "TrackType: SFX, Close-up dry recording of a small metal chip being slid into a steel slot, gritty brushed friction, cold and mechanical.",
+  "seed": 1220689112,
+  "raw_source": "audio/source/_generated/orox_chip_fit_v2.wav",
+  "post": "corte 0-1.0 s, fade in 3 ms, fade out 70 ms, ganancia -11 dB (pico a -12 dBFS)",
+  "post_notes": "Elegido por medición de envolvente (v2: deslizamiento 0.1-0.9 s, cola sin repunte alto). Sin escucha. Corte final a 1.0 s; la cola de v2 entre 0.9 y 1.0 s queda atenuada.",
+  "ogg": "game/assets/audio/sfx/orox_chip_fit.ogg",
+  "ogg_quality_libvorbis": 6,
+  "measured": {"lufs_I": -28.0, "wav_peak_dbfs": -11.8, "ogg_peak_dbfs": -11.8},
+  "seed_status": "verificada por generación (seed registrado en raw)"
+}

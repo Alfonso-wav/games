@@ -1,0 +1,65 @@
+{
+  "sheet": "art/source/3d/_previews/T-630.6c1_common_sheet.png",
+  "grid": {
+    "cols": 3,
+    "rows": 2,
+    "panel_w": 520,
+    "panel_h": 620
+  },
+  "panels": [
+    {
+      "label": "Frente",
+      "source": "C:/tmp/c1/s_front.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 13.2,
+      "L_p10": 4.91,
+      "L_p90": 31.86
+    },
+    {
+      "label": "Espalda",
+      "source": "C:/tmp/c1/s_back.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 13.2,
+      "L_p10": 2.51,
+      "L_p90": 38.45
+    },
+    {
+      "label": "Uso 3/4",
+      "source": "C:/tmp/c1/s_use.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 13.2,
+      "L_p10": 2.45,
+      "L_p90": 34.26
+    },
+    {
+      "label": "Botas",
+      "source": "C:/tmp/c1/s_boots.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 23.49,
+      "L_p10": 8.74,
+      "L_p90": 43.61
+    },
+    {
+      "label": "Cinturon",
+      "source": "C:/tmp/c1/s_belt.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 24.03,
+      "L_p10": 5.39,
+      "L_p90": 59.83
+    },
+    {
+      "label": "Izquierda",
+      "source": "C:/tmp/c1/s_left.png",
+      "width": 520,
+      "height": 620,
+      "L_median": 13.2,
+      "L_p10": 2.37,
+      "L_p90": 65.76
+    }
+  ]
+}

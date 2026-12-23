@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://boc3c5ldgg81e"]
+
+[resource]
+resource_name = "pal_table"
+cull_mode = 2
+albedo_color = Color(0.76862746, 0.6039216, 0.4235294, 1)
+metallic_specular = 0.4
+roughness = 0.55

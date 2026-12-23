@@ -1,0 +1,83 @@
+{
+  "sheet": "./art/source/3d/_previews/T-593_settle_contact.png",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "panel_w": 420,
+    "panel_h": 420
+  },
+  "panels": [
+    {
+      "label": "side f0 idle",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/side_f0.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 10.92,
+      "L_p10": 10.88,
+      "L_p90": 18.37
+    },
+    {
+      "label": "side f2 pico sana",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/side_f2.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 10.92,
+      "L_p10": 10.88,
+      "L_p90": 18.07
+    },
+    {
+      "label": "side f4 pico mala",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/side_f4.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 10.92,
+      "L_p10": 10.88,
+      "L_p90": 18.41
+    },
+    {
+      "label": "side f5 rebote",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/side_f5.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 10.92,
+      "L_p10": 10.88,
+      "L_p90": 18.41
+    },
+    {
+      "label": "3/4 f0 idle",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/front_f0.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 16.36,
+      "L_p10": 10.88,
+      "L_p90": 16.83
+    },
+    {
+      "label": "3/4 f2",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/front_f2.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 16.36,
+      "L_p10": 10.88,
+      "L_p90": 16.83
+    },
+    {
+      "label": "3/4 f4",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/front_f4.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 16.36,
+      "L_p10": 10.88,
+      "L_p90": 16.83
+    },
+    {
+      "label": "3/4 f5",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t593/front_f5.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 16.36,
+      "L_p10": 10.88,
+      "L_p90": 16.83
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "generate",
+  "title": "flag_whoosh",
+  "original_idea": "Silbido corto de la bandera al lanzarla, seco, con ligero doppler.",
+  "audio_type": "sfx",
+  "prompt": "Short dry whoosh of a thin metal pole with a small cloth flag cutting through air, doppler fading away, no music.",
+  "prompt_used": "TrackType: SFX, Short dry whoosh of a thin metal pole with a small cloth flag cutting through air, doppler fading away, no music, thin steel javelin shaft with a small cloth pennant whipping through the air, short whoosh as the pole is thrown forward, pitch falling quickly, slight doppler pass, then gone, airy hiss, thin metal swish, fabric flutter, dry and tight, outdoors close, dry, slightly distant pass, no reverb tail.",
+  "sound_fields": {
+    "source": "thin steel javelin shaft with a small cloth pennant whipping through the air",
+    "action": "short whoosh as the pole is thrown forward, pitch falling quickly, slight doppler pass, then gone",
+    "material": "airy hiss, thin metal swish, fabric flutter, dry and tight",
+    "space": "outdoors close, dry, slightly distant pass, no reverb tail"
+  },
+  "bpm": null,
+  "seconds": 0.6,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 1235775131,
+  "candidate": 1,
+  "file": "flag_whoosh_v1.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-17T23:23:53",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -11.2,
+  "raw_peak_dbfs": -11.2,
+  "ceiling_gain_db": 0.0,
+  "nombre": "flag_whoosh",
+  "tarea": "T-392.2",
+  "origen_candidato": "audio/source/_generated/flag_whoosh_v1.wav",
+  "procesado": {
+    "ganancia_db": 9.7,
+    "objetivo_pico_dbfs": -1.5,
+    "fade_out_ms": 20,
+    "master": "WAV 24 bit 44.1 kHz",
+    "ogg": "libvorbis q6, 44.1 kHz"
+  },
+  "seleccion": "variations 3, elegida v1 (pico a 0,1-0,2 s, cola limpia)"
+}

@@ -1,0 +1,172 @@
+{
+ "slate": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.23,
+   0.237,
+   0.251
+  ],
+  "rough_min": 0.35,
+  "rough_max": 0.95,
+  "rough_mean": 0.578,
+  "metal_mean": 0.0
+ },
+ "brick": {
+  "size": 1024,
+  "tile_m": 0.9,
+  "px_per_m": 1137.7777777777778,
+  "albedo_mean": [
+   0.229,
+   0.152,
+   0.134
+  ],
+  "rough_min": 0.592,
+  "rough_max": 0.98,
+  "rough_mean": 0.89,
+  "metal_mean": 0.0
+ },
+ "stone": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.227,
+   0.231,
+   0.245
+  ],
+  "rough_min": 0.495,
+  "rough_max": 0.97,
+  "rough_mean": 0.828,
+  "metal_mean": 0.0
+ },
+ "clap": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.222,
+   0.181,
+   0.143
+  ],
+  "rough_min": 0.603,
+  "rough_max": 0.97,
+  "rough_mean": 0.811,
+  "metal_mean": 0.0
+ },
+ "clap_rot": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.111,
+   0.094,
+   0.078
+  ],
+  "rough_min": 0.667,
+  "rough_max": 0.97,
+  "rough_mean": 0.859,
+  "metal_mean": 0.0
+ },
+ "mud": {
+  "size": 2048,
+  "tile_m": 6.0,
+  "px_per_m": 341.3333333333333,
+  "albedo_mean": [
+   0.202,
+   0.16,
+   0.119
+  ],
+  "rough_min": 0.06,
+  "rough_max": 0.97,
+  "rough_mean": 0.815,
+  "metal_mean": 0.0
+ },
+ "ground": {
+  "size": 1024,
+  "tile_m": 8.0,
+  "px_per_m": 128.0,
+  "albedo_mean": [
+   0.159,
+   0.123,
+   0.091
+  ],
+  "rough_min": 0.54,
+  "rough_max": 0.96,
+  "rough_mean": 0.856,
+  "metal_mean": 0.0
+ },
+ "patina": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.185,
+   0.155,
+   0.13
+  ],
+  "rough_min": 0.25,
+  "rough_max": 0.937,
+  "rough_mean": 0.488,
+  "metal_mean": 0.659
+ },
+ "slate_b": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.198,
+   0.214,
+   0.251
+  ],
+  "rough_min": 0.35,
+  "rough_max": 0.95,
+  "rough_mean": 0.578,
+  "metal_mean": 0.0,
+  "shares": "slate"
+ },
+ "slate_c": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.211,
+   0.234,
+   0.227
+  ],
+  "rough_min": 0.35,
+  "rough_max": 0.95,
+  "rough_mean": 0.578,
+  "metal_mean": 0.0,
+  "shares": "slate"
+ },
+ "oak_ext": {
+  "size": 512,
+  "tile_m": 1.0,
+  "px_per_m": 512.0,
+  "albedo_mean": [
+   0.253,
+   0.229,
+   0.2
+  ],
+  "rough_min": 0.575,
+  "rough_max": 0.97,
+  "rough_mean": 0.792,
+  "metal_mean": 0.0
+ },
+ "oak_door": {
+  "size": 1024,
+  "tile_m": 2.1,
+  "px_per_m": 487.6190476190476,
+  "albedo_mean": [
+   0.222,
+   0.2,
+   0.173
+  ],
+  "rough_min": 0.486,
+  "rough_max": 0.97,
+  "rough_mean": 0.802,
+  "metal_mean": 0.0
+ }
+}

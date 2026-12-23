@@ -1,0 +1,59 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/chapter_card.gd" id="1_card"]
+[ext_resource type="Theme" path="res://assets/ui/themes/card_chapter.tres" id="2_theme"]
+
+[node name="ChapterCard" type="CanvasLayer"]
+layer = 30
+script = ExtResource("1_card")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_theme")
+
+[node name="Bg" type="ColorRect" parent="Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.027, 0.031, 0.039, 1)
+
+[node name="Box" type="VBoxContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Line1" type="Label" parent="Root/Box"]
+layout_mode = 2
+theme_type_variation = &"CardLine1"
+text = "CAPÍTULO 3"
+horizontal_alignment = 1
+
+[node name="Line2" type="Label" parent="Root/Box"]
+layout_mode = 2
+theme_type_variation = &"CardLine2"
+text = "EL LOTE 0417"
+horizontal_alignment = 1
+
+[node name="Rule" type="ColorRect" parent="Root/Box"]
+custom_minimum_size = Vector2(120, 4)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+color = Color(0.847, 0.824, 0.769, 1)

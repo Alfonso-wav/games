@@ -1,0 +1,49 @@
+{
+  "asset": "tento_brake_03",
+  "task": "T-528",
+  "history": [
+    {
+      "task": "T-528",
+      "estado": "vigente",
+      "resumen": "Creación: candidata 3 del lote de 3 de tento_brake_raw (semilla 333307831), recortada a 0,5 s. Sin cambios posteriores en T-544 ni T-571."
+    },
+    {
+      "task": "T-568",
+      "estado": "medición",
+      "resumen": "Cotejo de nivel sobre el OGG publicado: -16,7 LUFS, TP -3,3 dBTP, cola 0,42–0,50 s media -37,2 dB. Dentro de criterio, sin reexportar."
+    }
+  ],
+  "source_raw": "audio/source/_generated/tento_brake_raw_v3.wav",
+  "source_json": "audio/source/_generated/tento_brake_raw_v3.wav.json",
+  "source_verification": "Correlación cruzada de la señal (WAV de 0,5 s contra el crudo de 1,0 s, 2026-12-18): |r| = 1,000 con retardo 0 frente a raw_v3; 0,13–0,22 frente a raw_v1 y raw_v2. Coincide con la candidata 3.",
+  "prompt": "Short dragging scrape of small metal claws across a wet stone slab in a small closed room, dry and tight, grim and gritty, no voice.",
+  "sound_fields": {
+    "source": "small robot mole with thin metal claws, dragged over a wet stone slab",
+    "action": "quick sharp onset as the claws catch, short grinding drag that decays fast and stops abruptly",
+    "material": "wet cold stone, damp grit, thin scratchy metal, dirty and imperfect",
+    "space": "small closed room, very close mic, dry with almost no reverb, tiny natural tail"
+  },
+  "generator": {
+    "audio_type": "sfx",
+    "seconds_raw": 1.0,
+    "seed_base": 333307829,
+    "seed_used": 333307831,
+    "cfg": 1.0,
+    "steps": 8,
+    "model": "medium + same-l"
+  },
+  "processing": [
+    "trim 0,0-0,5 s de los 1,0 s crudos (T-528)",
+    "fade out 60 ms (T-528; posición exacta y forma desconocidas, no constan en las fuentes)",
+    "gain: desconocida (no consta el valor dB exacto; objetivo de T-528: -16 LUFS con pico tope -2 dBFS)",
+    "WAV 44.1 kHz 24-bit stereo (cabecera verificada)",
+    "OGG libvorbis q6 (game/assets/audio/sfx/tento_brake_03.ogg), exportado con ffmpeg (T-528)"
+  ],
+  "measurements": {
+    "ogg_final_t528": { "I_lufs_apad2s": -16.7 },
+    "ogg_final_t568": { "I_lufs_apad2s": -16.7, "true_peak_dbtp": -3.3, "duration_s": 0.5, "tail_0_42_0_50_s_rms_db": -37.2 },
+    "brightness_hp3k_minus_full_db": -4.6,
+    "method": "apad 2 s + ebur128 (I, TP) y atrim + volumedetect (cola), sobre el OGG publicado"
+  },
+  "replaces": null
+}

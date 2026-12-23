@@ -1,0 +1,38 @@
+{
+ "L7_oxido_pct_superficie_usada": 18.1,
+ "L7_oxido_pct_solo_metal_exterior": 34.2,
+ "L7_oxido_pct_con_etiqueta_excl": 26.2,
+ "L7_oxido_por_region_pct": {
+  "pared_ext(sin etiqueta)": 31.6,
+  "pared_int": 12.8,
+  "base": 39.6,
+  "fondo": 36.3,
+  "tapa_int": 6.7,
+  "tapa_ext": 22.5,
+  "asa": 42.4
+ },
+ "L7_oxido_cerca_costura_filo_agujeros_pct": 97.7,
+ "L8_rough_barniz_min_max": [
+  0.36,
+  0.49
+ ],
+ "L8_rough_exterior_min": 0.55,
+ "L8_rough_hojalata_min_max": [
+  0.55,
+  0.695
+ ],
+ "L9_albedo_hojalata_srgb_p5_mediana_p95": [
+  94,
+  103,
+  112
+ ],
+ "L9_Lstar_hojalata_max_p99": 49.0,
+ "L9_Lstar_hojalata_max": 53.1,
+ "tin_px": 96870,
+ "texto_0417_px": 13452,
+ "texto_centro_u": 0.75,
+ "etiqueta_filas": [
+  91,
+  389
+ ]
+}

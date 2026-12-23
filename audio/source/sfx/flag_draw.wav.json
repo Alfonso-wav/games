@@ -1,0 +1,42 @@
+{
+  "kind": "generate",
+  "title": "flag_draw",
+  "original_idea": "Sonido de sacar la bandera del carcaj de la espalda de Tento, seco y cercano.",
+  "audio_type": "sfx",
+  "prompt": "Close dry recording of a thin metal pole being drawn out of a leather quiver, a short grim scrape with no music.",
+  "prompt_used": "TrackType: SFX, Close dry recording of a thin metal pole being drawn out of a leather quiver, a short grim scrape with no music, thin metal pole drawn out of a worn leather quiver strapped to a back, quick dry scrape and slide of the metal shaft leaving the quiver, short and single, steel shaft on stiff canvas and leather, dry friction, sharp high transient, close-up, dry, very little reverb, intimate microphone, dark cold room.",
+  "sound_fields": {
+    "source": "thin metal pole drawn out of a worn leather quiver strapped to a back",
+    "action": "quick dry scrape and slide of the metal shaft leaving the quiver, short and single",
+    "material": "steel shaft on stiff canvas and leather, dry friction, sharp high transient",
+    "space": "close-up, dry, very little reverb, intimate microphone, dark cold room"
+  },
+  "bpm": null,
+  "seconds": 0.5,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 720677359,
+  "candidate": 1,
+  "file": "flag_draw_v1.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-17T23:23:39",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -5.41,
+  "raw_peak_dbfs": -5.41,
+  "ceiling_gain_db": 0.0,
+  "nombre": "flag_draw",
+  "tarea": "T-392.2",
+  "origen_candidato": "audio/source/_generated/flag_draw_v1.wav",
+  "procesado": {
+    "ganancia_db": 3.91,
+    "objetivo_pico_dbfs": -1.5,
+    "fade_out_ms": 20,
+    "master": "WAV 24 bit 44.1 kHz",
+    "ogg": "libvorbis q6, 44.1 kHz"
+  },
+  "seleccion": "variations 3, elegida v1 (transitorio a 0,25 s, cola a -55 dB)"
+}

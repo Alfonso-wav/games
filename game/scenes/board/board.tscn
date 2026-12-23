@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cvsegjsq76o4g"]
+
+[ext_resource type="Script" uid="uid://dt5aoromkvj7s" path="res://scripts/board/board.gd" id="1_jnyf0"]
+[ext_resource type="PackedScene" uid="uid://bn36ca5td2pd0" path="res://scenes/board/tile.tscn" id="2_knosr"]
+[ext_resource type="PackedScene" path="res://scenes/vfx/explosion_pof.tscn" id="3_fx"]
+[ext_resource type="Shader" path="res://shaders/fx/ms_gobo_outline.gdshader" id="4_hl"]
+[ext_resource type="Script" path="res://scripts/vfx/gobo_light.gd" id="5_gobo"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_highlight"]
+size = Vector2(1.98, 1.98)
+
+[sub_resource type="Gradient" id="Grad_gobo"]
+offsets = PackedFloat32Array(0, 0.34, 0.5, 0.64, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.95, 0.95, 0.95, 1, 0.6, 0.6, 0.6, 1, 0.24, 0.24, 0.24, 1, 0.05, 0.05, 0.05, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="Tex_gobo"]
+gradient = SubResource("Grad_gobo")
+width = 256
+height = 256
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="ShaderMaterial" id="Mat_highlight"]
+render_priority = 1
+shader = ExtResource("4_hl")
+shader_parameter/fill_alpha = 0.05
+shader_parameter/outline_ratio = 0.04
+
+[node name="Board" type="Node3D" unique_id=998730634]
+script = ExtResource("1_jnyf0")
+tile_scene = ExtResource("2_knosr")
+explosion_scene = ExtResource("3_fx")
+
+[node name="Tiles" type="Node3D" parent="." unique_id=1519671288]
+
+[node name="Highlight" type="MeshInstance3D" parent="."]
+visible = false
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_highlight")
+material_override = SubResource("Mat_highlight")
+
+[node name="GoboLight" type="SpotLight3D" parent="Highlight"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 4.6, 0)
+light_color = Color(0.749, 0.847, 0.902, 1)
+light_volumetric_fog_energy = 1.4
+light_projector = SubResource("Tex_gobo")
+light_specular = 0.6
+shadow_enabled = true
+shadow_blur = 0.3
+spot_range = 7.0
+spot_attenuation = 0.4
+spot_angle = 21.0
+spot_angle_attenuation = 0.05
+script = ExtResource("5_gobo")
+
+[node name="SpillRim" type="OmniLight3D" parent="Highlight"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+light_color = Color(0.435, 0.718, 0.788, 1)
+light_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_specular = 0.3
+light_cull_mask = 8
+omni_range = 2.6
+omni_attenuation = 1.4
+
+[node name="Effects" type="Node3D" parent="."]

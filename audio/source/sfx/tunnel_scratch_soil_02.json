@@ -1,0 +1,49 @@
+{
+  "kind": "process",
+  "input_audio": ".\\audio\\source\\_generated\\tunnel_scratch_soil_v2.wav",
+  "source": {
+    "kind": "generate",
+    "title": "tunnel_scratch_soil",
+    "original_idea": "Sonidos del túnel del humano diminuto: rascado bajo tierra, lúgubre y realista (T-629.15)",
+    "audio_type": "sfx",
+    "prompt": "Dark, realistic, intimate close-up of a tiny creature scratching dry soil underground.",
+    "prompt_used": "TrackType: SFX, Dark, realistic, intimate close-up of a tiny creature scratching dry soil underground, fingernails and a small trowel scraping dry packed earth from inside a tiny tunnel, short slow scratching strokes in irregular rhythm, a few clumps shifting, then stops abruptly, dry crumbly soil and small pebbles, muffled, low and dull, no bright highs, underground, very close microphone, heavily damped by earth, dry with no reverb, claustrophobic.",
+    "sound_fields": {
+      "source": "fingernails and a small trowel scraping dry packed earth from inside a tiny tunnel",
+      "action": "short slow scratching strokes in irregular rhythm, a few clumps shifting, then stops abruptly",
+      "material": "dry crumbly soil and small pebbles, muffled, low and dull, no bright highs",
+      "space": "underground, very close microphone, heavily damped by earth, dry with no reverb, claustrophobic"
+    },
+    "bpm": null,
+    "seconds": 3.0,
+    "negative_prompt": null,
+    "cfg": 1.0,
+    "steps": 8,
+    "variations": 3,
+    "seed": 629151,
+    "candidate": 2,
+    "file": "tunnel_scratch_soil_v2.wav",
+    "sample_rate": 44100,
+    "bit_depth": 24,
+    "created": "2026-12-23T09:28:25",
+    "backend": "sa3-torch",
+    "model": "medium + same-l",
+    "peak_dbfs": -11.19,
+    "raw_peak_dbfs": -11.19,
+    "ceiling_gain_db": 0.0
+  },
+  "created": "2026-12-23T09:29:28",
+  "format": "wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 3.0,
+  "steps": [
+    "resample 44100→48000",
+    "fade 5.0/40.0 ms",
+    "peak normalize -1.5 dBFS (+9.63 dB)"
+  ],
+  "peak": 0.841,
+  "peak_dbfs": -1.5,
+  "rms": 0.0643,
+  "file": "tunnel_scratch_soil_02.wav"
+}

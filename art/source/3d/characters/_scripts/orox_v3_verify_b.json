@@ -1,0 +1,217 @@
+{
+ "F12_front": {
+  "recto_max_m_+": 0.08,
+  "arco_max_deg_+": 178.6,
+  "recto_max_m_-": 0.08,
+  "arco_max_deg_-": 178.7
+ },
+ "F12_side": {
+  "recto_max_m_+": 0.055,
+  "arco_max_deg_+": 177.2,
+  "recto_max_m_-": 0.06,
+  "arco_max_deg_-": 173.4
+ },
+ "F5_front": {
+  "max_dev_frac": 0.204,
+  "zonas>=4%": 26,
+  "z_de_desviacion": [
+   0.96,
+   1.03,
+   1.04,
+   1.05,
+   1.06,
+   1.07,
+   1.08,
+   1.09,
+   1.1,
+   1.11,
+   1.12,
+   1.13
+  ]
+ },
+ "F5_side": {
+  "max_dev_frac": 0.175,
+  "zonas>=4%": 15,
+  "z_de_desviacion": [
+   0.96,
+   0.98,
+   1.0,
+   1.01,
+   1.25,
+   1.26,
+   1.27,
+   1.28,
+   1.29,
+   1.3,
+   1.32,
+   1.34
+  ]
+ },
+ "F6_parches_planos_>=6x6cm_dev<3deg": 5,
+ "F6_pares_opuestos": 0,
+ "hand_L": {
+  "zmin": 0.369,
+  "largo_z": 0.031
+ },
+ "hand_R": {
+  "zmin": 0.389,
+  "largo_z": 0.011
+ },
+ "stoop_deg_spine_to_head": 17.1,
+ "stoop_deg_chest_neck": 17.7,
+ "huesos_total": 36,
+ "huesos_v2_sin_cambio": 29,
+ "huesos_con_desviacion_mm": {
+  "socket_temple_R": 42.16,
+  "socket_forearm_L": 12.08,
+  "socket_palm_R": 8.44,
+  "socket_forearm_R": 12.1,
+  "socket_back": 12.02,
+  "socket_shin_L": 29.63,
+  "socket_belt_L": 23.29
+ },
+ "huesos_tail_": [
+  "tail_R_1",
+  "tail_R_2",
+  "tail_R_3",
+  "tail_L_1",
+  "tail_L_2",
+  "tail_L_3"
+ ],
+ "huesos_nombres": [
+  "hips",
+  "spine",
+  "chest",
+  "neck",
+  "head",
+  "eye_L",
+  "eye_R",
+  "tail_R_1",
+  "tail_R_2",
+  "tail_R_3",
+  "tail_L_1",
+  "tail_L_2",
+  "tail_L_3",
+  "socket_temple_R",
+  "shoulder_L",
+  "upper_arm_L",
+  "forearm_L",
+  "hand_L",
+  "socket_forearm_L",
+  "shoulder_R",
+  "upper_arm_R",
+  "forearm_R",
+  "hand_R",
+  "socket_palm_R",
+  "socket_forearm_R",
+  "socket_back",
+  "thigh_L",
+  "shin_L",
+  "foot_L",
+  "toe_L",
+  "socket_shin_L",
+  "thigh_R",
+  "shin_R",
+  "foot_R",
+  "toe_R",
+  "socket_belt_L"
+ ],
+ "socket_temple_R": {
+  "head": [
+   -0.2132,
+   -0.2545,
+   1.148
+  ],
+  "tail": [
+   -0.2525,
+   -0.2852,
+   1.1438
+  ],
+  "v2_tail": [
+   -0.25621405243873596,
+   -0.2430061250925064,
+   1.1480000019073486
+  ]
+ },
+ "orden_materiales_body": [
+  "ms_orox_cloth",
+  "ms_orox_knit",
+  "ms_orox_neoprene",
+  "ms_orox_rubber"
+ ],
+ "caras_por_material": {
+  "ms_orox_cloth": 5263,
+  "ms_orox_knit": 4796,
+  "ms_orox_neoprene": 1198,
+  "ms_orox_rubber": 632
+ },
+ "objetos_con_material": {
+  "orox_cornea_L": [
+   "orox_cornea_L"
+  ],
+  "orox_cornea_R": [
+   "orox_cornea_R"
+  ],
+  "orox_eye_L": [
+   "orox_eye_L"
+  ],
+  "orox_eye_R": [
+   "orox_eye_R"
+  ]
+ },
+ "sheen_weight": {
+  "ms_orox_cloth": 0.0,
+  "ms_orox_knit": 0.0,
+  "ms_orox_neoprene": 0.0,
+  "ms_orox_rubber": 0.0,
+  "orox_cornea_L": 0.0,
+  "orox_cornea_R": 0.0,
+  "orox_eye_L": 0.0,
+  "orox_eye_R": 0.0
+ },
+ "nodos_T2093b": {
+  "ms_orox_cloth": [
+   "T2093b_ao",
+   "T2093b_aomul",
+   "T2093b_nmap",
+   "T2093b_normal"
+  ],
+  "ms_orox_knit": [
+   "T2093b_ao",
+   "T2093b_aomul",
+   "T2093b_nmap",
+   "T2093b_normal"
+  ],
+  "ms_orox_neoprene": [
+   "T2093b_ao",
+   "T2093b_aomul",
+   "T2093b_nmap",
+   "T2093b_normal"
+  ],
+  "ms_orox_rubber": [
+   "T2093b_ao",
+   "T2093b_aomul",
+   "T2093b_nmap",
+   "T2093b_normal"
+  ]
+ },
+ "tris_body": 23236,
+ "uv_layers": [
+  "UVMap"
+ ],
+ "uv_rango": [
+  0.0,
+  1.0
+ ],
+ "shape_keys": [
+  "Basis",
+  "eye_blink",
+  "eye_squint_L",
+  "eye_squint_R",
+  "eye_wide",
+  "eye_angry",
+  "eye_sad",
+  "eye_tic",
+  "hood_low"
+ ]
+}

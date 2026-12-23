@@ -1,0 +1,135 @@
+{
+ "desk_pedestal_oak": {
+  "bbox": [
+   [
+    -0.699999988079071,
+    1.4470000267028809,
+    0.0
+   ],
+   [
+    0.7009999752044678,
+    2.2049999237060547,
+    1.0800000429153442
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 1.08,
+  "tris": 9000,
+  "dentro": true,
+  "pared": [
+   1.8,
+   1.8,
+   3.7,
+   0.05
+  ]
+ },
+ "bookcase_pipes": {
+  "bbox": [
+   [
+    -2.450000047683716,
+    0.3700000047683716,
+    0.0
+   ],
+   [
+    -2.000999927520752,
+    1.5809999704360962,
+    2.049999952316284
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 2.05,
+  "tris": 12144,
+  "dentro": true,
+  "pared": [
+   0.05,
+   4.5,
+   2.62,
+   0.67
+  ]
+ },
+ "armchair_wing": {
+  "bbox": [
+   [
+    -2.316999912261963,
+    -1.0379999876022339,
+    0.0
+   ],
+   [
+    -1.0010000467300415,
+    -0.007000000216066837,
+    1.125
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 1.125,
+  "tris": 6334,
+  "dentro": true,
+  "pared": [
+   0.18,
+   3.5,
+   1.21,
+   2.26
+  ]
+ },
+ "floor_lamp_gas": {
+  "bbox": [
+   [
+    -2.2049999237060547,
+    -2.0999999046325684,
+    0.0
+   ],
+   [
+    -1.7949999570846558,
+    -1.3450000286102295,
+    1.6640000343322754
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 1.664,
+  "tris": 4122,
+  "dentro": true,
+  "pared": [
+   0.3,
+   4.29,
+   0.15,
+   3.6
+  ]
+ },
+ "wall_clock_gears": {
+  "bbox": [
+   [
+    2.243000030517578,
+    0.03999999910593033,
+    0.949999988079071
+   ],
+   [
+    2.453000068664551,
+    0.5600000023841858,
+    2.2200000286102295
+   ]
+  ],
+  "zmin": 0.95,
+  "zmax": 2.22,
+  "tris": 4684,
+  "dentro": true,
+  "pared": [
+   4.74,
+   0.05,
+   2.29,
+   1.69
+  ]
+ },
+ "_distancias_m": {
+  "desk_pedestal_oak|bookcase_pipes": 1.32,
+  "desk_pedestal_oak|armchair_wing": 1.53,
+  "desk_pedestal_oak|floor_lamp_gas": 3.06,
+  "desk_pedestal_oak|wall_clock_gears": 1.78,
+  "bookcase_pipes|armchair_wing": 0.47,
+  "bookcase_pipes|floor_lamp_gas": 1.72,
+  "bookcase_pipes|wall_clock_gears": 4.25,
+  "armchair_wing|floor_lamp_gas": 0.33,
+  "armchair_wing|wall_clock_gears": 3.35,
+  "floor_lamp_gas|wall_clock_gears": 4.33
+ },
+ "_interpenetraciones": []
+}

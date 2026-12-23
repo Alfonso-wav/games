@@ -1,0 +1,66 @@
+{
+  "asset": "tento_brake_01",
+  "task": "T-544",
+  "history": [
+    {
+      "task": "T-528",
+      "estado": "reemplazado",
+      "resumen": "Primera versión (seed 333307829, -20,0 LUFS). Sustituida por la regeneración de T-544."
+    },
+    {
+      "task": "T-544",
+      "estado": "vigente en la base; la cola la cambia T-571 fase 2",
+      "resumen": "Regeneración con semilla 333307901 (candidata 2 del lote 333307900-902) para llegar a -16 LUFS. Fade de salida de 60 ms en 0,44 s."
+    },
+    {
+      "task": "T-571 fase 1",
+      "estado": "superado por fase 2",
+      "resumen": "Fade de 60 ms aplicado de nuevo sobre el master (tento_brake_01_fade60.wav). No se publicó: fase 2 partió del master T-544 y lo sustituyó."
+    },
+    {
+      "task": "T-571 fase 2",
+      "estado": "vigente",
+      "resumen": "Fade exponencial de 150 ms (0,35–0,50 s) sobre el master T-544. Cola medida en el OGG publicado: -91 dB en 0,49–0,50 s, para bajar la cola sin click. Acepta el estudio; la cola queda ~20 dB por debajo de 02 y 03 en RMS (T-580)."
+    }
+  ],
+  "source_raw": "audio/source/_generated/tento_brake_t544_v2.wav",
+  "source_json": "audio/source/_generated/tento_brake_t544_v2.wav.json",
+  "prompt": "Short dragging scrape of small metal claws across a wet stone slab in a small closed room, dry and tight, grim and gritty, no voice.",
+  "sound_fields": {
+    "source": "small robot mole with thin metal claws, dragged over a wet stone slab",
+    "action": "quick sharp onset as the claws catch, short grinding drag that decays fast and stops abruptly",
+    "material": "wet cold stone, damp grit, thin scratchy metal, dirty and imperfect",
+    "space": "small closed room, very close mic, dry with almost no reverb, tiny natural tail"
+  },
+  "generator": {
+    "audio_type": "sfx",
+    "seconds_raw": 1.0,
+    "seed_base": 333307900,
+    "seed_used": 333307901,
+    "cfg": 1.0,
+    "steps": 8,
+    "model": "medium + same-l"
+  },
+  "processing": [
+    "trim 0,0-0,5 s (atrim)",
+    "fade out 60 ms (afade out st=0.44 d=0.06) [T-544]",
+    "gain +11.9 dB (volume=11.9dB), no limiter [T-544]",
+    "WAV 44.1 kHz 24-bit stereo [T-544]",
+    "OGG libvorbis q6 (game/assets/audio/sfx/tento_brake_01.ogg) [T-544]",
+    "T-571 fase 2: fade out exponencial 150 ms (afade=t=out:st=0.35:d=0.15:curve=exp) sobre el master T-544, sustituye al fade de 60 ms de T-571 fase 1 [T-571]",
+    "T-571 fase 2: WAV 44.1 kHz 24-bit, OGG libvorbis q6 de nuevo (publicado) [T-571]"
+  ],
+  "measurements": {
+    "raw_candidates_trimmed": {
+      "v1": { "seed": 333307900, "I_lufs_apad2s": -28.0, "peak_dbfs": -12.3, "crest_db": 15.7 },
+      "v2": { "seed": 333307901, "I_lufs_apad2s": -27.9, "peak_dbfs": -15.6, "crest_db": 12.3, "chosen": true },
+      "v3": { "seed": 333307902, "I_lufs_apad2s": -27.6, "peak_dbfs": -13.9, "crest_db": 13.7 }
+    },
+    "wav_final_t544": { "I_lufs_apad2s": -16.0, "peak_dbfs": -3.7 },
+    "ogg_final_t544": { "I_lufs_apad2s": -16.2, "peak_dbfs": -4.1 },
+    "ogg_final_t571_f2": { "I_lufs_apad2s": -18.5, "true_peak_dbtp": -4.1, "duration_s": 0.5, "tail_0_49_0_50_s_rms_db": -91.0, "tail_0_42_0_50_s_rms_db": -72.1, "method": "apad 2 s + ebur128; cola por volumedetect" },
+    "brightness_hp3k_minus_full_db": { "v1": -5.6, "v2": -4.8, "v3": -3.7, "tento_brake_02_ogg": -3.9, "tento_brake_03_ogg": -4.6 },
+    "method": "ffmpeg apad=pad_dur=2 + ebur128 (I, OGG) and volumedetect (peak)"
+  },
+  "replaces": "audio/source/sfx/tento_brake_01.wav (T-528, seed 333307829, -20,0 LUFS)"
+}

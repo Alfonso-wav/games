@@ -1,0 +1,159 @@
+{
+ "bbox_z": [
+  0.0,
+  1.3984999656677246
+ ],
+ "hips_w z.42-.5": 0.40573549270629883,
+ "waist_w z.56-.64": 0.3754972070455551,
+ "head_w": 0.5420924425125122,
+ "head_h(z .89-1.40)": 0.5099999999999999,
+ "head_depth": 0.4826870262622833,
+ "head_w_max": 0.5420924425125122,
+ "shoulder_w z.78-.82 torso": 0.4178941249847412,
+ "shoulder_top_z_L": 0.8194999694824219,
+ "shoulder_top_z_R": 0.8399999737739563,
+ "arm_x_max_L": 0.2925996780395508,
+ "arm_x_max_R": 0.29261815547943115,
+ "tris_body": 21280,
+ "tris_eyes_corneas": 1408,
+ "tris_cornea_each": 352,
+ "total_tris": 22688,
+ "foot_L_len": 0.19561310857534409,
+ "foot_L_wid": 0.07799999788403511,
+ "foot_L_top": 0.11113569885492325,
+ "foot_R_len": 0.19561310857534409,
+ "foot_R_wid": 0.07799999788403511,
+ "foot_R_top": 0.11113569885492325,
+ "sole_h": 1.0,
+ "eye_diam": 0.05799999460577965,
+ "eye_sep": 0.1500000058558215,
+ "eye_z_frac_of_head(.89-1.40)": 0.5392156127896913,
+ "eye_z_frac_of_total": 0.8321428303733875,
+ "opening_w": 0.056666666666666914,
+ "opening_h": 0.040000000000000174,
+ "eye_visible_z": [
+  1.140333295856076,
+  1.1796666291894091
+ ],
+ "visible_frac_of_disc": 0.6823904649991607,
+ "upper_lid_cover": 0.24712643678160875,
+ "lower_lid_cover": 0.07471264367816034,
+ "cornea_tip_minus_plane_mm": 2.0000000000000018,
+ "eye_behind_lip_frac": 0.39999999999999997,
+ "front_y_brow/eyezone/cheek": [
+  -0.33414286375045776,
+  -0.31398871541023254,
+  -0.2964963912963867
+ ],
+ "bones": 36,
+ "bone_dev_mm_nonzero": {
+  "socket_temple_R": [
+   5.093052983283997,
+   41.846051812171936
+  ],
+  "socket_forearm_L": [
+   10.022163391113281,
+   12.081325054168701
+  ],
+  "socket_palm_R": [
+   7.045760750770569,
+   8.436501026153564
+  ],
+  "socket_forearm_R": [
+   9.862065315246582,
+   12.104153633117676
+  ],
+  "socket_back": [
+   5.301922559738159,
+   12.024223804473877
+  ],
+  "socket_shin_L": [
+   22.89126068353653,
+   29.62619811296463
+  ],
+  "socket_belt_L": [
+   23.28971028327942,
+   22.582709789276123
+  ]
+ },
+ "sockets": {
+  "socket_temple_R": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "head"
+  },
+  "socket_forearm_L": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "forearm_L"
+  },
+  "socket_palm_R": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "hand_R"
+  },
+  "socket_forearm_R": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "forearm_R"
+  },
+  "socket_back": {
+   "dist_mm": 0.0,
+   "angle_deg": 1.3,
+   "len": 0.05,
+   "deform": false,
+   "parent": "chest"
+  },
+  "socket_shin_L": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "shin_L"
+  },
+  "socket_belt_L": {
+   "dist_mm": 0.0,
+   "angle_deg": 0.0,
+   "len": 0.05,
+   "deform": false,
+   "parent": "hips"
+  }
+ },
+ "materials": {
+  "ms_orox_cloth": 0.0,
+  "ms_orox_knit": 0.0,
+  "ms_orox_neoprene": 0.0,
+  "ms_orox_rubber": 0.0,
+  "orox_cornea_L": 0.0,
+  "orox_cornea_R": 0.0,
+  "orox_eye_L": 0.0,
+  "orox_eye_R": 0.0
+ },
+ "body_mats": [
+  "ms_orox_cloth",
+  "ms_orox_knit",
+  "ms_orox_neoprene",
+  "ms_orox_rubber"
+ ],
+ "vgroups": 25,
+ "zero_weight_verts": 0,
+ "shape_keys": [
+  "Basis",
+  "eye_blink",
+  "eye_squint_L",
+  "eye_squint_R",
+  "eye_wide",
+  "eye_angry",
+  "eye_sad",
+  "eye_tic",
+  "hood_low"
+ ]
+}

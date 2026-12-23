@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_mole_eye"
+cull_mode = 2
+albedo_color = Color(0.07843138, 0.0627451, 0.07843138, 1)
+metallic_specular = 0.6
+roughness = 0.15

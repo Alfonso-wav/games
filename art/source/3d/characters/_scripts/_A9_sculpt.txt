@@ -1,0 +1,93 @@
+# ---------- SCULPT: anatomical displacement along normals (A8b) ----------
+me = body.data; nv = len(me.vertices)
+co = np.empty(nv*3, dtype=np.float32); me.vertices.foreach_get('co', co); co = co.reshape(-1, 3)
+nm = np.empty(nv*3, dtype=np.float32); me.vertices.foreach_get('normal', nm); nm = nm.reshape(-1, 3)
+def sstep(a, b, v):
+    t = np.clip((v-a)/(b-a), 0, 1); return t*t*(3-2*t)
+def G(c, ax, pts=None):
+    pts = co if pts is None else pts
+    d = (pts - np.array(c)) / np.array(ax); return np.exp(-np.sum(d*d, axis=1)*2.0)
+def Gseg(A, B, w, pts=None):
+    pts = co if pts is None else pts
+    A = np.array(A); B = np.array(B); ab = B-A
+    t = np.clip(((pts-A) @ ab)/(ab @ ab), 0, 1); d = np.linalg.norm(pts-(A+t[:,None]*ab), axis=1)
+    return np.exp(-(d/w)**2)
+# crooked, mobile snout: slight lateral bend + droop (old break)
+co[:,0] += 0.014*sstep(-0.55, -0.83, co[:,1])
+x, y, z = co[:,0], co[:,1], co[:,2]
+SPD = {1: ((0.53,-0.33,0.47), (0.25,-0.35,-0.9), (0.55,0.8,0.15)), -1: ((-0.54,-0.42,0.56), (-0.2,-0.7,-0.6), (-0.55,0.8,0.1))}
+spades = np.zeros(nv, dtype=np.float32); palm = np.zeros(nv, dtype=np.float32); RELS = {}
+for s, (c, yd, zn) in SPD.items():
+    M = basis(yd, zn); Mi = np.array(M.inverted()); rel = (co - np.array(c)) @ Mi.T; RELS[s] = rel
+    inside = (np.abs(rel[:,0]) < 0.14) & (rel[:,1] > -0.11) & (rel[:,1] < 0.125) & (np.abs(rel[:,2]) < 0.06)
+    spades = np.maximum(spades, inside.astype(np.float32) * sstep(0.125, 0.07, np.sqrt((rel[:,0]/1.1)**2+rel[:,1]**2)))
+    palm = np.maximum(palm, inside.astype(np.float32) * (rel[:,2] > 0.0) * 1.0)
+lump = np.zeros(nv, dtype=np.float32); pore = np.zeros(nv, dtype=np.float32); n5 = np.zeros(nv, dtype=np.float32)
+for i in range(nv):
+    p = Vector(co[i])
+    lump[i] = noise.noise(p*7.0) * 0.5 + noise.noise(p*19.0) * 0.25
+    pore[i] = noise.cell(p*95.0)
+    n5[i] = noise.noise(p*4.0 + Vector((7, 3, 1)))
+snout = sstep(-0.62, -0.665, y) * (z < 1.0)
+sole = sstep(0.052, 0.040, z)
+anat = np.zeros(nv, dtype=np.float32)
+for sx in (1, -1):
+    # shoulder girdle / digger musculature
+    anat += 0.020*G((sx*0.41,-0.07,0.93),(0.13,0.13,0.13)) + 0.022*G((sx*0.16,0.12,1.03),(0.15,0.12,0.09))
+    anat += 0.016*G((sx*0.22,0.25,0.90),(0.12,0.06,0.13)) + 0.014*Gseg((sx*0.07,0.25,0.98),(sx*0.34,0.21,0.935),0.014)   # scapula + spine of scapula
+    anat += 0.012*G((sx*0.2,0.25,0.78),(0.10,0.06,0.10))                                                                   # infraspinatus
+    anat += 0.012*G((sx*0.15,-0.12,0.78),(0.13,0.06,0.10))                                                                 # pectoral
+    anat += 0.010*G((sx*0.27,0.12,0.66),(0.07,0.12,0.14))                                                                  # latissimus
+    anat -= 0.016*G((sx*0.27,0.00,0.53),(0.06,0.16,0.07))                                                                  # sunken flank (old, lean)
+    # ribs on the flanks
+    anat += 0.0055*np.maximum(0, np.sin((z-0.55)*2*np.pi/0.048))**2 * G((sx*0.27,-0.02,0.67),(0.07,0.20,0.14))
+    # skull: brow ridge, hollow cheek, sagging jowl
+    anat += 0.013*G((sx*0.075,-0.435,1.015),(0.06,0.045,0.03)) - 0.008*G((sx*0.085,-0.50,0.93),(0.05,0.07,0.04)) + 0.010*G((sx*0.10,-0.34,0.865),(0.07,0.09,0.05))
+# hips: left (bad) iliac crest juts, right thigh muscular, bony knee
+anat += 0.018*G((0.27,0.07,0.46),(0.06,0.09,0.06)) + 0.012*G((-0.19,0.0,0.38),(0.07,0.10,0.11)) + 0.010*G((-0.18,-0.12,0.30),(0.05,0.04,0.05))
+anat -= 0.008*G((0.19,0.03,0.30),(0.05,0.08,0.10))        # atrophied left thigh
+# arms: triceps/biceps, forearm flexor mass, bony elbows
+for sx, ey in ((1, 0.715), (-1, 0.70)):
+    anat += 0.016*G((sx*0.45,-0.05,0.80),(0.07,0.09,0.09)) + 0.012*G((sx*0.50,-0.22,0.64),(0.065,0.10,0.07)) + 0.014*G((sx*0.49,-0.085,ey),(0.04,0.04,0.04))
+# spine groove + vertebrae (dorsal hump)
+cxs = np.interp(z, [0.4, 0.58, 0.8, 1.0, 1.1], [0.03, 0.0, -0.05, -0.06, -0.04])
+back = sstep(0.10, 0.22, y) * sstep(0.45, 0.6, z) * (1 - sstep(1.0, 1.1, z))
+anat += back*(-0.012*np.exp(-((x-cxs)/0.022)**2) + 0.0045*np.maximum(0, np.sin(z*2*np.pi/0.05))**2*np.exp(-((x-cxs)/0.012)**2))
+# snout: deep transverse wrinkles, longitudinal grooves, Eimer papillae, nostrils, median line
+ang = np.arctan2(z-0.885, x-0.012*sstep(-0.55,-0.83,y))
+wave = np.sin((y*2*np.pi/0.0125) + lump*5.0 + np.sin(ang*3)*0.9)
+wr = snout * (0.0042*wave + 0.0016*np.sin(ang*9 + lump*3)*sstep(-0.66,-0.72,y) + 0.0013*pore*sstep(-0.70,-0.78,y))
+nose_disp = np.zeros(nv, dtype=np.float32)
+for sx in (1, -1):
+    nose_disp -= 0.010*G((sx*0.017+0.014,-0.834,0.879),(0.0085,0.012,0.008)) - 0.0*0
+    nose_disp += 0.003*G((sx*0.026+0.014,-0.82,0.884),(0.012,0.02,0.012))
+    nose_disp -= 0.004*G((sx*0.095,-0.475,0.995),(0.028,0.028,0.028))     # eye socket
+    nose_disp += 0.0035*G((sx*0.092,-0.472,0.998),(0.03,0.03,0.03))*0 
+nose_disp -= 0.0045*np.exp(-((x-0.012*sstep(-0.55,-0.83,y))/0.008)**2) * snout * (z > 0.87)    # median groove
+# eyelid bags (old, heavy)
+for sx in (1, -1):
+    anat += 0.006*G((sx*0.10,-0.468,0.972),(0.030,0.030,0.022))
+crease = 0.0022*np.sin((y*2*np.pi/0.019)+lump*4.0) * sstep(-0.40, -0.52, y) * sstep(-0.62, -0.55, y)*(z>0.9)
+# scars: snout (xy-line on top face), thigh
+ABx = np.array((0.06,-0.60)); Bx = np.array((-0.05,-0.745)); ab = Bx-ABx
+t = np.clip(((co[:,:2]-ABx) @ ab)/(ab @ ab), 0, 1); dsn = np.linalg.norm(co[:,:2]-(ABx+t[:,None]*ab), axis=1)
+scar_snout = np.exp(-(dsn/0.0042)**2) * (nm[:,2] > 0.25) * (z > 0.88)
+scar_thigh = G((0.275,0.03,0.375),(0.016,0.014,0.032))
+# spade: calluses, tendons, cracked horn
+cr = np.zeros(nv, dtype=np.float32)
+for i in np.nonzero(spades > 0.2)[0]:
+    cr[i] = abs(noise.noise(Vector(co[i])*34.0))
+crack = (1-np.clip(cr/0.06,0,1)) * spades
+pads = np.zeros(nv, dtype=np.float32)
+for s, rel in RELS.items():
+    for i in range(5):
+        xi = (i-2)*0.042
+        pads += 0.007*np.exp(-(((rel[:,0]-xi)/0.019)**2 + ((rel[:,1]-0.055)/0.02)**2 + ((rel[:,2]-0.034)/0.02)**2))
+    pads += 0.008*np.exp(-(((rel[:,0])/0.05)**2 + ((rel[:,1]+0.04)/0.045)**2 + ((rel[:,2]-0.034)/0.02)**2))
+    pads += 0.005*np.exp(-(((rel[:,0]-0.0)/0.07)**2 + ((rel[:,1]-0.0)/0.06)**2 + ((rel[:,2]+0.034)/0.02)**2)) * 0.5   # back-of-hand tendon swell
+disp = lump*0.0030*(1-spades*0.7) + anat + wr + nose_disp + crease + scar_snout*0.0016 + scar_thigh*0.0016 + 0.0009*pore*sole + pads*spades - 0.003*crack
+co2 = co + nm * disp[:,None]
+co2[:,0] += 0.0   # (positions after bend)
+me.vertices.foreach_set('co', co2.flatten()); me.update()
+co = co2.copy(); x, y, z = co[:,0], co[:,1], co[:,2]
+tree = BVHTree.FromObject(body, bpy.context.evaluated_depsgraph_get())

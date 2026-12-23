@@ -1,0 +1,25 @@
+{
+  "tarea": "T-396",
+  "sfx_tipo": "sfx",
+  "pico_objetivo_dbfs": -1.5,
+  "master": "WAV 24 bit 44.1 kHz estéreo",
+  "ogg": "libvorbis q6, 44.1 kHz",
+  "fade_out_ms": 20,
+  "modelo": "medium + same-l (Stable Audio 3)",
+  "referencia_nivel": {
+    "flag_throw_impact": -27.81,
+    "flag_whoosh": -19.75
+  },
+  "nota": "round-robin de flag_throw_impact / flag_whoosh; el cableado lo hace gameplay-programmer en T-392.1",
+  "nombre": "flag_whoosh_02",
+  "origen_candidato": "audio/source/_generated/flag_whoosh_v3.wav",
+  "semilla_origen": 1235775133,
+  "prompt": "candidato descartado de T-392.2 (prompt original, seed 1235775133)",
+  "procesado": {
+    "recorte": "ninguno (0,60 s)",
+    "ajuste_cuerpo_db": 1.68,
+    "ventana_pico_ms": 15,
+    "nota_nivel": "objetivo WAV -20,20 LUFS: el OGG q6 sube ~1,4 LU frente al WAV; OGG medido -18,7 LUFS, pico -1,6 dBFS (original OGG -19,2)"
+  },
+  "seleccion": "candidato descartado T-392.2 v3; cuerpo (fuera de 15 ms del pico) subido 1,68 dB; cola a -40 dB a 0,54 s (original 0,38 s)"
+}

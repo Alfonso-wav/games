@@ -1,0 +1,47 @@
+{
+  "sheet": "art/source/3d/_previews/T-391_can_0417_contact.png",
+  "grid": {
+    "cols": 2,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 640
+  },
+  "panels": [
+    {
+      "label": "3/4 frontal",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/1_tres_cuartos.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 72.88
+    },
+    {
+      "label": "perfil tapa y asa",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/2_perfil_tapa_asa.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 76.03
+    },
+    {
+      "label": "cenital interior",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/3_cenital_interior.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 63.53
+    },
+    {
+      "label": "detalle 0417",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/4_detalle_0417.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 36.89,
+      "L_p10": 3.12,
+      "L_p90": 67.06
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+ "input": "art/source/3d/props/can_0417.blend",
+ "pass": true,
+ "criterios": [
+  {
+   "id": "L1/dims",
+   "estado": "PASS",
+   "detalle": "medido [0.0784, 0.0826, 0.1758], min [0.074, 0.074, 0.16], max [0.09, 0.1, 0.195]"
+  },
+  {
+   "id": "L1/tris",
+   "estado": "PASS",
+   "detalle": "1084 de max 1200"
+  },
+  {
+   "id": "L1/tex_res",
+   "estado": "PASS",
+   "detalle": "lado mayor 1024 de max 1024 (3 texturas)"
+  },
+  {
+   "id": "L1/origin",
+   "estado": "PASS",
+   "detalle": "origen respecto a base_center = [0.0, 0.0021, 0.0] (tol 0.01)"
+  },
+  {
+   "id": "L1/prefixes",
+   "estado": "PASS",
+   "detalle": "ok"
+  },
+  {
+   "id": "L1/applied",
+   "estado": "PASS",
+   "detalle": "ok"
+  },
+  {
+   "id": "L1/principled",
+   "estado": "PASS",
+   "detalle": "1 materiales, Principled: ['ms_can_0417']"
+  },
+  {
+   "id": "L1/maps",
+   "estado": "PASS",
+   "detalle": "ok"
+  },
+  {
+   "id": "L1/materials_count",
+   "estado": "PASS",
+   "detalle": "1 de max 1"
+  },
+  {
+   "id": "L2/diametro",
+   "estado": "PASS",
+   "detalle": "diametro 0.0736 m, rango (0.073, 0.076) (franja z (0.02, 0.09), 150 vertices)"
+  },
+  {
+   "id": "L2/alto",
+   "estado": "PASS",
+   "detalle": "alto del objeto can_0417_body = 0.1130 m, objetivo 0.113 +-0.002"
+  },
+  {
+   "id": "L3",
+   "estado": "SKIP",
+   "detalle": "dientes del filo y ausencia de anilla: revision visual"
+  },
+  {
+   "id": "L4/bisagra+Y",
+   "estado": "PASS",
+   "detalle": "centro de la tapa en y = 0.0320 (debe ser > 0,03: detras)"
+  },
+  {
+   "id": "L4/angulo",
+   "estado": "PASS",
+   "detalle": "apertura 96.9 grados, rango (95.0, 100.0) +-3.0"
+  },
+  {
+   "id": "L5/grip_z",
+   "estado": "PASS",
+   "detalle": "Z = 0.1740, rango (0.17, 0.178)"
+  },
+  {
+   "id": "L5/grip_xy",
+   "estado": "PASS",
+   "detalle": "distancia al eje = 0.0016, max 0.005"
+  },
+  {
+   "id": "L5/grip_hijo",
+   "estado": "PASS",
+   "detalle": "padre = can_0417 (debe ser can_0417*)"
+  },
+  {
+   "id": "L6/base_plana",
+   "estado": "PASS",
+   "detalle": "apoyo a z=0.0000: 25 vertices, extension 0.071 x 0.071 (min 0.06)"
+  },
+  {
+   "id": "L6/abolladuras",
+   "estado": "SKIP",
+   "detalle": "van al normal, no en geometria: revision visual"
+  },
+  {
+   "id": "L7",
+   "estado": "SKIP",
+   "detalle": "oxido: mascara del atlas (no geometrico)"
+  },
+  {
+   "id": "L8",
+   "estado": "SKIP",
+   "detalle": "roughness del atlas (no geometrico)"
+  },
+  {
+   "id": "L9",
+   "estado": "SKIP",
+   "detalle": "pixel del albedo y 0417 en -Y (no geometrico)"
+  },
+  {
+   "id": "L11/glb_existe",
+   "estado": "PASS",
+   "detalle": "game/assets/models/props/can_0417.glb"
+  },
+  {
+   "id": "L11/glb_malla",
+   "estado": "PASS",
+   "detalle": "mallas: ['can_0417_body', 'can_0417_handle', 'can_0417_lid']"
+  },
+  {
+   "id": "L11/glb_grip",
+   "estado": "PASS",
+   "detalle": "nodos: ['can_0417_grip', 'can_0417']"
+  }
+ ]
+}

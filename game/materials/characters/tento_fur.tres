@@ -1,0 +1,37 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3]
+
+[ext_resource type="Shader" path="res://shaders/characters/dy_fur_shell_v2.gdshader" id="1_fur"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31_flow.png" id="2_flow"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31c_leg_density.png" id="3_dens"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31d_tip.png" id="4_tip"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31d_albedo.png" id="5_skin"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31d_orm.png" id="6_orm"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_v31d_normal.png" id="7_nrm"]
+[ext_resource type="Texture2D" path="res://assets/textures/tento_v31/tento_t626_hairdens.png" id="8_hdens"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_fur")
+shader_parameter/fur_length = 0.022
+; T-626.3: pelaje casi negro (el albedo del groom ya es 15/255; un fur_color claro lo aclararia).
+shader_parameter/fur_color = Color(0.0110, 0.0091, 0.0080, 1)
+shader_parameter/root_color = Color(0.0050, 0.0042, 0.0038, 1)
+; T-626.3: densidad suave de T-626.1 (calvas y cicatrices = 0, piel desnuda baja).
+shader_parameter/use_density_map = true
+shader_parameter/density_map = ExtResource("8_hdens")
+shader_parameter/use_baked_maps = true
+shader_parameter/fur_flow = ExtResource("2_flow")
+shader_parameter/fur_density = ExtResource("3_dens")
+shader_parameter/fur_tip = ExtResource("4_tip")
+shader_parameter/use_skin_maps = true
+shader_parameter/skin_albedo = ExtResource("5_skin")
+shader_parameter/skin_orm = ExtResource("6_orm")
+shader_parameter/skin_normal = ExtResource("7_nrm")
+shader_parameter/fur_darkness = 0.6
+shader_parameter/strand_value_variation = 0.6
+shader_parameter/graze_strength = 2.0
+shader_parameter/graze_exponent = 16.0
+shader_parameter/graze_secondary = 0.35
+shader_parameter/stiffness = 0.55
+shader_parameter/wind_strength = 0.0012
+shader_parameter/wind_speed = 0.6

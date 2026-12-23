@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bv204v8vscsyl"]
+
+[ext_resource type="Script" uid="uid://o6jbg5ml5ro7" path="res://scripts/mole/mole.gd" id="1_rpjd5"]
+[ext_resource type="Script" uid="uid://dq6a05cswaiu2" path="res://scripts/mole/placeholder_poser.gd" id="2_poser"]
+[ext_resource type="PackedScene" uid="uid://csaw7qc5y2vj7" path="res://assets/models/characters/mole_v2_block.glb" id="3_model"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jkyfm"]
+radius = 0.3
+height = 1.4
+
+[node name="Mole" type="CharacterBody3D" unique_id=1747353562 node_paths=PackedStringArray("animator")]
+floor_snap_length = 0.2
+script = ExtResource("1_rpjd5")
+animator = NodePath("Visual/Animator")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="." unique_id=348612557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_jkyfm")
+
+[node name="Visual" type="Node3D" parent="." unique_id=463212671]
+
+[node name="Pivot" type="Node3D" parent="Visual" unique_id=1416117096]
+
+[node name="Model" parent="Visual/Pivot" unique_id=1693479973 instance=ExtResource("3_model")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Animator" type="Node3D" parent="Visual" unique_id=1486345315 node_paths=PackedStringArray("target")]
+script = ExtResource("2_poser")
+target = NodePath("../Pivot")

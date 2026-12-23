@@ -1,0 +1,566 @@
+{
+ "door_study": [
+  1.226,
+  [
+   -0.46,
+   0.7,
+   0.595,
+   0.631
+  ]
+ ],
+ "door_bedroom": [
+  2.38,
+  [
+   -0.1,
+   2.0,
+   1.4,
+   0.98
+  ]
+ ],
+ "door_main": [
+  1.24,
+  [
+   -4.22,
+   1.0,
+   0.645,
+   0.595
+  ]
+ ],
+ "door_tower": [
+  1.19,
+  [
+   -4.26,
+   0.7,
+   0.595,
+   0.595
+  ]
+ ],
+ "h_study_door": [
+  2.045,
+  2.045,
+  2.045
+ ],
+ "h_bedroom_door": [
+  2.045,
+  2.045,
+  2.045
+ ],
+ "h_main_door": [
+  2.095,
+  2.095,
+  2.095
+ ],
+ "h_tower_door": [
+  2.095,
+  2.095,
+  2.095
+ ],
+ "steps_A": {
+  "zmin": 0.57,
+  "zmax": 0.6015,
+  "maxstep": 0.0306,
+  "at": [
+   -1.2263157894736842,
+   1.9947368421052631
+  ],
+  "nofloor": 0,
+  "n": 167
+ },
+ "steps_B": {
+  "zmin": 0.57,
+  "zmax": 0.6015,
+  "maxstep": 0.0308,
+  "at": [
+   -1.0,
+   -0.95
+  ],
+  "nofloor": 0,
+  "n": 212
+ },
+ "steps_C": {
+  "zmin": 3.87,
+  "zmax": 3.9015,
+  "maxstep": 0.0308,
+  "at": [
+   0.8,
+   1.35
+  ],
+  "nofloor": 0,
+  "n": 62
+ },
+ "clear_A": [
+  [
+   0.35,
+   -1.0,
+   0.18,
+   0.4
+  ],
+  [
+   0.35,
+   -1.0,
+   0.29,
+   0.4
+  ],
+  [
+   0.595,
+   -1.2,
+   -4.2,
+   0.4
+  ],
+  [
+   0.595,
+   -1.2,
+   -4.1,
+   0.4
+  ]
+ ],
+ "clear_B": [
+  [
+   0.35,
+   -1.0,
+   0.2,
+   0.4
+  ],
+  [
+   0.35,
+   -1.0,
+   0.3,
+   0.4
+  ],
+  [
+   0.595,
+   -1.0,
+   -0.6,
+   0.4
+  ],
+  [
+   0.595,
+   -1.0,
+   -0.6,
+   0.9
+  ]
+ ],
+ "clear_C": [
+  [
+   0.585,
+   -0.2,
+   1.06,
+   0.9
+  ],
+  [
+   0.585,
+   -0.2,
+   1.06,
+   0.4
+  ],
+  [
+   0.585,
+   -0.1,
+   1.06,
+   0.4
+  ],
+  [
+   0.585,
+   -0.1,
+   1.06,
+   0.9
+  ]
+ ],
+ "estanqueidad": {
+  "recibidor": {
+   "escapan": 14,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1486,
+   "ej": []
+  },
+  "recib_E": {
+   "escapan": 1,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1499,
+   "ej": []
+  },
+  "estudio": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "estudio_W": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "dormitorio": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "pasillo": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "pasillo_S": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "torre": {
+   "escapan": 0,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1500,
+   "ej": []
+  },
+  "corredor_estudio": {
+   "escapan": 16,
+   "fuera_puerta": 0,
+   "backface_first_hits": 0,
+   "hits": 1484,
+   "ej": []
+  }
+ },
+ "grosor_muros": [
+  [
+   "estudio",
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   2.5,
+   "caras:",
+   0.2
+  ],
+  [
+   "estudio",
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   2.5,
+   "caras:",
+   0.2
+  ],
+  [
+   "estudio",
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   null
+  ],
+  [
+   "estudio",
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   2.0,
+   "caras:",
+   3.9
+  ],
+  [
+   "dormitorio",
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   2.3,
+   "caras:",
+   2.0
+  ],
+  [
+   "dormitorio",
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   null
+  ],
+  [
+   "dormitorio",
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   2.1,
+   "caras:",
+   0.2
+  ],
+  [
+   "dormitorio",
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   2.1,
+   "caras:",
+   0.2
+  ],
+  [
+   "recibidor",
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   3.7,
+   "caras:",
+   0.2
+  ],
+  [
+   "recibidor",
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   3.8,
+   "caras:",
+   0.2
+  ],
+  [
+   "recibidor",
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   1.7,
+   "caras:",
+   0.2
+  ],
+  [
+   "recibidor",
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   null
+  ],
+  [
+   "pasillo",
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   0.8,
+   "caras:",
+   0.2
+  ],
+  [
+   "pasillo",
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   5.7,
+   "caras:",
+   0.2
+  ],
+  [
+   "pasillo",
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   1.9,
+   "caras:",
+   0.2
+  ],
+  [
+   "pasillo",
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   1.6,
+   "caras:",
+   0.2
+  ],
+  [
+   "torre",
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   0.8,
+   "caras:",
+   0.2
+  ],
+  [
+   "torre",
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   0.8,
+   "caras:",
+   0.2
+  ],
+  [
+   "torre",
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   4.9,
+   "caras:",
+   0.2
+  ],
+  [
+   "torre",
+   [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   null
+  ]
+ ],
+ "caras_duplicadas": {
+  "n": 1833,
+  "ej": [
+   [
+    [
+     -4.066,
+     3.998,
+     5.584,
+     0.71,
+     0.0,
+     -0.71
+    ],
+    [
+     "bedroom_props_soot.004",
+     "bedroom_props_soot.004"
+    ]
+   ],
+   [
+    [
+     -4.05,
+     3.998,
+     5.623,
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    [
+     "bedroom_props_soot.004",
+     "bedroom_props_soot.004"
+    ]
+   ],
+   [
+    [
+     -4.034,
+     3.998,
+     5.584,
+     0.71,
+     0.0,
+     0.71
+    ],
+    [
+     "bedroom_props_soot.004",
+     "bedroom_props_soot.004"
+    ]
+   ],
+   [
+    [
+     -0.202,
+     4.098,
+     4.029,
+     0.33,
+     0.33,
+     0.89
+    ],
+    [
+     "bedroom_shell_burnt.x",
+     "bedroom_shell_burnt.y"
+    ]
+   ],
+   [
+    [
+     -0.201,
+     4.098,
+     4.028,
+     0.89,
+     0.33,
+     0.33
+    ],
+    [
+     "bedroom_shell_burnt.x",
+     "bedroom_shell_burnt.y"
+    ]
+   ],
+   [
+    [
+     -0.202,
+     4.099,
+     4.028,
+     0.33,
+     0.89,
+     0.33
+    ],
+    [
+     "bedroom_shell_burnt.x",
+     "bedroom_shell_burnt.y"
+    ]
+   ],
+   [
+    [
+     -0.202,
+     4.098,
+     3.901,
+     0.33,
+     0.33,
+     -0.89
+    ],
+    [
+     "bedroom_shell_burnt.x",
+     "bedroom_shell_burnt.y"
+    ]
+   ],
+   [
+    [
+     -0.202,
+     4.099,
+     3.902,
+     0.33,
+     0.89,
+     -0.33
+    ],
+    [
+     "bedroom_shell_burnt.x",
+     "bedroom_shell_burnt.y"
+    ]
+   ]
+  ]
+ },
+ "n_objetos": 201
+}

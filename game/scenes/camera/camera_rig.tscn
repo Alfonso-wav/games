@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://u8r0n5pi7ooq"]
+
+[ext_resource type="Script" uid="uid://pv4yoyb365m6" path="res://scripts/camera/camera_rig.gd" id="1_tr2gj"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttr_dof"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 21.8
+dof_blur_far_transition = 6.0
+dof_blur_amount = 0.3
+
+[node name="CameraRig" type="Node3D" unique_id=1243405720]
+script = ExtResource("1_tr2gj")
+
+[node name="Yaw" type="Node3D" parent="." unique_id=2036206448]
+
+[node name="Pitch" type="Node3D" parent="Yaw" unique_id=974266563]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[node name="Camera" type="Camera3D" parent="Yaw/Pitch" unique_id=485283684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+attributes = SubResource("CameraAttr_dof")
+current = true
+fov = 60.0

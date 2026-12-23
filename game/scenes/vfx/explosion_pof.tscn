@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/vfx/explosion_pof.gd" id="1_pof"]
+[ext_resource type="Shader" path="res://shaders/fx/dy_smoke_billboard.gdshader" id="2_smoke"]
+[ext_resource type="Shader" path="res://shaders/fx/dy_spark_streak.gdshader" id="3_spark"]
+[ext_resource type="Material" path="res://materials/vfx/explosion_debris.tres" id="4_debris"]
+
+[sub_resource type="ShaderMaterial" id="Mat_smoke"]
+render_priority = 1
+shader = ExtResource("2_smoke")
+
+[sub_resource type="ShaderMaterial" id="Mat_spark"]
+render_priority = 2
+shader = ExtResource("3_spark")
+
+[sub_resource type="QuadMesh" id="Mesh_quad"]
+size = Vector2(1, 1)
+
+[sub_resource type="MultiMesh" id="MM_smoke"]
+transform_format = 1
+use_colors = true
+use_custom_data = true
+mesh = SubResource("Mesh_quad")
+
+[sub_resource type="MultiMesh" id="MM_sparks"]
+transform_format = 1
+use_custom_data = true
+mesh = SubResource("Mesh_quad")
+
+[sub_resource type="MultiMesh" id="MM_debris"]
+transform_format = 1
+use_colors = true
+
+[node name="ExplosionPof" type="Node3D"]
+script = ExtResource("1_pof")
+
+[node name="Debris" type="MultiMeshInstance3D" parent="."]
+material_override = ExtResource("4_debris")
+multimesh = SubResource("MM_debris")
+
+[node name="Smoke" type="MultiMeshInstance3D" parent="."]
+material_override = SubResource("Mat_smoke")
+cast_shadow = 0
+multimesh = SubResource("MM_smoke")
+
+[node name="Sparks" type="MultiMeshInstance3D" parent="."]
+material_override = SubResource("Mat_spark")
+cast_shadow = 0
+multimesh = SubResource("MM_sparks")
+
+[node name="FlashLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+light_color = Color(1, 0.76, 0.52, 1)
+light_energy = 30.0
+light_volumetric_fog_energy = 0.5
+light_specular = 0.6
+shadow_enabled = true
+omni_range = 8.0
+omni_attenuation = 1.4

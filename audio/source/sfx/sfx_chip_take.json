@@ -1,0 +1,19 @@
+{
+  "kind": "generate+cut",
+  "audio_type": "sfx",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "ogg": "game/assets/audio/sfx/orox/sfx_chip_take.ogg",
+  "ogg_quality_libvorbis": 6,
+  "created": "2026-12-16",
+  "tarea": "T-273.3 / T-276",
+  "task": "T-273.3 S2",
+  "raw": "audio/source/_generated/sfx_chip_take_v1.wav",
+  "seed": 2741,
+  "cut": "0-0.5 s, fade 30 ms",
+  "target_peak_dbfs": -12,
+  "measured_lufs": -33.4,
+  "ogg_peak_dbfs": -12
+}

@@ -1,0 +1,70 @@
+{
+  "_nota": "Orox aparcado (T-364, CEO 2026-12-17). No se lee con use_orox = false.",
+  "version": 2,
+  "task": "T-171b",
+  "source": "T-165 (orox_block_rig.glb, 30 fps)",
+  "fps": 30,
+  "clips": {
+    "idle": { "name": "idle", "length_s": 3.0, "loop": true, "author_speed_mps": 0.0 },
+    "walk": { "name": "walk", "frames": 16, "length_s": 0.533, "loop": true, "author_speed_mps": 0.97, "stance_excursion_m": 0.32, "steps_per_cycle": 2, "duty": 0.62 },
+    "run":  { "name": "run",  "frames": 12, "length_s": 0.4,   "loop": true, "author_speed_mps": 2.25, "stance_excursion_m": 0.36, "steps_per_cycle": 2, "duty": 0.40 }
+  },
+  "thresholds_mps": {
+    "idle_exit": 0.15,
+    "idle_enter": 0.08,
+    "blend_start": 1.30,
+    "blend_end": 1.70
+  },
+  "speed_scale": {
+    "walk": { "formula": "speed / 0.97", "min": 0.35, "max": 1.30 },
+    "run":  { "formula": "speed / 2.25", "min": 0.75, "max": 1.0 },
+    "idle": 1.0
+  },
+  "blend_times_s": {
+    "idle_to_walk": 0.18,
+    "walk_to_idle": 0.25,
+    "walk_to_run": 0.20,
+    "run_to_walk": 0.25,
+    "run_to_idle": 0.30,
+    "action_in": 0.10,
+    "action_out": 0.20
+  },
+  "min_target_speed_mps": 0.34,
+  "idle_min_dwell_s": 0.1,
+  "blend_space": {
+    "points_mps": { "walk": 0.97, "run": 2.25 },
+    "min_space": 0.0,
+    "max_space": 2.25,
+    "blend_mode": "interpolated",
+    "sync_mode": "cyclic_mutable",
+    "input_mapping": "blend_position = lerp(points_mps.walk, points_mps.run, clamp((v - thresholds_mps.blend_start) / (thresholds_mps.blend_end - thresholds_mps.blend_start), 0, 1))"
+  },
+  "speed_smoothing": { "accel_mps2": 6.0, "decel_mps2": 8.0 },
+  "max_speed_mps": 2.25,
+  "walk_speed_mps": 0.97,
+  "footsteps": {
+    "walk": {
+      "contact_frames": [0, 8],
+      "contact_times_s": [0.0, 0.267],
+      "foot": ["L", "R"],
+      "toe_off_frames": [10, 2],
+      "sfx_prefix": "orox_step_walk_",
+      "steps_per_s_at_author_speed": 3.75
+    },
+    "run": {
+      "contact_frames": [0, 6],
+      "contact_times_s": [0.0, 0.2],
+      "foot": ["L", "R"],
+      "toe_off_frames": [5, 11],
+      "sfx_prefix": "orox_step_run_",
+      "steps_per_s_at_author_speed": 5.0
+    },
+    "phase_contacts": [0.0, 0.5],
+    "phase_contact_feet": ["L", "R"],
+    "min_interval_s": 0.12,
+    "blend_source_weight_min": 0.5,
+    "levels_note": "niveles: game/scripts/autoload/audio.gd (orox_step_walk_db, orox_step_run_db); T-182",
+    "pitch_jitter": 0.04,
+    "no_repeat_last": true
+  }
+}

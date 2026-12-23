@@ -1,0 +1,31 @@
+{
+  "kind": "generate",
+  "title": "tento_throw_effort",
+  "original_idea": "Esfuerzo del lanzamiento sin voz humana: exhalación mecánica, servo o fuelle viejo (T-429).",
+  "audio_type": "sfx",
+  "prompt": "Mechanical effort exhale from an old bellows or worn servo, a single short pressurized hiss with a rising push and release, no human voice, no breath.",
+  "prompt_used": "TrackType: SFX, Mechanical effort exhale from an old bellows or worn servo, a single short pressurized hiss with a rising push and release, no human voice, no breath, old leather bellows and worn pneumatic servo, single short exhale: pressure builds for 0.2 seconds then vents with a dry release, 0.5 seconds total, dusty metal, rubber seal, hissing air, mechanical grit, dry, close, mono, minimal room, cold industrial.",
+  "sound_fields": {
+    "source": "old leather bellows and worn pneumatic servo",
+    "action": "single short exhale: pressure builds for 0.2 seconds then vents with a dry release, 0.5 seconds total",
+    "material": "dusty metal, rubber seal, hissing air, mechanical grit",
+    "space": "dry, close, mono, minimal room, cold industrial"
+  },
+  "bpm": null,
+  "seconds": 0.6,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 1336139861,
+  "candidate": 1,
+  "file": "tento_throw_effort_v1.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-18T09:30:47",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -8.22,
+  "raw_peak_dbfs": -8.22,
+  "ceiling_gain_db": 0.0
+}

@@ -1,0 +1,287 @@
+{
+ "oak": {
+  "size": 2048,
+  "tile_m": 2.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.411,
+   0.307,
+   0.212
+  ],
+  "rough_min": 0.3,
+  "rough_max": 0.95,
+  "rough_std": 0.09,
+  "metal_mean": 0.0,
+  "nplank": 10
+ },
+ "walnut": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.286,
+   0.199,
+   0.16
+  ],
+  "rough_min": 0.3,
+  "rough_max": 0.895,
+  "rough_std": 0.09,
+  "metal_mean": 0.0,
+  "nplank": 4
+ },
+ "mahog": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.349,
+   0.182,
+   0.141
+  ],
+  "rough_min": 0.3,
+  "rough_max": 0.83,
+  "rough_std": 0.087,
+  "metal_mean": 0.0,
+  "nplank": 4
+ },
+ "burnt": {
+  "size": 1024,
+  "tile_m": 1.0,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.198,
+   0.152,
+   0.114
+  ],
+  "rough_min": 0.5,
+  "rough_max": 0.97,
+  "rough_std": 0.099,
+  "metal_mean": 0.0,
+  "nplank": 6
+ },
+ "brass": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.616,
+   0.477,
+   0.226
+  ],
+  "rough_min": 0.2,
+  "rough_max": 0.45,
+  "rough_std": 0.07,
+  "metal_mean": 1.0,
+  "nplank": 0
+ },
+ "copper": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.626,
+   0.382,
+   0.244
+  ],
+  "rough_min": 0.25,
+  "rough_max": 0.6,
+  "rough_std": 0.077,
+  "metal_mean": 0.981,
+  "nplank": 0
+ },
+ "iron": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.434,
+   0.427,
+   0.444
+  ],
+  "rough_min": 0.35,
+  "rough_max": 0.92,
+  "rough_std": 0.11,
+  "metal_mean": 0.587,
+  "nplank": 0
+ },
+ "rust": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.432,
+   0.253,
+   0.148
+  ],
+  "rough_min": 0.55,
+  "rough_max": 0.97,
+  "rough_std": 0.083,
+  "metal_mean": 0.174,
+  "nplank": 0
+ },
+ "soot": {
+  "size": 512,
+  "tile_m": 1.0,
+  "px_per_m": 512.0,
+  "albedo_mean": [
+   0.294,
+   0.279,
+   0.264
+  ],
+  "rough_min": 0.7,
+  "rough_max": 0.98,
+  "rough_std": 0.051,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "plaster": {
+  "size": 1024,
+  "tile_m": 2.0,
+  "px_per_m": 512.0,
+  "albedo_mean": [
+   0.495,
+   0.45,
+   0.394
+  ],
+  "rough_min": 0.7,
+  "rough_max": 0.97,
+  "rough_std": 0.042,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "paper": {
+  "size": 1024,
+  "tile_m": 2.0,
+  "px_per_m": 512.0,
+  "albedo_mean": [
+   0.375,
+   0.397,
+   0.284
+  ],
+  "rough_min": 0.4,
+  "rough_max": 0.95,
+  "rough_std": 0.093,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "leather": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.337,
+   0.185,
+   0.128
+  ],
+  "rough_min": 0.25,
+  "rough_max": 0.886,
+  "rough_std": 0.076,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "leatherb": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.216,
+   0.157,
+   0.114
+  ],
+  "rough_min": 0.25,
+  "rough_max": 0.798,
+  "rough_std": 0.075,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "cloth": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.315,
+   0.373,
+   0.427
+  ],
+  "rough_min": 0.702,
+  "rough_max": 0.98,
+  "rough_std": 0.041,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "blanket": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.402,
+   0.192,
+   0.173
+  ],
+  "rough_min": 0.72,
+  "rough_max": 0.98,
+  "rough_std": 0.039,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "bone": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.723,
+   0.655,
+   0.518
+  ],
+  "rough_min": 0.25,
+  "rough_max": 0.85,
+  "rough_std": 0.101,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "stain": {
+  "size": 512,
+  "tile_m": 1.0,
+  "px_per_m": 512.0,
+  "albedo_mean": [
+   0.256,
+   0.185,
+   0.134
+  ],
+  "rough_min": 0.2,
+  "rough_max": 0.8,
+  "rough_std": 0.128,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "enamel": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.68,
+   0.639,
+   0.54
+  ],
+  "rough_min": 0.2,
+  "rough_max": 0.85,
+  "rough_std": 0.098,
+  "metal_mean": 0.0,
+  "nplank": 0
+ },
+ "linen": {
+  "size": 512,
+  "tile_m": 0.5,
+  "px_per_m": 1024.0,
+  "albedo_mean": [
+   0.461,
+   0.433,
+   0.372
+  ],
+  "rough_min": 0.724,
+  "rough_max": 0.98,
+  "rough_std": 0.04,
+  "metal_mean": 0.0,
+  "nplank": 0
+ }
+}

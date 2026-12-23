@@ -1,0 +1,31 @@
+{
+  "kind": "generate",
+  "title": "orox_suit_rustle_01",
+  "original_idea": "foley del traje del Orox v3: roce de neopreno grueso, seco y discreto",
+  "audio_type": "sfx",
+  "prompt": "Realistic close-up foley of heavy matte neoprene cloth rubbing once, dry and muffled, dark room, no cartoon effects.",
+  "prompt_used": "TrackType: SFX, Realistic close-up foley of heavy matte neoprene cloth rubbing once, dry and muffled, dark room, no cartoon effects, thick matte neoprene wetsuit fabric, one slow rub and fold of the fabric against itself, soft friction that ends quickly, matte rubbery foam with fine woven texture, muffled, low-mid frequencies, no shine, no squeak, dark indoor room, very close microphone, dry, no reverb, no background.",
+  "sound_fields": {
+    "source": "thick matte neoprene wetsuit fabric",
+    "action": "one slow rub and fold of the fabric against itself, soft friction that ends quickly",
+    "material": "matte rubbery foam with fine woven texture, muffled, low-mid frequencies, no shine, no squeak",
+    "space": "dark indoor room, very close microphone, dry, no reverb, no background"
+  },
+  "bpm": null,
+  "seconds": 1.2,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 2202,
+  "candidate": 2,
+  "file": "orox_suit_rustle_01_v2.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-16T23:11:30",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -7.5,
+  "raw_peak_dbfs": -7.5,
+  "ceiling_gain_db": 0.0
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "generate",
+  "title": "orox_eye_hum_02",
+  "original_idea": "Zumbido de neón para los ojos esféricos del Orox v3: hum de tubo o balasto, bucle sutil, eléctrico, frío y lúgubre.",
+  "audio_type": "sfx",
+  "prompt": "",
+  "prompt_used": "TrackType: SFX, cold neon sign transformer humming inside a glass tube, high-voltage buzz of a dead-cold sign, continuous steady hum with a slow unstable wobble and occasional soft electrical crackle, no attack, no silence, seamless drone that breathes, thin, cold blue-white buzz, high harmonics, slightly metallic, dark and tense, not playful, tiny dark enclosure, extreme close-up, dry, no reverb, no room echo.",
+  "sound_fields": {
+    "source": "cold neon sign transformer humming inside a glass tube, high-voltage buzz of a dead-cold sign",
+    "action": "continuous steady hum with a slow unstable wobble and occasional soft electrical crackle, no attack, no silence, seamless drone that breathes",
+    "material": "thin, cold blue-white buzz, high harmonics, slightly metallic, dark and tense, not playful",
+    "space": "tiny dark enclosure, extreme close-up, dry, no reverb, no room echo"
+  },
+  "bpm": null,
+  "seconds": 8,
+  "negative_prompt": null,
+  "cfg": 1,
+  "steps": 8,
+  "variations": 1,
+  "seed": 2172,
+  "seed_status": "CONFIRMADA (T-250, regresión por ventanas con numpy, L-242): prompt_used idéntico al de audio/source/_generated/orox_eye_hum_raw_02.wav.json (seed 2172); el WAV de 8 s es el raw de 10 s en 0,5–8,0 s al mismo índice de muestra (desfase 0), con ganancia constante y residuo 0,00000 % (ganancia 1,0471). La cabeza 0–0,5 s es el crossfade de cola (mezcla de raw 0–0,5 s y raw 8,0–8,5 s).",
+  "generation": "confirmada (T-250): recorte de 8 s de audio/source/_generated/orox_eye_hum_raw_02.wav (generado 2026-12-16T22:40:52, sa3-torch, medium + same-l)",
+  "raw_source": "audio/source/_generated/orox_eye_hum_raw_02.wav",
+  "raw_seconds": 10,
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-16T22:40:52",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "post_notes": "Sin rotación de bucle ni recodificación registradas en T-232 (_02 intacto según T-228 y T-232).",
+  "seed_check": {
+    "task": "T-250",
+    "supersedes": "T-241 (método con stdlib, sin numpy)",
+    "method": "regresión por ventanas de 0,5 s con numpy: para cada ventana del WAV final, búsqueda de desfase libre sobre el raw (sin suponer el mismo índice), ajuste de ganancia por mínimos cuadrados, correlación y residuo; cabeza ajustada con dos regresores (raw 0–0,5 s y raw 8,0–8,5 s)",
+    "result": "coincide",
+    "umbral": "corr >= 0,999 y residuo < 1 % en las ventanas fuera de la cabeza",
+    "medido": {
+      "desfase_muestras": 0,
+      "ventanas_fuera_de_cabeza": "15 de 15 con corr 1,00000 y residuo 0,00000 %",
+      "ganancia": "ganancia 1,0471",
+      "control_cruzado": "corr 0,00 al cruzar raw_01 y raw_02 con el final del otro"
+    }
+  },
+  "post_t266": {
+    "task": "T-266",
+    "gain_db": 3.4,
+    "source_wav": "audio/source/sfx/orox_eye_hum_02.wav",
+    "ogg": "game/assets/audio/sfx/orox/orox_eye_hum_02.ogg",
+    "ogg_quality_libvorbis": 10,
+    "target_lufs": -20.5,
+    "measured_lufs": -20.5,
+    "ogg_peak_dbfs": -14.8,
+    "loop_import": "loop=true (ya en orox/orox_eye_hum_02.ogg.import desde T-228)",
+    "seam_ratio_doubled_ogg": "ch0 9.41 / ch1 10.14 (NO pasa <2; salto de ~0,002 en el corte, -61 dBFS; sin escucha)",
+    "note": "Encoder ffmpeg directo (process_audio no tiene ganancia fija; L-170/T-176b). Publicado en sfx/orox/ (ruta que usan game/data y design/data), no en sfx/ plano."
+  },
+  "post_t271": {
+    "task": "T-271",
+    "method": "rotacion del bucle maestro (offset 184320 muestras, modulo N=352800) antes de codificar; ganancia +3.4 dB, libvorbis q10, sin recortar la cabeza",
+    "gain_db": 3.4,
+    "rotation_samples": 184320,
+    "ogg": "game/assets/audio/sfx/orox/orox_eye_hum_02.ogg",
+    "ogg_quality_libvorbis": 10,
+    "backup_previo": "audio/source/sfx/_orig/orox_eye_hum_02_orig_t266.ogg",
+    "measured_lufs": -20.6,
+    "target_lufs": -20.5,
+    "tolerance_lufs": 0.5,
+    "ogg_peak_dbfs": -14.8,
+    "seam_ratio_doubled_ogg": {
+      "ch0": 1.33,
+      "ch1": 1.59,
+      "threshold": 2,
+      "pass": true,
+      "metodo": "ffmpeg f32le, doble bucle, d2 en N-1,N / RMS d2 +-4096 excl. +-8"
+    },
+    "nota": "Candidato r=2048 (1.62/0.60) descartado por margen menor. Verificado solo con ffmpeg; Godot no verificado (editor no usado)."
+  }
+}

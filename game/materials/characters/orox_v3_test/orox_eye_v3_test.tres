@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/characters/orox_eye.gdshader" id="1_eye"]
+
+[resource]
+resource_name = "orox_eye_v3_test"
+render_priority = 0
+shader = ExtResource("1_eye")
+shader_parameter/iris_color = Color(0.102, 0.431, 1, 1)
+shader_parameter/iris_energy = 3.5
+shader_parameter/core_color = Color(0.784, 0.894, 1, 1)
+shader_parameter/core_energy = 7.0
+shader_parameter/core_scale = 1.0
+shader_parameter/hue_guard = 0.0

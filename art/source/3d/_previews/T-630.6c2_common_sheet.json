@@ -1,0 +1,355 @@
+{
+ "tarea": "T-630.6c2",
+ "hoja": "T-630.6c2_common_sheet.png (1440x1800, 3x3, paneles 480x600, sin etiquetas)",
+ "paneles_orden": [
+  "frente",
+  "espalda",
+  "tres_cuartos",
+  "bufanda_cuello_izquierda",
+  "botas_tobillo",
+  "cinturon",
+  "parche_grapas",
+  "muslos",
+  "retrato"
+ ],
+ "triangulos_bloques": {
+  "cuerpo_piel": {
+   "tris": 12145
+  },
+  "ojos_y_parpados": {
+   "tris": 1300
+  },
+  "cuerpo_y_ojos": {
+   "tris": 13445,
+   "tope": 13500
+  },
+  "ropa_1_a_6": {
+   "tris": 10285,
+   "tope": 11000
+  },
+  "torno": {
+   "tris": 1970,
+   "tope": 2000
+  },
+  "geofono_y_cartuchos": {
+   "tris": 556,
+   "tope": 1500
+  },
+  "correaje_y_hombrera": {
+   "tris": 936,
+   "tope": 1000
+  },
+  "total_sin_pelo": {
+   "tris": 27192,
+   "tope": 29000
+  },
+  "pelo_aparte": 7312,
+  "total_escena": 34504
+ },
+ "triangulos_recuento_script": {
+  "por_malla": {
+   "TinyHuman_body": 12145,
+   "beard_strands": 1300,
+   "brow_strands": 492,
+   "equip_thread": 1246,
+   "equip_winch": 724,
+   "eye_L": 350,
+   "eye_L_lid": 300,
+   "eye_R": 350,
+   "eye_R_lid": 300,
+   "hair_cards": 5520,
+   "outfit_boots": 960,
+   "outfit_soles": 292,
+   "outfit_trousers": 1201,
+   "v4_ataduras_mangas": 448,
+   "v4_cana_botas": 800,
+   "v4_cinturon": 224,
+   "v4_coraza": 2532,
+   "v4_diagonal": 224,
+   "v4_geofono": 112,
+   "v4_geofono_membrana": 96,
+   "v4_geofono_oliva": 48,
+   "v4_geofono_tubo": 300,
+   "v4_grapas": 112,
+   "v4_hebilla": 116,
+   "v4_hombrera": 120,
+   "v4_hombrera_remaches": 60,
+   "v4_mangas": 1916,
+   "v4_parche": 80,
+   "v4_rodete": 1160,
+   "v4_rodilleras": 464,
+   "v4_rodilleras_tiras": 512
+  },
+  "bloques": {
+   "cuerpo (piel) + ojos": 12145,
+   "ojos": 1300,
+   "pelo (aparte)": 7312,
+   "ropa 1-6": 10285,
+   "torno": 1970,
+   "geofono y cartuchos": 556,
+   "correaje y hombrera": 936
+  },
+  "sin_pelo": 27192
+ },
+ "medidas": {
+  "silueta": {
+   "bbox_orig": [
+    44.55,
+    29.31,
+    100.08
+   ],
+   "bbox_nuevo": [
+    44.64,
+    29.31,
+    99.78
+   ],
+   "dif_max_perfil_mm": 2.27,
+   "dif_media_perfil_mm": 0.56
+  },
+  "cuerpo": {
+   "grupos_antes": 66,
+   "grupos_ahora": 66,
+   "mismos_nombres": true,
+   "shape_keys_antes": 0,
+   "shape_keys_ahora": 0,
+   "vertices_sin_peso": 0
+  },
+  "medidas": {
+   "coraza_largo_centro_delante": 35.43,
+   "coraza_largo_centro_detras": 35.23,
+   "coraza_bbox": [
+    22.38,
+    15.82,
+    39.03
+   ],
+   "rodete_alto": 6.02,
+   "rodete_bbox": [
+    12.68,
+    13.03,
+    6.02
+   ],
+   "suela_espesor": 1.94,
+   "pantalon_bbox": [
+    28.02,
+    12.09,
+    44.22
+   ],
+   "pantalon_z": [
+    5.28,
+    49.5
+   ],
+   "cana_z": [
+    10.0,
+    21.6
+   ],
+   "hombrera_largo_j": 13.99,
+   "hombrera_ancho_i": 10.95,
+   "hombrera_grosor_centro_sobre_manga": 0.45,
+   "hombrera_vertices": 73,
+   "hombrera_bbox_pca": [
+    11.46,
+    10.68,
+    4.74
+   ],
+   "grapas_largo_barras": [
+    10.28,
+    10.28,
+    10.28,
+    10.28
+   ],
+   "hebilla_alto": 8.0,
+   "hebilla_ancho_cuerda": 9.68,
+   "cinturon_alto": 8.0,
+   "cinturon_grosor": 1.0,
+   "cinturon_ancho_perfil": 8.0,
+   "geofono_dims_pca": [
+    9.99,
+    9.99,
+    3.0
+   ],
+   "rodillera_alto": 13.0,
+   "rodillera_ancho_pca": [
+    17.22,
+    12.08,
+    8.19
+   ],
+   "rodillera_dist_max_a_pantalon": 2.28,
+   "tiras_cruzan_centro": false,
+   "tiras_x_min_abs": 1.22,
+   "tiras_z": [
+    20.81,
+    38.99
+   ]
+  },
+  "distancias": {
+   "REST:v4_cinturon": {
+    "min": -2.09,
+    "p10": 0.0,
+    "med": 1.66,
+    "p90": 4.05,
+    "max": 5.6
+   },
+   "REST:v4_diagonal": {
+    "min": -0.49,
+    "p10": -0.08,
+    "med": 1.1,
+    "p90": 5.13,
+    "max": 9.12
+   },
+   "REST:v4_hebilla": {
+    "min": -0.48,
+    "p10": -0.33,
+    "med": 0.94,
+    "p90": 1.58,
+    "max": 1.73
+   },
+   "REST:v4_parche": {
+    "min": -0.47,
+    "p10": -0.26,
+    "med": 1.07,
+    "p90": 2.57,
+    "max": 2.85
+   },
+   "REST:v4_grapas": {
+    "min": -1.1,
+    "p10": -0.85,
+    "med": -0.4,
+    "p90": 0.2,
+    "max": 0.24
+   },
+   "REST:v4_geofono": {
+    "min": -0.03,
+    "p10": 0.38,
+    "med": 2.96,
+    "p90": 4.69,
+    "max": 4.91
+   },
+   "REST:v4_ataduras_mangas": {
+    "min": -0.17,
+    "p10": 0.29,
+    "med": 1.68,
+    "p90": 4.24,
+    "max": 6.22
+   },
+   "REST:v4_hombrera": {
+    "min": -1.13,
+    "p10": -0.17,
+    "med": 0.24,
+    "p90": 0.75,
+    "max": 1.07
+   },
+   "REST:v4_rodilleras": {
+    "min": -0.33,
+    "p10": 0.21,
+    "med": 0.93,
+    "p90": 2.15,
+    "max": 2.31
+   },
+   "REST:v4_rodilleras_tiras": {
+    "min": -0.39,
+    "p10": -0.16,
+    "med": 0.25,
+    "p90": 0.9,
+    "max": 1.35
+   },
+   "REST:v4_cana_botas": {
+    "min": -0.3,
+    "p10": -0.06,
+    "med": 0.51,
+    "p90": 1.02,
+    "max": 1.29
+   },
+   "REST:outfit_boots": {
+    "min": -4.42,
+    "p10": -0.02,
+    "med": 2.49,
+    "p90": 6.23,
+    "max": 6.39
+   },
+   "POSE:v4_cinturon": {
+    "min": -2.17,
+    "p10": 0.13,
+    "med": 1.46,
+    "p90": 4.24,
+    "max": 5.62
+   },
+   "POSE:v4_diagonal": {
+    "min": -3.34,
+    "p10": -0.08,
+    "med": 1.05,
+    "p90": 5.14,
+    "max": 9.07
+   },
+   "POSE:v4_hebilla": {
+    "min": -0.48,
+    "p10": -0.43,
+    "med": 0.74,
+    "p90": 1.14,
+    "max": 1.48
+   },
+   "POSE:v4_parche": {
+    "min": -0.44,
+    "p10": -0.26,
+    "med": 0.99,
+    "p90": 2.46,
+    "max": 2.79
+   },
+   "POSE:v4_grapas": {
+    "min": -1.1,
+    "p10": -0.87,
+    "med": -0.39,
+    "p90": 0.21,
+    "max": 0.32
+   },
+   "POSE:v4_geofono": {
+    "min": -0.14,
+    "p10": 0.29,
+    "med": 2.86,
+    "p90": 4.58,
+    "max": 4.82
+   },
+   "POSE:v4_ataduras_mangas": {
+    "min": -0.72,
+    "p10": 0.23,
+    "med": 1.25,
+    "p90": 3.85,
+    "max": 6.16
+   },
+   "POSE:v4_hombrera": {
+    "min": -0.78,
+    "p10": -0.16,
+    "med": 0.46,
+    "p90": 1.3,
+    "max": 1.52
+   },
+   "POSE:v4_rodilleras": {
+    "min": -0.46,
+    "p10": 0.09,
+    "med": 1.04,
+    "p90": 2.09,
+    "max": 2.38
+   },
+   "POSE:v4_rodilleras_tiras": {
+    "min": -0.51,
+    "p10": -0.2,
+    "med": 0.24,
+    "p90": 1.03,
+    "max": 1.6
+   },
+   "POSE:v4_cana_botas": {
+    "min": -0.61,
+    "p10": -0.16,
+    "med": 0.51,
+    "p90": 1.19,
+    "max": 1.56
+   },
+   "POSE:outfit_boots": {
+    "min": -6.49,
+    "p10": -0.25,
+    "med": 2.49,
+    "p90": 6.17,
+    "max": 7.01
+   }
+  }
+ }
+}

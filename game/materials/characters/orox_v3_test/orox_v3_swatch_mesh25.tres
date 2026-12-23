@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3]
+
+[sub_resource type="FastNoiseLite" id="Noise_1"]
+frequency = 0.08
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTex_1"]
+width = 256
+height = 256
+seamless = true
+as_normal_map = true
+bump_strength = 4.0
+noise = SubResource("Noise_1")
+
+[resource]
+resource_name = "orox_v3_swatch_mesh25"
+albedo_color = Color(0.0980, 0.0980, 0.1020, 1)
+metallic_specular = 0.25
+roughness = 0.92
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = SubResource("NoiseTex_1")
+rim_enabled = true
+rim = 0.30
+rim_tint = 0.5
+uv1_scale = Vector3(4, 4, 4)

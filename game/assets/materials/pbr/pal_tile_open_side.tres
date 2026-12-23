@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_tile_open_side"
+cull_mode = 2
+albedo_color = Color(0.8039216, 0.7254902, 0.54901963, 1)
+metallic_specular = 0.35
+roughness = 0.8

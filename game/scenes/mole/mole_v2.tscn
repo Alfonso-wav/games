@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/vfx/hero_layer.gd" id="20_hero"]
+[ext_resource type="Script" path="res://scripts/vfx/lookdev_tento.gd" id="21_lookdev"]
+[ext_resource type="Script" uid="uid://o6jbg5ml5ro7" path="res://scripts/mole/mole.gd" id="1_rpjd5"]
+[ext_resource type="Script" uid="uid://c348ka3f4tpga" path="res://scripts/mole/mole_animator_tree.gd" id="2_tree"]
+[ext_resource type="Script" uid="uid://dq6a05cswaiu2" path="res://scripts/mole/placeholder_poser.gd" id="3_poser"]
+[ext_resource type="PackedScene" uid="uid://cd2d4q3otkt45" path="res://assets/models/characters/mole_v2_rig.glb" id="4_rig"]
+[ext_resource type="PackedScene" uid="uid://by46laee8uhfi" path="res://assets/models/characters/tento_v2_limp_test.glb" id="5_limp"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jkyfm"]
+radius = 0.3
+height = 1.4
+
+[node name="Mole" type="CharacterBody3D" unique_id=1747353562 node_paths=PackedStringArray("animator")]
+floor_snap_length = 0.2
+script = ExtResource("1_rpjd5")
+animator = NodePath("Visual/Animator")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="." unique_id=348612557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_jkyfm")
+
+[node name="Visual" type="Node3D" parent="." unique_id=463212671]
+script = ExtResource("20_hero")
+
+[node name="Pivot" type="Node3D" parent="Visual" unique_id=1416117096]
+
+[node name="Model" parent="Visual/Pivot" unique_id=1693479973 instance=ExtResource("4_rig")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Animator" type="Node3D" parent="Visual" unique_id=1486345315 node_paths=PackedStringArray("target", "fallback_animator")]
+script = ExtResource("2_tree")
+target = NodePath("../Pivot")
+clip_aliases = Dictionary[StringName, StringName]({
+&"idle": &"idle_grip"
+})
+fallback_animator = NodePath("Fallback")
+clip_source = ExtResource("5_limp")
+clip_overrides = Dictionary[StringName, StringName]({
+&"idle": &"idle_limp",
+&"run": &"walk_limp",
+&"walk": &"walk_limp_slow"
+})
+
+[node name="Fallback" type="Node3D" parent="Visual/Animator" unique_id=1902231557 node_paths=PackedStringArray("target")]
+script = ExtResource("3_poser")
+target = NodePath("../../Pivot")
+
+[node name="Lookdev" type="Node" parent="Visual"]
+script = ExtResource("21_lookdev")

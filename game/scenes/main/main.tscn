@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://c0pjv0obxkpsj"]
+
+[ext_resource type="Script" uid="uid://d1l3r0vsq7m3j" path="res://scripts/main/main.gd" id="1_6q06x"]
+[ext_resource type="PackedScene" uid="uid://cvsegjsq76o4g" path="res://scenes/board/board.tscn" id="2_ow5a4"]
+[ext_resource type="PackedScene" uid="uid://dxjk5lgeootmu" path="res://scenes/mole/mole.tscn" id="4_6q06x"]
+[ext_resource type="PackedScene" uid="uid://u8r0n5pi7ooq" path="res://scenes/camera/camera_rig.tscn" id="4_yyfjg"]
+[ext_resource type="PackedScene" uid="uid://wqugrkch2ggv" path="res://scenes/ui/hud.tscn" id="5_b1x3f"]
+[ext_resource type="PackedScene" path="res://scenes/props/arena_final.tscn" id="6_arena"]
+[ext_resource type="PackedScene" uid="uid://dsa87vno0sgei" path="res://scenes/environment/dark_room.tscn" id="7_light"]
+[ext_resource type="Script" uid="uid://xlu6aey5fm1s" path="res://scripts/main/room_audio.gd" id="8_b1x3f"]
+[ext_resource type="PackedScene" path="res://scenes/vfx/tile_dust.tscn" id="8_dust"]
+[ext_resource type="PackedScene" path="res://scenes/environment/posters.tscn" id="9_blune"]
+[ext_resource type="Script" uid="uid://b8pw1njpuc3ii" path="res://scripts/cine/cine_director.gd" id="11_th5th"]
+[ext_resource type="PackedScene" path="res://scenes/cine/cine_stage.tscn" id="12_7smn1"]
+
+[node name="Main" type="Node3D" unique_id=225738887]
+process_mode = 3
+script = ExtResource("1_6q06x")
+
+[node name="World" type="Node3D" parent="." unique_id=622931898]
+process_mode = 1
+
+[node name="Lighting" parent="World" unique_id=1652104961 instance=ExtResource("7_light")]
+
+[node name="Arena" type="Node3D" parent="World" unique_id=709829638]
+
+[node name="ArenaFinal" parent="World/Arena" unique_id=199051156 instance=ExtResource("6_arena")]
+
+[node name="Board" parent="World" unique_id=998730634 instance=ExtResource("2_ow5a4")]
+unique_name_in_owner = true
+
+[node name="TileDust" parent="World" unique_id=1183110761 instance=ExtResource("8_dust")]
+
+[node name="CameraRig" parent="World" unique_id=1243405720 instance=ExtResource("4_yyfjg")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.05, 1)
+
+[node name="Mole" parent="World" unique_id=1747353562 instance=ExtResource("4_6q06x")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.05, 1)
+
+[node name="RoomAudio" type="Node" parent="World" unique_id=223804317 node_paths=PackedStringArray("neon_anchor", "monitors_anchor")]
+script = ExtResource("8_b1x3f")
+neon_anchor = NodePath("../Lighting/Vent/PLACEHOLDER_VentNeon")
+monitors_anchor = NodePath("../Lighting/Monitors")
+
+[node name="Posters" parent="World" unique_id=1918343131 instance=ExtResource("9_blune")]
+
+[node name="HUD" parent="." unique_id=416750381 instance=ExtResource("5_b1x3f")]
+unique_name_in_owner = true
+
+[node name="CineDirector" type="Node" parent="." unique_id=1360824109]
+script = ExtResource("11_th5th")
+
+[node name="CineCamera" type="Camera3D" parent="CineDirector" unique_id=391914129]
+fov = 40.0
+near = 0.03
+
+[node name="Shots" parent="CineDirector" unique_id=1969376226 instance=ExtResource("12_7smn1")]

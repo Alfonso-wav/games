@@ -1,0 +1,43 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_a_albedo.png" id="2_a"]
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_a_normal.png" id="3_n"]
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_a_orm.png" id="4_o"]
+[ext_resource type="Shader" path="res://shaders/surfaces/dy_layered_grime.gdshader" id="1_grime"]
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_b_albedo.png" id="6_ab"]
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_b_normal.png" id="7_nb"]
+[ext_resource type="Texture2D" path="res://assets/textures/hydraulic_tile_b_orm.png" id="8_ob"]
+[ext_resource type="Texture2D" path="res://assets/textures/decals_v1_albedo.png" id="9_decal"]
+
+[resource]
+shader = ExtResource("1_grime")
+shader_parameter/surface_kind = 1
+shader_parameter/base_color = Color(0.722, 0.682, 0.612, 1)
+shader_parameter/accent_color = Color(0.478, 0.29, 0.227, 1)
+shader_parameter/accent2_color = Color(0.369, 0.416, 0.4, 1)
+shader_parameter/wear_amount = 0.5
+shader_parameter/crack_amount = 0.45
+shader_parameter/grime_amount = 0.35
+shader_parameter/grime_height_m = 0.6
+shader_parameter/wet_amount = 0.12
+shader_parameter/bump_strength = 0.6
+shader_parameter/blotch_scale = 1.3
+shader_parameter/use_textures = true
+shader_parameter/tex_albedo = ExtResource("2_a")
+shader_parameter/tex_normal = ExtResource("3_n")
+shader_parameter/tex_orm = ExtResource("4_o")
+shader_parameter/crack_amount = 0.15
+shader_parameter/tex_size_m = 1.9
+shader_parameter/use_variant_b = true
+shader_parameter/tex_albedo_b = ExtResource("6_ab")
+shader_parameter/tex_normal_b = ExtResource("7_nb")
+shader_parameter/tex_orm_b = ExtResource("8_ob")
+shader_parameter/variant_b_ratio = 0.45
+shader_parameter/tex_albedo_gain = 3.5
+shader_parameter/use_decals = true
+shader_parameter/decal_atlas = ExtResource("9_decal")
+shader_parameter/decal_mask = 240
+shader_parameter/decal_cell_m = 1.9
+shader_parameter/decal_density = 0.22
+shader_parameter/decal_scale = Vector2(0.4, 0.75)
+shader_parameter/decal_opacity = 0.7

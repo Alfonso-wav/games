@@ -1,0 +1,65 @@
+{
+  "sheet": "../../_previews/T-334_waist_take_mount.png",
+  "grid": {
+    "cols": 3,
+    "rows": 2,
+    "panel_w": 420,
+    "panel_h": 420
+  },
+  "panels": [
+    {
+      "label": "take0",
+      "source": "chip_take_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 28.38,
+      "L_p10": 7.22,
+      "L_p90": 79.2
+    },
+    {
+      "label": "take8",
+      "source": "chip_take_08.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 30.51,
+      "L_p10": 7.36,
+      "L_p90": 77.1
+    },
+    {
+      "label": "take14",
+      "source": "chip_take_14.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.68,
+      "L_p10": 7.36,
+      "L_p90": 77.36
+    },
+    {
+      "label": "mount0",
+      "source": "chip_mount_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.8,
+      "L_p10": 7.71,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount12",
+      "source": "chip_mount_12.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.4,
+      "L_p10": 11.63,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount17",
+      "source": "chip_mount_17.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 16.9,
+      "L_p10": 7.22,
+      "L_p90": 47.48
+    }
+  ]
+}

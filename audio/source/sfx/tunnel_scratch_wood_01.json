@@ -1,0 +1,49 @@
+{
+  "kind": "process",
+  "input_audio": ".\\audio\\source\\_generated\\tunnel_scratch_wood_v1.wav",
+  "source": {
+    "kind": "generate",
+    "title": "tunnel_scratch_wood",
+    "original_idea": "Rascado bajo tablas, oído desde arriba (T-629.15)",
+    "audio_type": "sfx",
+    "prompt": "Dark, realistic, something small scratching under old wooden floorboards in a silent house.",
+    "prompt_used": "TrackType: SFX, Dark, realistic, something small scratching under old wooden floorboards in a silent house, tiny nails and claws scraping along the underside of old pine floorboards, short scratching bursts moving slowly across the wood, sporadic, with pauses between them, dry aged pine, dusty, soft and muffled through the floor, low-passed, heard from above through the floorboards in a quiet dark room, distant, dry, slightly hollow.",
+    "sound_fields": {
+      "source": "tiny nails and claws scraping along the underside of old pine floorboards",
+      "action": "short scratching bursts moving slowly across the wood, sporadic, with pauses between them",
+      "material": "dry aged pine, dusty, soft and muffled through the floor, low-passed",
+      "space": "heard from above through the floorboards in a quiet dark room, distant, dry, slightly hollow"
+    },
+    "bpm": null,
+    "seconds": 3.0,
+    "negative_prompt": null,
+    "cfg": 1.0,
+    "steps": 8,
+    "variations": 3,
+    "seed": 629160,
+    "candidate": 1,
+    "file": "tunnel_scratch_wood_v1.wav",
+    "sample_rate": 44100,
+    "bit_depth": 24,
+    "created": "2026-12-23T09:28:33",
+    "backend": "sa3-torch",
+    "model": "medium + same-l",
+    "peak_dbfs": -1.0,
+    "raw_peak_dbfs": -0.83,
+    "ceiling_gain_db": -0.17
+  },
+  "created": "2026-12-23T09:29:30",
+  "format": "wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 3.0,
+  "steps": [
+    "resample 44100→48000",
+    "fade 5.0/40.0 ms",
+    "peak normalize -1.5 dBFS (-0.50 dB)"
+  ],
+  "peak": 0.841,
+  "peak_dbfs": -1.5,
+  "rms": 0.0236,
+  "file": "tunnel_scratch_wood_01.wav"
+}

@@ -1,0 +1,119 @@
+{
+  "sheet": "art/source/3d/_previews/t627/t627_antes_despues.png",
+  "grid": {
+    "cols": 6,
+    "rows": 2,
+    "panel_w": 420,
+    "panel_h": 420
+  },
+  "panels": [
+    {
+      "label": "antes 1",
+      "source": "./art/source/3d/_previews/t627/_wip/before_1.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 1.1,
+      "L_p10": 0.02,
+      "L_p90": 8.04
+    },
+    {
+      "label": "antes 2",
+      "source": "./art/source/3d/_previews/t627/_wip/before_2.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 4.04,
+      "L_p10": 0.27,
+      "L_p90": 20.96
+    },
+    {
+      "label": "antes 3",
+      "source": "./art/source/3d/_previews/t627/_wip/before_3.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 7.19,
+      "L_p10": 0.8,
+      "L_p90": 25.04
+    },
+    {
+      "label": "antes 4",
+      "source": "./art/source/3d/_previews/t627/_wip/before_4.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 7.29,
+      "L_p10": 0.82,
+      "L_p90": 31.91
+    },
+    {
+      "label": "antes 5",
+      "source": "./art/source/3d/_previews/t627/_wip/before_5.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 4.38,
+      "L_p10": 0.27,
+      "L_p90": 24.1
+    },
+    {
+      "label": "antes 6",
+      "source": "./art/source/3d/_previews/t627/_wip/before_6.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 1.17,
+      "L_p10": 0.0,
+      "L_p90": 10.95
+    },
+    {
+      "label": "despues 1",
+      "source": "./art/source/3d/_previews/t627/_wip/after_1.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 0.55,
+      "L_p10": 0.0,
+      "L_p90": 8.04
+    },
+    {
+      "label": "despues 2",
+      "source": "./art/source/3d/_previews/t627/_wip/after_2.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 2.51,
+      "L_p10": 0.02,
+      "L_p90": 18.71
+    },
+    {
+      "label": "despues 3",
+      "source": "./art/source/3d/_previews/t627/_wip/after_3.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 7.19,
+      "L_p10": 0.55,
+      "L_p90": 23.74
+    },
+    {
+      "label": "despues 4",
+      "source": "./art/source/3d/_previews/t627/_wip/after_4.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 7.19,
+      "L_p10": 0.29,
+      "L_p90": 28.86
+    },
+    {
+      "label": "despues 5",
+      "source": "./art/source/3d/_previews/t627/_wip/after_5.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 2.63,
+      "L_p10": 0.02,
+      "L_p90": 16.97
+    },
+    {
+      "label": "despues 6",
+      "source": "./art/source/3d/_previews/t627/_wip/after_6.png",
+      "width": 480,
+      "height": 480,
+      "L_median": 0.27,
+      "L_p10": 0.0,
+      "L_p90": 4.56
+    }
+  ]
+}

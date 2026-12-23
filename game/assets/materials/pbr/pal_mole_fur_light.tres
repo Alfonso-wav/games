@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_mole_fur_light"
+cull_mode = 2
+albedo_color = Color(0.43137258, 0.37254906, 0.4, 1)
+metallic_specular = 0.2
+roughness = 0.9
+rim_enabled = true
+rim = 0.3

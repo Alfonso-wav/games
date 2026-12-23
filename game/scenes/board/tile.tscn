@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://bn36ca5td2pd0"]
+
+[ext_resource type="Script" uid="uid://c0ver6l6qltye" path="res://scripts/board/tile.gd" id="1_bfaab"]
+[ext_resource type="Script" path="res://scripts/vfx/hero_layer.gd" id="20_hero"]
+[ext_resource type="Shader" path="res://assets/shaders/tile_glyph.gdshader" id="2_glyph"]
+[ext_resource type="Texture2D" path="res://assets/textures/tile_glyphs_albedo.png" id="3_atlas"]
+[ext_resource type="Shader" path="res://assets/shaders/tile_cross.gdshader" id="4_cross"]
+[ext_resource type="Texture2D" path="res://assets/textures/tile_cross_albedo.png" id="5_cross"]
+
+[ext_resource type="PackedScene" path="res://assets/models/board/tile_covered.glb" id="6_cov"]
+[ext_resource type="PackedScene" path="res://assets/models/board/tile_open.glb" id="7_open"]
+[ext_resource type="PackedScene" path="res://assets/models/props/flag.glb" id="8_flag"]
+[ext_resource type="PackedScene" path="res://assets/models/props/mine.glb" id="9_mine"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_glyph"]
+size = Vector2(1, 1)
+
+[sub_resource type="ShaderMaterial" id="Mat_glyph"]
+render_priority = 0
+shader = ExtResource("2_glyph")
+shader_parameter/atlas = ExtResource("3_atlas")
+shader_parameter/halo_color = Color(1, 0.9647059, 0.8745098, 1)
+shader_parameter/columns = 4
+shader_parameter/rows = 2
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/display_gain = 1.0
+shader_parameter/halo_gain = 1.5
+
+[sub_resource type="CylinderMesh" id="Mesh_soot"]
+top_radius = 0.85
+bottom_radius = 0.85
+height = 0.01
+radial_segments = 20
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_soot"]
+albedo_color = Color(0.23137255, 0.17254902, 0.14117647, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_cross"]
+size = Vector2(1, 1)
+
+[sub_resource type="ShaderMaterial" id="Mat_cross"]
+render_priority = 0
+shader = ExtResource("4_cross")
+shader_parameter/mask = ExtResource("5_cross")
+shader_parameter/fill_color = Color(0.16862746, 0.16470589, 0.2, 1)
+shader_parameter/halo_color = Color(1, 0.9647059, 0.8745098, 1)
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/display_gain = 1.0
+shader_parameter/halo_gain = 1.5
+
+[sub_resource type="CylinderMesh" id="Mesh_debug_mark"]
+top_radius = 0.35
+bottom_radius = 0.35
+height = 0.02
+radial_segments = 16
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_debug_mark"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0, 0.6, 0.55)
+
+[node name="Tile" type="Node3D" unique_id=1610973695]
+script = ExtResource("1_bfaab")
+
+[node name="Lid" type="Node3D" parent="."]
+
+[node name="Covered" parent="Lid" instance=ExtResource("6_cov")]
+
+[node name="Open" parent="Lid" instance=ExtResource("7_open")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+visible = false
+
+[node name="Boom" parent="Lid" instance=ExtResource("7_open")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+visible = false
+
+[node name="Glyph" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 0, 0.005, 0)
+visible = false
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_glyph")
+surface_material_override/0 = SubResource("Mat_glyph")
+
+[node name="Flag" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+visible = false
+script = ExtResource("20_hero")
+
+[node name="Model" parent="Flag" instance=ExtResource("8_flag")]
+
+[node name="Mine" type="Node3D" parent="."]
+visible = false
+script = ExtResource("20_hero")
+
+[node name="Model" parent="Mine" instance=ExtResource("9_mine")]
+
+[node name="MineBroken" type="Node3D" parent="."]
+visible = false
+script = ExtResource("20_hero")
+
+[node name="PlaceholderSoot" type="MeshInstance3D" parent="MineBroken"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+mesh = SubResource("Mesh_soot")
+surface_material_override/0 = SubResource("Mat_soot")
+
+[node name="PlaceholderShell" parent="MineBroken" instance=ExtResource("9_mine")]
+transform = Transform3D(1.1, 0, 0, 0, 0.45, 0, 0, 0, 1.1, 0, 0, 0)
+
+[node name="WrongFlagMark" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+visible = false
+cast_shadow = 0
+mesh = SubResource("QuadMesh_cross")
+surface_material_override/0 = SubResource("Mat_cross")
+
+[node name="DebugMineMark" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+visible = false
+cast_shadow = 0
+mesh = SubResource("Mesh_debug_mark")
+surface_material_override/0 = SubResource("Mat_debug_mark")

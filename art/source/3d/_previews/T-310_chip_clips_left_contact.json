@@ -1,0 +1,92 @@
+{
+  "sheet": "art/source/3d/_previews/T-310_chip_clips_left_contact.png",
+  "grid": {
+    "cols": 5,
+    "rows": 2,
+    "panel_w": 560,
+    "panel_h": 560
+  },
+  "panels": [
+    {
+      "label": "take f1 (i0)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_take_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 28.41,
+      "L_p10": 7.22,
+      "L_p90": 79.2
+    },
+    {
+      "label": "take f8 (i7)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_take_07.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 29.64,
+      "L_p10": 7.36,
+      "L_p90": 77.1
+    },
+    {
+      "label": "take f9 (i8)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_take_08.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 29.64,
+      "L_p10": 7.36,
+      "L_p90": 77.1
+    },
+    {
+      "label": "take f15 (i14)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_take_14.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.77,
+      "L_p10": 7.36,
+      "L_p90": 77.36
+    },
+    {
+      "label": "mount f1 (i0)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_mount_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.83,
+      "L_p10": 7.36,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f12 (i11)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_mount_11.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.09,
+      "L_p10": 9.77,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f13 (i12)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_mount_12.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.09,
+      "L_p10": 10.27,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f14 (i13)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_mount_13.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.09,
+      "L_p10": 10.2,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f18 (i17)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t310/chip_mount_17.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 30.07,
+      "L_p10": 7.22,
+      "L_p90": 79.0
+    }
+  ]
+}

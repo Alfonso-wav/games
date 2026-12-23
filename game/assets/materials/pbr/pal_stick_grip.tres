@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_stick_grip"
+cull_mode = 2
+albedo_color = Color(0.61176467, 0.23137257, 0.16470589, 1)
+metallic_specular = 0.3
+roughness = 0.85

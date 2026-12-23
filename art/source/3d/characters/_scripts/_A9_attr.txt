@@ -1,0 +1,27 @@
+# ---------- ATTRIBUTES + HAIR GROUPS (after harness so rub mask exists) ----------
+pink = np.clip(np.maximum(snout, sole*0.5), 0, 1)
+d_h = np.empty(nv, dtype=np.float32)
+for i in range(nv): d_h[i] = kd.find(Vector(co[i]))[2]
+rub = np.exp(-(d_h/0.04)**2)
+elbowR = G((-0.50,-0.02,0.73),(0.07,0.07,0.07))
+scar = np.clip(np.maximum(scar_thigh, scar_snout), 0, 1)
+for nme, arr in (('bare', pink), ('hand', spades), ('crack', crack), ('scar', scar), ('wr', np.clip(np.abs(wr)/0.0055, 0, 1) * snout), ('palm', palm), ('snout', snout), ('rub', rub), ('lump', (lump+0.5).clip(0,1))):
+    a = me.attributes.new(nme, 'FLOAT', 'POINT'); a.data.foreach_set('value', arr.astype(np.float32))
+# bald patches (mange / old rubs) + thinning
+bald = np.maximum.reduce([G((0.27,0.10,0.45),(0.07,0.08,0.08)), G((0.0,0.02,1.13),(0.05,0.07,0.03)), G((-0.04,0.27,0.99),(0.05,0.04,0.07)),
+                          G((0.20,-0.20,0.72),(0.045,0.05,0.05)), G((-0.27,0.05,0.62),(0.05,0.09,0.06)), elbowR*0.9, G((0.49,-0.09,0.715),(0.05,0.05,0.05))])
+thin = 1 - 0.7*sstep(0.10, 0.28, n5)
+dens = np.clip(1 - np.maximum.reduce([pink, spades*(0.82+0.18*palm), scar, rub*0.85, bald*0.95]), 0, 1) * thin
+shin = (x > 0.12) & (z < 0.42) & (z > 0.07); dens = np.where(shin, dens*0.7, dens)
+flen = np.clip((0.6 + 0.4*dens) * (1 - 0.45*spades), 0, 1)
+# matted, dirt-caked clumps: lower body, forearms, belly
+matt = np.clip(sstep(0.62, 0.8, n5*1.0 + 0.5*lump + 0.25) * (sstep(0.55, 0.25, z)*0.9 + 0.35*sstep(0.8, 0.5, z)*sstep(-0.1, -0.3, y)), 0, 1) * dens
+guard = np.clip(G((0,-0.15,1.05),(0.28,0.22,0.18)) + G((0,-0.35,0.93),(0.2,0.2,0.12))*0.8 + G((0,0.05,0.97),(0.4,0.25,0.2))*0.8, 0, 1) * dens
+for gname, arr in (('fur_dens', dens), ('fur_len', flen), ('guard_dens', guard), ('matt_dens', matt)):
+    vg = body.vertex_groups.new(name=gname)
+    q = np.round(np.clip(arr, 0, 1) * 20).astype(int)
+    for lvl in range(1, 21):
+        idx = np.nonzero(q == lvl)[0].tolist()
+        if idx: vg.add(idx, lvl/20.0, 'REPLACE')
+me.update()
+

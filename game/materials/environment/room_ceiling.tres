@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surfaces/dy_layered_grime.gdshader" id="1_grime"]
+[ext_resource type="Texture2D" path="res://assets/textures/decals_v1_albedo.png" id="9_decal"]
+
+[resource]
+shader = ExtResource("1_grime")
+shader_parameter/surface_kind = 0
+shader_parameter/base_roughness = 0.95
+shader_parameter/grime_amount = 0.2
+shader_parameter/crack_amount = 0.3
+shader_parameter/use_decals = true
+shader_parameter/decal_atlas = ExtResource("9_decal")
+shader_parameter/decal_mask = 243
+shader_parameter/decal_cell_m = 4.0
+shader_parameter/decal_density = 0.5
+shader_parameter/decal_scale = Vector2(0.6, 1.0)
+shader_parameter/wet_amount = 0.4
+shader_parameter/base_color = Color(0.16, 0.155, 0.148, 1)

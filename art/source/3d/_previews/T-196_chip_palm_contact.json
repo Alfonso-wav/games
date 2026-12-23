@@ -1,0 +1,83 @@
+{
+  "sheet": "art/source/3d/_previews/T-196_chip_palm_contact.png",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "panel_w": 480,
+    "panel_h": 360
+  },
+  "panels": [
+    {
+      "label": "juego_espalda",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/game.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 52.49,
+      "L_p10": 10.23,
+      "L_p90": 60.74
+    },
+    {
+      "label": "juego_200px_blur2",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/game200.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 52.32,
+      "L_p10": 11.65,
+      "L_p90": 60.71
+    },
+    {
+      "label": "3q_trasero",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/q34.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 53.78,
+      "L_p10": 5.38,
+      "L_p90": 65.29
+    },
+    {
+      "label": "dorso_placa",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/dors.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 25.69,
+      "L_p10": 2.98,
+      "L_p90": 40.22
+    },
+    {
+      "label": "dorso_cenital",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/dors_top.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 33.07,
+      "L_p10": 21.92,
+      "L_p90": 64.98
+    },
+    {
+      "label": "palma_sondeo",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/palm.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 7.36,
+      "L_p10": 7.22,
+      "L_p90": 57.59
+    },
+    {
+      "label": "chip_frente",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/asset_front.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 67.98,
+      "L_p10": 9.89,
+      "L_p90": 70.0
+    },
+    {
+      "label": "chip_perfil",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/f7663d7c-3b71-4555-9b2c-4c3bac699977/scratchpad/vf/asset_side.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 70.27,
+      "L_p10": 16.8,
+      "L_p90": 71.16
+    }
+  ]
+}

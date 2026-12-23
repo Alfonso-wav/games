@@ -1,0 +1,56 @@
+{
+	"tool": "anim_metrics",
+	"schema_version": 1,
+	"engine": "blender",
+	"sample_rate_hz": 120.0,
+	"frames": 73,
+	"duration_s": 0.6,
+	"q1_foot_skate": {
+		"evaluated": true,
+		"pass": true,
+		"threshold_m": 0.02,
+		"max_skate_m": 0.0057,
+		"feet": {
+			"LeftFoot": {
+				"contacts": 1,
+				"max_skate_m": 0.0046,
+				"contact_ratio": 0.6164
+			},
+			"RightFoot": {
+				"contacts": 2,
+				"max_skate_m": 0.0057,
+				"contact_ratio": 0.6164
+			}
+		}
+	},
+	"q2_speed_error": {
+		"evaluated": true,
+		"pass": true,
+		"threshold": 0.05,
+		"real_mps": 0.6111,
+		"implied_mps": 0.6019,
+		"error": 0.0151
+	},
+	"q4_hip_curve": {
+		"evaluated": false,
+		"pass": null,
+		"reason": "cycle_unknown"
+	},
+	"q5_loop_continuity": {
+		"evaluated": true,
+		"pass": true,
+		"threshold_deg": 0.5,
+		"max_deg": 0.0,
+		"worst_bone": "Hips",
+		"compared_times_s": [
+			0.0,
+			0.6
+		]
+	},
+	"q8_timing": {
+		"evaluated": false,
+		"pass": null,
+		"reason": "no_markers"
+	},
+	"pass": true
+}

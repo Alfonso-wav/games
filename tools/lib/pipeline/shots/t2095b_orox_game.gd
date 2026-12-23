@@ -1,0 +1,79 @@
+extends RefCounted
+## T-209.5b: Orox v3 (shader orox_body) en el juego real (dark_room + camara de juego). Capturas a 3,2 m, 4,5 m y cerca (moire).
+## Variables: T2095B_TAG (sufijo de los nombres). Mide, no retoca.
+const CELL := Vector2i(5, 5)
+func run(runner: SceneTree, main: Node, out_dir: String) -> void:
+	var tag: String = OS.get_environment("T2095B_TAG")
+	var gs: Node = runner.root.get_node("GameState")
+	var board: Node = main.get_node("World/Board")
+	var mole: Node3D = main.get_node("%Mole")
+	var dirs: Array = main.find_children("*", "CineDirector", true, false)
+	var waited: float = 0.0
+	while not dirs.is_empty() and dirs[0].state != dirs[0].State.DONE and waited < 90.0:
+		await runner.seconds(1.0)
+		waited += 1.0
+	if gs.is_paused:
+		gs.set_paused(false)
+	gs.new_round()
+	await runner.seconds(1.5)
+	var t = board._tiles[CELL]
+	t.open(4, gs.config.number_colors.get(4, Color.BLACK))
+	var tpos: Vector3 = t.global_position
+	await runner.seconds(2.5)
+	var cam: Camera3D = main.get_viewport().get_camera_3d()
+	var rig: Node = main.get_node("%CameraRig")
+	rig.set_process(false)
+	rig.set_physics_process(false)
+	mole.global_position = tpos + Vector3(1.0, 0, 0)
+	await runner.seconds(1.0)
+	var ey: Array = main.find_children("orox_eye_*", "MeshInstance3D", true, false)
+	var bd: MeshInstance3D = main.find_children("Orox_body", "MeshInstance3D", true, false)[0]
+	var m: Vector3 = Vector3.ZERO
+	for e: MeshInstance3D in ey:
+		m += e.global_transform * e.get_aabb().get_center()
+	m /= ey.size()
+	var bc: Vector3 = bd.global_transform * bd.get_aabb().get_center()
+	var f: Vector3 = Vector3(m.x - bc.x, 0.0, m.z - bc.z)
+	mole.rotation.y -= atan2(f.x, f.z)
+	await runner.seconds(1.0)
+	var mid: Vector3 = Vector3.ZERO
+	for e: MeshInstance3D in ey:
+		mid += e.global_transform * e.get_aabb().get_center()
+	mid /= ey.size()
+	print("T2095B fov=", cam.fov, " eyes=", ey.size(), " mid=", mid)
+	for e: MeshInstance3D in ey:
+		for i in e.mesh.get_surface_count():
+			print("T2095B eye ", e.name, " ", e.get_active_material(i))
+	for b: MeshInstance3D in bd.get_parent().find_children("*", "MeshInstance3D", true, false):
+		for i in b.mesh.get_surface_count():
+			var mt := b.get_active_material(i)
+			print("T2095B mat ", b.name, " s", i, " ", mt.resource_name if mt else "null", " ", mt.get_class() if mt else "")
+	var ctrl: Node = main.find_children("*", "OroxEyeController", true, false)[0]
+	var tics: Array = main.find_children("*", "OroxEyeTic", true, false)
+	ctrl.enabled = false
+	ctrl.set_process(false)
+	board.set_process(false)
+	if not tics.is_empty():
+		tics[0].set_process(false)
+	if ctrl.get_state() != &"idle":
+		ctrl.set_state(&"idle")
+		for i: int in 30:
+			ctrl.step(0.1)
+	ctrl.set_pulse_enabled(true, true)
+	ctrl._phase = 0.0
+	t._glyph_time = 10.0
+	t._glyph.rotation.y = 0.7
+	for i: int in 12:
+		ctrl.step(0.1)
+	print("T2095B ctrl state=", ctrl.get_state(), " pulse_gain=", ctrl.pulse_gain())
+	var target: Vector3 = mid * 0.5 + t._glyph.global_position * 0.5
+	for d: float in [3.2, 4.5]:
+		cam.global_position = mid + Vector3(0, 0.55, 1.0).normalized() * d
+		cam.look_at(target, Vector3.UP)
+		await runner.shot("game_%s_d%d%s" % ["full", int(d * 10), tag], 6)
+	# cuerpo de cerca (moire / lowfreq / AO)
+	var bb: Vector3 = bd.global_transform * bd.get_aabb().get_center()
+	cam.fov = 30.0
+	cam.global_position = bb + Vector3(0.5, 0.4, 1.0).normalized() * 2.0
+	cam.look_at(bb, Vector3.UP)
+	await runner.shot("game_body_close" + tag, 6)

@@ -1,0 +1,29 @@
+{
+  "sheet": "art/source/3d/_previews/T-273.2_chip_clips_contact.png",
+  "grid": {
+    "cols": 1,
+    "rows": 2,
+    "panel_w": 1800,
+    "panel_h": 225
+  },
+  "panels": [
+    {
+      "label": "chip_take",
+      "source": "art/source/3d/_previews/T-273.2_chip_take.png",
+      "width": 3360,
+      "height": 420,
+      "L_median": 45.69,
+      "L_p10": 25.32,
+      "L_p90": 46.1
+    },
+    {
+      "label": "chip_mount",
+      "source": "art/source/3d/_previews/T-273.2_chip_mount.png",
+      "width": 3780,
+      "height": 420,
+      "L_median": 45.69,
+      "L_p10": 25.32,
+      "L_p90": 46.1
+    }
+  ]
+}

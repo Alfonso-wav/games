@@ -1,0 +1,1 @@
+{"dims_min":[0.074,0.074,0.160],"dims_max":[0.090,0.100,0.195],"max_tris":1200,"max_tex_res":1024,"origin":"base_center","origin_tol":0.01,"name_prefixes":["can_0417","ms_can_0417"],"require_applied":true,"require_maps":["base_color","normal","roughness"],"max_materials":1}

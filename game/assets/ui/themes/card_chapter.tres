@@ -1,0 +1,15 @@
+[gd_resource type="Theme" load_steps=3 format=3]
+
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_chapter_line1.tres" id="1_l1"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_chapter_line2.tres" id="2_l2"]
+
+[resource]
+CardLine1/base_type = &"Label"
+CardLine1/colors/font_color = Color(0.847, 0.824, 0.769, 0.85)
+CardLine1/font_sizes/font_size = 46
+CardLine1/fonts/font = ExtResource("1_l1")
+CardLine2/base_type = &"Label"
+CardLine2/colors/font_color = Color(0.847, 0.824, 0.769, 1)
+CardLine2/constants/line_spacing = 0
+CardLine2/font_sizes/font_size = 139
+CardLine2/fonts/font = ExtResource("2_l2")

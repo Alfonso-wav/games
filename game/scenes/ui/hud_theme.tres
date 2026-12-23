@@ -1,0 +1,25 @@
+[gd_resource type="Theme" format=3 uid="uid://b434kh6vtt85q"]
+
+[ext_resource type="FontVariation" path="res://scenes/ui/hud_font.tres" id="1_font"]
+[ext_resource type="Texture2D" uid="uid://btg15gql01j8q" path="res://assets/ui/hud/panel_plaque.png" id="2_plaque"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plaque"]
+content_margin_left = 22.0
+content_margin_top = 12.0
+content_margin_right = 22.0
+content_margin_bottom = 16.0
+texture = ExtResource("2_plaque")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 24.0
+
+[resource]
+default_font = ExtResource("1_font")
+default_font_size = 32
+HintLabel/base_type = &"Label"
+HintLabel/colors/font_color = Color(1, 0.9647059, 0.8745098, 1)
+HintLabel/colors/font_outline_color = Color(0.23137255, 0.17254902, 0.14117648, 1)
+HintLabel/constants/outline_size = 8
+Label/colors/font_color = Color(0.23137255, 0.17254902, 0.14117648, 1)
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_plaque")

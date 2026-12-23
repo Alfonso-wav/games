@@ -1,0 +1,21 @@
+00:01.735  blend            | Read blend: ".\art\source\3d\characters\orox_v3.blend"
+.\art\source\3d\characters\_scripts\orox_v3_fold_bake.py:217: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  Auv += 0.5 * abs(np.cross(q[1] - q[0], q[2] - q[0])) * (2 if n == 4 else 1)
+<string>:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+PARTE torso ok 26 s
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+PARTE arms ok 46 s
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+PARTE legs ok 74 s
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+PARTE head ok 123 s
+Info: Saved as "orox_v3.blend"
+FOLDBAKE OK {"zonas": {"codo_L": {"lambda": 0.054, "amp": 0.005, "crest_radius_analitico": 0.0148, "depth_peak_valley": 0.01}, "rodilla_L": {"lambda": 0.06, "amp": 0.006, "crest_radius_analitico": 0.0152, "depth_peak_valley": 0.012}, "ingle_L": {"lambda": 0.048, "amp": 0.0045, "crest_radius_analitico": 0.013, "depth_peak_valley": 0.009}, "axila_L": {"lambda": 0.045, "amp": 0.004, "crest_radius_analitico": 0.0128, "depth_peak_valley": 0.008}, "codo_R": {"lambda": 0.054, "amp": 0.005, "crest_radius_analitico": 0.0148, "depth_peak_valley": 0.01}, "rodilla_R": {"lambda": 0.06, "amp": 0.006, "crest_radius_anal
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

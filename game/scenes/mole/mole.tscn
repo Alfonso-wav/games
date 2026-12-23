@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://dxjk5lgeootmu"]
+
+[ext_resource type="Script" uid="uid://o6jbg5ml5ro7" path="res://scripts/mole/mole.gd" id="1_rpjd5"]
+[ext_resource type="Script" uid="uid://c348ka3f4tpga" path="res://scripts/mole/mole_animator_tree.gd" id="2_tree"]
+[ext_resource type="Script" uid="uid://dq6a05cswaiu2" path="res://scripts/mole/placeholder_poser.gd" id="3_poser"]
+[ext_resource type="PackedScene" uid="uid://0bpfcm6rxrkp" path="res://assets/models/characters/tento_v31.glb" id="4_rig"]
+[ext_resource type="PackedScene" uid="uid://b2oqf4kl3itng" path="res://assets/models/characters/fins_test/tento_fins_head_skin_v31.glb" id="6_fins"]
+[ext_resource type="Script" uid="uid://blbjhlbud2sfn" path="res://scripts/mole/orox_eye_tic.gd" id="12_ix8py"]
+[ext_resource type="Script" path="res://scripts/mole/orox_eye_controller.gd" id="40_eyectl"]
+[ext_resource type="AudioStream" uid="uid://bloq1eqbt647a" path="res://assets/audio/sfx/orox/orox_eye_hum_01.ogg" id="41_hum1"]
+[ext_resource type="AudioStream" uid="uid://bik2qgchunibf" path="res://assets/audio/sfx/orox/orox_eye_hum_02.ogg" id="42_hum2"]
+[ext_resource type="Script" uid="uid://duej2h2njofji" path="res://scripts/vfx/hero_layer.gd" id="20_hero"]
+[ext_resource type="Script" uid="uid://ba573dfe0s64q" path="res://scripts/vfx/lookdev_tento.gd" id="21_lookdev"]
+[ext_resource type="PackedScene" uid="uid://bh13acctog48g" path="res://assets/models/characters/orox_block_rig.glb" id="30_orox"]
+[ext_resource type="Script" uid="uid://dubp1yaw3rtqr" path="res://scripts/mole/orox_poser.gd" id="31_oroxposer"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jkyfm"]
+radius = 0.3
+height = 1.4
+
+[node name="Mole" type="CharacterBody3D" unique_id=1747353562 node_paths=PackedStringArray("animator")]
+floor_snap_length = 0.2
+script = ExtResource("1_rpjd5")
+animator = NodePath("Visual/Animator")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="." unique_id=348612557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_jkyfm")
+
+[node name="Visual" type="Node3D" parent="." unique_id=463212671]
+script = ExtResource("20_hero")
+
+[node name="Pivot" type="Node3D" parent="Visual" unique_id=1416117096]
+
+[node name="Model" parent="Visual/Pivot" unique_id=1693479973 instance=ExtResource("4_rig")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Orox" type="Node3D" parent="Visual/Pivot" unique_id=2052989215]
+
+[node name="OroxModel" parent="Visual/Pivot/Orox" unique_id=1205123914 instance=ExtResource("30_orox")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="FillCool" type="OmniLight3D" parent="Visual/Pivot/Orox" unique_id=2123272401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0.9)
+light_color = Color(0.61960787, 0.72156864, 1, 1)
+light_energy = 0.5
+light_specular = 0.3
+omni_range = 3.0
+omni_attenuation = 1.5
+
+[node name="EyeContact" type="OmniLight3D" parent="Visual/Pivot/Orox" unique_id=2095301001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.165, -0.42)
+light_color = Color(0.102, 0.431, 1, 1)
+light_energy = 0.3
+light_specular = 0.0
+light_cull_mask = 2
+omni_range = 0.35
+omni_attenuation = 1.5
+
+[node name="RimCool" type="SpotLight3D" parent="Visual/Pivot/Orox" unique_id=280320003]
+transform = Transform3D(-1, 6.696973e-08, -5.619428e-08, 0, 0.64278764, 0.76604444, 8.742278e-08, 0.76604444, -0.64278764, 0, 1.9, -0.9)
+light_color = Color(0.6, 0.7490196, 1, 1)
+light_energy = 8.0
+spot_range = 4.0
+spot_attenuation = 0.5
+spot_angle = 35.0
+
+[node name="Animator" type="Node3D" parent="Visual" unique_id=1486345315 node_paths=PackedStringArray("fallback_animator", "target")]
+script = ExtResource("2_tree")
+clip_aliases = Dictionary[StringName, StringName]({
+&"idle": &"idle_limp",
+&"run": &"walk_limp",
+&"walk": &"walk_limp_slow"
+})
+fallback_animator = NodePath("Fallback")
+target = NodePath("../Pivot")
+
+[node name="Fallback" type="Node3D" parent="Visual/Animator" unique_id=1902231557 node_paths=PackedStringArray("target")]
+script = ExtResource("3_poser")
+target = NodePath("../../Pivot")
+
+[node name="Lookdev" type="Node" parent="Visual" unique_id=1335438667]
+script = ExtResource("21_lookdev")
+fins_scene = ExtResource("6_fins")
+rim_floor = 0.4
+fill_key_ratio = 10.0
+fill_max = 1.2
+
+[node name="OroxAnimator" type="Node3D" parent="Visual" unique_id=1468746451 node_paths=PackedStringArray("bob_target", "target")]
+script = ExtResource("31_oroxposer")
+bob_target = NodePath("../Pivot/Orox")
+target = NodePath("../Pivot")
+
+[node name="OroxEyeTic" type="Node" parent="." unique_id=11261586 node_paths=PackedStringArray("eye_mesh", "eye_lights")]
+script = ExtResource("12_ix8py")
+eye_lights = [NodePath("../Visual/Pivot/Orox/EyeContact")]
+eye_mesh = NodePath("../Visual/Pivot/Orox/OroxModel/Orox_rig/Skeleton3D/orox_eye_L")
+
+[node name="OroxEyeController" type="Node" parent="." unique_id=11261590 node_paths=PackedStringArray("tic", "animator", "head", "hum_player", "hum_layer_player")]
+script = ExtResource("40_eyectl")
+tic = NodePath("../OroxEyeTic")
+animator = NodePath("../Visual/Animator")
+head = NodePath("../Visual/Pivot/Orox/OroxModel/Orox_rig/Skeleton3D/orox_eye_L")
+hum_player = NodePath("../OroxEyeHum")
+hum_layer_player = NodePath("../OroxEyeHumLayer")
+
+[node name="OroxEyeHum" type="AudioStreamPlayer3D" parent="." unique_id=11261591]
+stream = ExtResource("41_hum1")
+bus = &"SFX"
+
+[node name="OroxEyeHumLayer" type="AudioStreamPlayer3D" parent="." unique_id=11261592]
+stream = ExtResource("42_hum2")
+bus = &"SFX"
+
+[editable path="Visual/Pivot/Orox/OroxModel"]

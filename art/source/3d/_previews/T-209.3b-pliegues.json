@@ -1,0 +1,47 @@
+{
+  "sheet": "T-209.3b-pliegues.png",
+  "grid": {
+    "cols": 4,
+    "rows": 1,
+    "panel_w": 560,
+    "panel_h": 860
+  },
+  "panels": [
+    {
+      "label": "frente",
+      "source": "_t2093b_front.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 19.97
+    },
+    {
+      "label": "3-4",
+      "source": "_t2093b_q34.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 23.17
+    },
+    {
+      "label": "capucha",
+      "source": "_t2093b_hood.png",
+      "width": 800,
+      "height": 540,
+      "L_median": 30.32,
+      "L_p10": 13.26,
+      "L_p90": 50.21
+    },
+    {
+      "label": "ojo",
+      "source": "_t2093b_eye.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 28.58,
+      "L_p10": 9.72,
+      "L_p90": 43.06
+    }
+  ]
+}

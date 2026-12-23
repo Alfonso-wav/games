@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surfaces/dy_layered_grime.gdshader" id="1_grime"]
+
+[resource]
+shader = ExtResource("1_grime")
+shader_parameter/surface_kind = 5
+shader_parameter/object_space = true
+shader_parameter/base_color = Color(0.2, 0.13, 0.08, 1)
+shader_parameter/base_roughness = 0.7
+shader_parameter/grime_amount = 0.4
+shader_parameter/wet_amount = 0.0
+shader_parameter/bump_strength = 0.3
+shader_parameter/blotch_scale = 4.0

@@ -1,0 +1,19 @@
+{
+  "kind": "generate+cut",
+  "audio_type": "sfx",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "ogg": "game/assets/audio/sfx/orox/sfx_chip_power_on.ogg",
+  "ogg_quality_libvorbis": 6,
+  "created": "2026-12-16",
+  "tarea": "T-273.3 / T-276",
+  "task": "T-273.3 S4",
+  "derived_from": "audio/source/sfx/orox_eye_crackle_01.wav",
+  "cut": "0-0.25 s crepitar (misma voz), luego zumbido 50 Hz a -30 dB re 1.0 que se apaga en 0.2 s; total 0.45 s",
+  "target_peak_dbfs": -10,
+  "measured_lufs": -29.7,
+  "ogg_peak_dbfs": -9.4,
+  "nota": "nivel -10 dBFS segun tabla de mezcla del brief; el brief dice mas bajo: el tono no se ha bajado de altura, solo de nivel relativo al crepitar"
+}

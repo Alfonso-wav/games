@@ -1,0 +1,65 @@
+{
+  "sheet": "art/source/3d/_previews/T-629.14_tunnel_sheet.png",
+  "grid": {
+    "cols": 3,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 480
+  },
+  "panels": [
+    {
+      "label": "boca cerca",
+      "source": "art/source/3d/_previews/_t62914/mouth_close.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 22.65,
+      "L_p10": 2.53,
+      "L_p90": 36.72
+    },
+    {
+      "label": "boca alta",
+      "source": "art/source/3d/_previews/_t62914/mouth_alta.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 22.51,
+      "L_p10": 3.28,
+      "L_p90": 30.81
+    },
+    {
+      "label": "boca escala",
+      "source": "art/source/3d/_previews/_t62914/mouth_escala.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 18.89,
+      "L_p10": 3.28,
+      "L_p90": 32.03
+    },
+    {
+      "label": "rotura cerca",
+      "source": "art/source/3d/_previews/_t62914/breach_close.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 18.94,
+      "L_p10": 3.28,
+      "L_p90": 24.53
+    },
+    {
+      "label": "rotura alta",
+      "source": "art/source/3d/_previews/_t62914/breach_alta.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 17.58,
+      "L_p10": 3.28,
+      "L_p90": 22.85
+    },
+    {
+      "label": "rotura escala",
+      "source": "art/source/3d/_previews/_t62914/breach_escala.png",
+      "width": 640,
+      "height": 480,
+      "L_median": 3.34,
+      "L_p10": 3.03,
+      "L_p90": 21.37
+    }
+  ]
+}

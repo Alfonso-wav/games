@@ -1,0 +1,5 @@
+FRAME B (0.041, 0.449, 0.85) Z (-0.42, 0.048, 0.906) X (0.908, 0.022, 0.419) Y (-0.0, 0.999, -0.053)
+TRIS 1440 {"lower_tube": 212, "contera": 68, "collar": 96, "collar_knob": 12, "upper_tube": 260, "bracket": 72, "arm": 28, "crossbar": 124, "tape": 178, "asa": 148, "banner_front": 103, "banner_back": 103, "neon_dead_L": 12, "neon_LIT_R": 12, "neon_dead_B": 12}
+TEX saved
+VERTS 992 MASK_TRIS 1440
+DONE

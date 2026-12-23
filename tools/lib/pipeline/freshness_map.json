@@ -1,0 +1,68 @@
+{
+  "stale_tolerance_s": 120,
+  "_doc": "map: fuente -> lista de exportados (sustituye a la regla por defecto). ignore: fuentes sin exportado a propósito.",
+  "map": {
+    "art/source/3d/board/curb.blend": [
+      "game/assets/models/board/curb.glb",
+      "game/assets/models/board/curb_straight.glb",
+      "game/assets/models/board/curb_corner.glb"
+    ],
+    "art/source/3d/characters/mole_v2_block.blend": [
+      "game/assets/models/characters/mole_v2_block.glb"
+    ],
+    "art/source/3d/characters/mole_v2_anim.blend": [
+      "game/assets/models/characters/mole_v2_rig.glb"
+    ],
+    "art/source/3d/characters/mole_v2_rig.blend": [
+      "game/assets/models/characters/mole_v2_rig.glb"
+    ],
+    "art/source/3d/characters/mole_v2.blend": [
+      "game/assets/models/characters/mole_v2_rig.glb"
+    ],
+    "art/source/3d/characters/mole_v2_anim_limp.blend": [
+      "game/assets/models/characters/tento_v2_limp_test.glb"
+    ],
+    "art/source/2d/ui/hold_ring.xcf": [
+      "game/assets/ui/hud/hold_ring_track.png"
+    ],
+    "art/source/3d/characters/tento_v31_game.blend": [
+      "game/assets/models/characters/tento_v31.glb"
+    ],
+    "art/source/3d/characters/tento_v31_game_anim.blend": [
+      "game/assets/models/characters/tento_v31.glb"
+    ],
+    "art/source/2d/textures/tento_tag_label.xcf": [
+      "game/assets/textures/tento_tag_label.png"
+    ],
+    "art/source/2d/ui/baliza_decal.xcf": [
+      "game/assets/textures/baliza_decal_albedo.png",
+      "game/assets/textures/baliza_decal_normal.png"
+    ],
+    "art/source/2d/ui/baliza_neon_edge.xcf": [
+      "game/assets/textures/baliza_neon_edge.png"
+    ]
+  },
+  "ignore": {
+    "art/source/3d/characters/tento_v3_concept*.blend": "conceptos de Tento v3, no se exportan (T-035)",
+    "art/source/**/*_wip.xcf": "trabajo en curso, no se exporta (T-035)",
+    "art/source/3d/characters/tento_v3_concept.blend": "concepto, no se exporta",
+    "art/source/3d/characters/tento_v3_concept_v2.blend": "concepto, no es asset de juego",
+    "art/source/3d/characters/tento_v3_concept_v3.blend": "concepto, no es asset de juego",
+    "art/source/3d/characters/mole.blend": "versión antigua, sustituida por mole_v2_block",
+    "art/source/3d/characters/mole_v2_block_posetest.blend": "prueba de poses, no se exporta",
+    "art/source/3d/characters/tento_v31_game_pre_A8j.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_game_rig.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_game_rig_b.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_game_rig_c.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_game_rig_c_pre_T079i.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_game_rig_d.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_mast_rig.blend": "intermedio/copia de la cadena build_tento_v31 (T-083d); sale fundido en tento_v31.glb",
+    "art/source/3d/characters/tento_v31_mast.blend": "mastil: sale por tento_v31.glb / flag_mast_lod, no solo (T-083d)",
+    "art/source/3d/characters/tento_v31_props.blend": "partes de props que funde build_tento_v31.py en tento_v31.glb (T-083d)",
+    "art/source/3d/characters/tento_v31b_props.blend": "partes de props que funde build_tento_v31.py en tento_v31.glb (T-083d)",
+    "art/source/3d/characters/tento_v31b_props_extra.blend": "partes de props que funde build_tento_v31.py en tento_v31.glb (T-083d)",
+    "art/source/3d/characters/tento_v31c_props.blend": "partes de props que funde build_tento_v31.py en tento_v31.glb (T-083d)",
+    "art/source/2d/ui/controls_label_mockup.xcf": "mockup, el asset es controls_label_bg.png (T-083d)",
+    "audio/source/sfx/crowd_murmur_loop_48k.wav": "variante 48k del WAV; el juego usa crowd_murmur_loop.ogg (T-083d)"
+  }
+}

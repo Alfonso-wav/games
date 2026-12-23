@@ -1,0 +1,9 @@
+{
+  "title": "tento_can_drop_02",
+  "ticket": "T-385",
+  "prompt_used": "TrackType: SFX, Dry close-up hollow metal knock of an old tin can stopping on a sheet-metal table in a dark room, no reverb, no music, tin can, rusted food can, metal can set down on a thin sheet-metal table, one hard dry metallic knock as the can lands and stops, a short hollow tin body thud, then silence, old dented tin, flaking paint, bright metallic click on the rim, hollow body, dark room, close microphone, dry, no reverb, no music.",
+  "seed": 1157919541,
+  "raw_source": "audio/source/_generated/tento_can_drop_02_raw.wav",
+  "post": "peak normalize -1.5 dBFS, fade out 30 ms, sin trim; 44.1 kHz WAV -> OGG q6",
+  "seed_status": "single candidate, sin escucha: validar en juego (T-383)"
+}

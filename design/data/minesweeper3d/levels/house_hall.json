@@ -1,0 +1,62 @@
+{
+  "_comment": "Recibidor de la casa (T-629.5, D-087 A). Solo las diferencias sobre ../board.json: GameConfig.load_level las funde. La copia de game/data/minesweeper3d/levels/ es idéntica byte a byte.",
+  "_placeholder": "PLACEHOLDER: solo son provisionales las medidas visuales (las de board.json a la mitad, losa de 2 m a 1 m, sin ver en el juego). start_cell, cleared_cells y layouts son datos reales (T-629.7).",
+  "_optional": "T-629.7: board.layouts (cinco repartos de 4 minas, uno por ronda sin repetir el anterior) y board.cleared_cells (tres losas abiertas al empezar, sin minas) ya están puestos. Fila 0 = la del umbral (start_cell row -1).",
+  "board": {
+    "width": 7,
+    "height": 3,
+    "mines": 4,
+    "tile_size_m": 1.0,
+    "tile_visual_size_m": 0.95,
+    "glyph_size_m": 0.625,
+    "_start": "start_cell: umbral de la puerta principal, frente a la columna 1 (dato real). start_position_m: centro del hueco de la puerta (T-629.8), con la casa movida +2,49; -0,62; -3,90 del estudio T-629.2.",
+    "start_cell": { "row": -1, "col": 1 },
+    "start_position_m": { "x": 1.27, "y": 0.05, "z": 0.5 },
+    "cleared_cells": [ { "row": 0, "col": 1 }, { "row": 0, "col": 2 }, { "row": 0, "col": 3 } ],
+    "layouts": [
+      [{ "row": 1, "col": 2 }, { "row": 1, "col": 3 }, { "row": 1, "col": 5 }, { "row": 2, "col": 0 }],
+      [{ "row": 1, "col": 1 }, { "row": 1, "col": 2 }, { "row": 2, "col": 3 }, { "row": 2, "col": 5 }],
+      [{ "row": 1, "col": 1 }, { "row": 1, "col": 3 }, { "row": 2, "col": 5 }, { "row": 0, "col": 6 }],
+      [{ "row": 1, "col": 1 }, { "row": 1, "col": 3 }, { "row": 1, "col": 4 }, { "row": 0, "col": 4 }],
+      [{ "row": 1, "col": 1 }, { "row": 1, "col": 2 }, { "row": 1, "col": 3 }, { "row": 2, "col": 5 }]
+    ]
+  },
+  "character": { "capsule_radius_m": 0.45 },
+  "camera": {
+    "_mode": "T-629.6. Elección del CEO (T-629.9): fixed_high = fija alta, casi cenital; dollhouse = casa de muñecas, desde fuera por el sur. Basta con cambiar esta clave. orbit = la cámara del jugador de board.json.",
+    "mode": "fixed_high",
+    "_fixed_views": "Metros en el sistema del tablero (origen en la esquina suroeste, +X este, -Z norte). hide_groups: grupos de nodos de la escena que no se ven con esa vista; conservan su sombra.",
+    "fixed_views": {
+      "fixed_high": {
+        "position_m": { "x": 3.5, "y": 5.5, "z": -0.53 },
+        "target_m": { "x": 3.5, "y": 0.0, "z": -1.5 },
+        "fov_deg": 44.0,
+        "hide_groups": ["camera_hide_above"]
+      },
+      "dollhouse": {
+        "position_m": { "x": 3.5, "y": 5.5, "z": 2.2 },
+        "target_m": { "x": 3.5, "y": 0.0, "z": -1.5 },
+        "fov_deg": 40.0,
+        "hide_groups": ["camera_hide_above", "camera_hide_south"]
+      }
+    },
+    "look_position_m": { "x": 3.5, "y": 6.0, "z": -0.975 },
+    "look_target_m": { "x": 3.5, "y": 0.0, "z": -1.5 },
+    "look_fov_deg": 44.0,
+    "look_hide_groups": ["camera_hide_above"]
+  },
+  "glyph_3d": {
+    "height_m": 0.2,
+    "depth_m": 0.03,
+    "base_y_m": 0.25,
+    "bob_amplitude_m": 0.02,
+    "near_fade_distance_m": 0.75,
+    "tento_fade_radius_m": 0.45,
+    "tento_fade_exit_m": 0.55,
+    "avoid_radius_m": 0.45,
+    "voxel_jitter_m": 0.003,
+    "fixed_tilt_deg": 60.0
+  },
+  "target_spot": { "outline_width_m": 0.04 },
+  "hud": { "wrong_flag_cross_size_m": 0.5, "wrong_flag_cross_height_m": 0.6 }
+}

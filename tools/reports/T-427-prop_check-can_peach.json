@@ -1,0 +1,152 @@
+{
+ "blend": ".\\art\\source\\3d\\props\\can_peach_syrup.blend",
+ "objects": [
+  {
+   "name": "can_peach_syrup",
+   "tris": 1056,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  }
+ ],
+ "object_count": 1,
+ "dims_m": {
+  "x": 0.1528,
+  "y": 0.1313,
+  "z": 0.1609
+ },
+ "tris": 1056,
+ "origin": {
+  "bbox_min": [
+   -0.0504,
+   -0.0501,
+   0.0
+  ],
+  "bbox_max": [
+   0.1024,
+   0.0812,
+   0.1609
+  ],
+  "offset_from_base_center": [
+   -0.026,
+   -0.0155,
+   0.0
+  ],
+  "offset_from_base_corner": [
+   0.0504,
+   0.0501,
+   0.0
+  ],
+  "offset_from_center": [
+   -0.026,
+   -0.0155,
+   -0.0804
+  ]
+ },
+ "unapplied": [],
+ "materials": [
+  {
+   "name": "can_peach_mat",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": "can_peach_albedo.png"
+   },
+   "normal": {
+    "linked": true,
+    "image": "can_peach_normal.png"
+   },
+   "roughness": {
+    "linked": true,
+    "image": "can_peach_orm.png"
+   }
+  }
+ ],
+ "textures": {
+  "can_peach_albedo.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\2d\\textures\\can_peach_albedo.png"
+  },
+  "can_peach_normal.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "Non-Color",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\2d\\textures\\can_peach_normal.png"
+  },
+  "can_peach_orm.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "Non-Color",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\2d\\textures\\can_peach_orm.png"
+  }
+ },
+ "limits": {
+  "dims_min": [
+   0.03,
+   0.03,
+   0.05
+  ],
+  "dims_max": [
+   0.12,
+   0.12,
+   0.15
+  ],
+  "max_tris": 20000,
+  "max_tex_res": 2048,
+  "origin": "base_center",
+  "origin_tol": 0.01,
+  "require_applied": true,
+  "require_maps": [
+   "base_color",
+   "normal",
+   "roughness"
+  ]
+ },
+ "criterios": {
+  "dims": {
+   "pass": false,
+   "detail": "medido [0.1528, 0.1313, 0.1609], min [0.03, 0.03, 0.05], max [0.12, 0.12, 0.15]"
+  },
+  "tris": {
+   "pass": true,
+   "detail": "1056 de max 20000"
+  },
+  "tex_res": {
+   "pass": true,
+   "detail": "lado mayor 2048 de max 2048 (3 texturas)"
+  },
+  "origin": {
+   "pass": false,
+   "detail": "origen respecto a base_center = [-0.026, -0.0155, 0.0] (tol 0.01)"
+  },
+  "applied": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "principled": {
+   "pass": true,
+   "detail": "1 materiales, Principled: ['can_peach_mat']"
+  },
+  "maps": {
+   "pass": true,
+   "detail": "ok"
+  }
+ },
+ "pass": false
+}

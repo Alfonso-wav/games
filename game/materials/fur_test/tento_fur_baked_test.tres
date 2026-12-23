@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://shaders/characters/dy_fur_shell.gdshader" id="1_fur"]
+[ext_resource type="Texture2D" path="res://assets/textures/fur_test/tento_flow.png" id="2_flow"]
+[ext_resource type="Texture2D" path="res://assets/textures/fur_test/tento_density.png" id="3_dens"]
+[ext_resource type="Texture2D" path="res://assets/textures/fur_test/tento_tip.png" id="4_tip"]
+
+[resource]
+resource_name = "tento_fur_baked_test"
+shader = ExtResource("1_fur")
+shader_parameter/fur_length = 0.022
+shader_parameter/use_baked_maps = true
+shader_parameter/fur_flow = ExtResource("2_flow")
+shader_parameter/fur_density = ExtResource("3_dens")
+shader_parameter/fur_tip = ExtResource("4_tip")
+shader_parameter/flow_bend = 0.6
+shader_parameter/flow_binormal_sign = -1.0
+shader_parameter/baked_debug = 0

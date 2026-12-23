@@ -1,0 +1,107 @@
+{
+ "bed_brass_heater": {
+  "bbox": [
+   [
+    -0.7919999957084656,
+    -0.2160000056028366,
+    0.0
+   ],
+   [
+    0.7919999957084656,
+    2.0450000762939453,
+    1.434999942779541
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 1.435,
+  "tris": 9806,
+  "dentro": true,
+  "pared": [
+   1.56,
+   1.56,
+   1.88,
+   0.05
+  ]
+ },
+ "trunk_campaign": {
+  "bbox": [
+   [
+    -2.2950000762939453,
+    0.024000000208616257,
+    0.0
+   ],
+   [
+    -1.7230000495910645,
+    0.9760000109672546,
+    0.5180000066757202
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 0.518,
+  "tris": 7248,
+  "dentro": true,
+  "pared": [
+   0.05,
+   4.07,
+   2.12,
+   1.12
+  ]
+ },
+ "wardrobe_wheel_lock": {
+  "bbox": [
+   [
+    1.6510000228881836,
+    0.17900000512599945,
+    0.0
+   ],
+   [
+    2.2950000762939453,
+    1.5399999618530273,
+    2.0999999046325684
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 2.1,
+  "tris": 4632,
+  "dentro": true,
+  "pared": [
+   4.0,
+   0.05,
+   2.28,
+   0.56
+  ]
+ },
+ "sideboard_plate_warmer": {
+  "bbox": [
+   [
+    -1.2300000190734863,
+    -2.0450000762939453,
+    0.0
+   ],
+   [
+    0.4300000071525574,
+    -1.309000015258789,
+    1.13100004196167
+   ]
+  ],
+  "zmin": 0.0,
+  "zmax": 1.131,
+  "tris": 8656,
+  "dentro": true,
+  "pared": [
+   1.12,
+   1.92,
+   0.05,
+   3.41
+  ]
+ },
+ "_distancias_m": {
+  "bed_brass_heater|trunk_campaign": 0.93,
+  "bed_brass_heater|wardrobe_wheel_lock": 0.86,
+  "bed_brass_heater|sideboard_plate_warmer": 1.19,
+  "trunk_campaign|wardrobe_wheel_lock": 3.37,
+  "trunk_campaign|sideboard_plate_warmer": 1.64,
+  "wardrobe_wheel_lock|sideboard_plate_warmer": 2.16
+ },
+ "_interpenetraciones": []
+}

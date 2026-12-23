@@ -1,0 +1,374 @@
+{
+  "UAL1_Standard/Crouch_Fwd": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -0.641,
+        "stance_frames": 99,
+        "stance_s": 0.825,
+        "ymin": 0.146,
+        "yrange": 0.087,
+        "z_range": [
+          -0.593,
+          0.193
+        ]
+      },
+      "LeftToes": {
+        "runs": 2,
+        "slope_z": -0.601,
+        "stance_frames": 180,
+        "stance_s": 1.5,
+        "ymin": 0.057,
+        "yrange": 0.086,
+        "z_range": [
+          -0.535,
+          0.343
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -0.657,
+        "stance_frames": 87,
+        "stance_s": 0.725,
+        "ymin": 0.142,
+        "yrange": 0.112,
+        "z_range": [
+          -0.563,
+          0.21
+        ]
+      },
+      "RightToes": {
+        "runs": 2,
+        "slope_z": -0.725,
+        "stance_frames": 111,
+        "stance_s": 0.925,
+        "ymin": 0.058,
+        "yrange": 0.101,
+        "z_range": [
+          -0.509,
+          0.38
+        ]
+      }
+    },
+    "len": 2.0
+  },
+  "UAL1_Standard/Jog_Fwd": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 1,
+        "slope_z": -5.546,
+        "stance_frames": 10,
+        "stance_s": 0.0833333333333333,
+        "ymin": 0.193,
+        "yrange": 0.407,
+        "z_range": [
+          -0.699,
+          0.471
+        ]
+      },
+      "LeftToes": {
+        "runs": 1,
+        "slope_z": -5.864,
+        "stance_frames": 15,
+        "stance_s": 0.125,
+        "ymin": 0.071,
+        "yrange": 0.397,
+        "z_range": [
+          -0.811,
+          0.643
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -5.503,
+        "stance_frames": 9,
+        "stance_s": 0.075,
+        "ymin": 0.189,
+        "yrange": 0.412,
+        "z_range": [
+          -0.699,
+          0.468
+        ]
+      },
+      "RightToes": {
+        "runs": 1,
+        "slope_z": -5.866,
+        "stance_frames": 16,
+        "stance_s": 0.133333333333333,
+        "ymin": 0.071,
+        "yrange": 0.397,
+        "z_range": [
+          -0.811,
+          0.64
+        ]
+      }
+    },
+    "len": 0.933333337306976
+  },
+  "UAL1_Standard/Sprint": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -2.951,
+        "stance_frames": 7,
+        "stance_s": 0.0583333333333333,
+        "ymin": 0.178,
+        "yrange": 0.43,
+        "z_range": [
+          -0.642,
+          0.456
+        ]
+      },
+      "LeftToes": {
+        "runs": 2,
+        "slope_z": -9.132,
+        "stance_frames": 3,
+        "stance_s": 0.025,
+        "ymin": 0.053,
+        "yrange": 0.422,
+        "z_range": [
+          -0.722,
+          0.626
+        ]
+      },
+      "RightFoot": {
+        "runs": 2,
+        "slope_z": -0.477,
+        "stance_frames": 8,
+        "stance_s": 0.0666666666666667,
+        "ymin": 0.196,
+        "yrange": 0.298,
+        "z_range": [
+          -0.642,
+          0.456
+        ]
+      },
+      "RightToes": {
+        "runs": 2,
+        "slope_z": -8.805,
+        "stance_frames": 8,
+        "stance_s": 0.0666666666666667,
+        "ymin": 0.071,
+        "yrange": 0.278,
+        "z_range": [
+          -0.725,
+          0.626
+        ]
+      }
+    },
+    "len": 0.666666686534882
+  },
+  "UAL1_Standard/Walk": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -0.967,
+        "stance_frames": 47,
+        "stance_s": 0.391666666666667,
+        "ymin": 0.182,
+        "yrange": 0.247,
+        "z_range": [
+          -0.38,
+          0.262
+        ]
+      },
+      "LeftToes": {
+        "runs": 1,
+        "slope_z": -0.933,
+        "stance_frames": 83,
+        "stance_s": 0.691666666666667,
+        "ymin": 0.095,
+        "yrange": 0.176,
+        "z_range": [
+          -0.375,
+          0.435
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -0.863,
+        "stance_frames": 39,
+        "stance_s": 0.325,
+        "ymin": 0.182,
+        "yrange": 0.247,
+        "z_range": [
+          -0.369,
+          0.262
+        ]
+      },
+      "RightToes": {
+        "runs": 2,
+        "slope_z": -0.985,
+        "stance_frames": 68,
+        "stance_s": 0.566666666666667,
+        "ymin": 0.095,
+        "yrange": 0.176,
+        "z_range": [
+          -0.375,
+          0.435
+        ]
+      }
+    },
+    "len": 1.33333337306976
+  },
+  "UAL1_Standard/Walk_Formal": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -0.965,
+        "stance_frames": 48,
+        "stance_s": 0.4,
+        "ymin": 0.182,
+        "yrange": 0.246,
+        "z_range": [
+          -0.38,
+          0.262
+        ]
+      },
+      "LeftToes": {
+        "runs": 1,
+        "slope_z": -0.933,
+        "stance_frames": 83,
+        "stance_s": 0.691666666666667,
+        "ymin": 0.096,
+        "yrange": 0.174,
+        "z_range": [
+          -0.375,
+          0.435
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -0.866,
+        "stance_frames": 40,
+        "stance_s": 0.333333333333333,
+        "ymin": 0.182,
+        "yrange": 0.245,
+        "z_range": [
+          -0.369,
+          0.262
+        ]
+      },
+      "RightToes": {
+        "runs": 2,
+        "slope_z": -0.984,
+        "stance_frames": 67,
+        "stance_s": 0.558333333333333,
+        "ymin": 0.094,
+        "yrange": 0.176,
+        "z_range": [
+          -0.375,
+          0.435
+        ]
+      }
+    },
+    "len": 1.33333337306976
+  },
+  "UAL2_Standard/Walk_Carry": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -0.647,
+        "stance_frames": 67,
+        "stance_s": 0.558333333333333,
+        "ymin": 0.174,
+        "yrange": 0.203,
+        "z_range": [
+          -0.377,
+          0.266
+        ]
+      },
+      "LeftToes": {
+        "runs": 2,
+        "slope_z": -0.626,
+        "stance_frames": 143,
+        "stance_s": 1.19166666666667,
+        "ymin": 0.086,
+        "yrange": 0.133,
+        "z_range": [
+          -0.362,
+          0.416
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -0.591,
+        "stance_frames": 53,
+        "stance_s": 0.441666666666667,
+        "ymin": 0.175,
+        "yrange": 0.207,
+        "z_range": [
+          -0.367,
+          0.266
+        ]
+      },
+      "RightToes": {
+        "runs": 2,
+        "slope_z": -0.651,
+        "stance_frames": 125,
+        "stance_s": 1.04166666666667,
+        "ymin": 0.086,
+        "yrange": 0.139,
+        "z_range": [
+          -0.362,
+          0.421
+        ]
+      }
+    },
+    "len": 2.0
+  },
+  "UAL2_Standard/Zombie_Walk_Fwd": {
+    "feet": {
+      "LeftFoot": {
+        "runs": 2,
+        "slope_z": -0.95,
+        "stance_frames": 44,
+        "stance_s": 0.366666666666667,
+        "ymin": 0.162,
+        "yrange": 0.154,
+        "z_range": [
+          -0.382,
+          0.253
+        ]
+      },
+      "LeftToes": {
+        "runs": 1,
+        "slope_z": -0.943,
+        "stance_frames": 85,
+        "stance_s": 0.708333333333333,
+        "ymin": 0.075,
+        "yrange": 0.084,
+        "z_range": [
+          -0.361,
+          0.407
+        ]
+      },
+      "RightFoot": {
+        "runs": 1,
+        "slope_z": -0.806,
+        "stance_frames": 38,
+        "stance_s": 0.316666666666667,
+        "ymin": 0.166,
+        "yrange": 0.047,
+        "z_range": [
+          -0.407,
+          0.262
+        ]
+      },
+      "RightToes": {
+        "runs": 1,
+        "slope_z": 0.112,
+        "stance_frames": 161,
+        "stance_s": 1.34166666666667,
+        "ymin": 0.077,
+        "yrange": 0.014,
+        "z_range": [
+          -0.286,
+          0.411
+        ]
+      }
+    },
+    "len": 1.33333337306976
+  },
+  "armature_scale": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]"
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "generate",
+  "title": "orox_suit_rustle_02",
+  "original_idea": "foley del traje del Orox v3: crujido de cuero mate, seco y discreto",
+  "audio_type": "sfx",
+  "prompt": "Realistic close-up foley of matte leather flexing once with a dry, soft creak, dark room, no cartoon effects.",
+  "prompt_used": "TrackType: SFX, Realistic close-up foley of matte leather flexing once with a dry, soft creak, dark room, no cartoon effects, matte worn leather strap and jacket panel, one short creak as the leather flexes and bends, a single dry crackle that ends quickly, matte tanned leather, dry, slightly stiff, low-mid crackle, no shine, no squeak like a hinge, dark indoor room, very close microphone, dry, no reverb, no background.",
+  "sound_fields": {
+    "source": "matte worn leather strap and jacket panel",
+    "action": "one short creak as the leather flexes and bends, a single dry crackle that ends quickly",
+    "material": "matte tanned leather, dry, slightly stiff, low-mid crackle, no shine, no squeak like a hinge",
+    "space": "dark indoor room, very close microphone, dry, no reverb, no background"
+  },
+  "bpm": null,
+  "seconds": 1.2,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 2303,
+  "candidate": 3,
+  "file": "orox_suit_rustle_02_v3.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-16T23:17:10",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -5.62,
+  "raw_peak_dbfs": -5.62,
+  "ceiling_gain_db": 0.0
+}

@@ -1,0 +1,12 @@
+import re
+p = "b8_skin.py"; s = open(p, encoding="utf-8").read()
+s = s.replace("(fb(X, Y, Z, 520, 2, 3.3) - 0.5) * 0.10 - pore * 0.05 + (fb(X, Y, Z, 170, 2, 6.6) - 0.5) * 0.10", "(fb(X, Y, Z, 520, 2, 3.3) - 0.5) * 0.05 - pore * 0.03 + (fb(X, Y, Z, 170, 2, 6.6) - 0.5) * 0.06")
+s = s.replace("h -= wr * 0.22", "h -= wr * 0.30").replace("burn * (0.16 * cord + 0.07 *", "burn * (0.10 * cord + 0.05 *").replace("ex = 0.0129", "ex = 0.05")
+s = s.replace("cordn = vn(X * 520, Y * 520, Z * 60)", "cordn = vn(X * 260, Y * 260, Z * 40)")
+open(p, "w", encoding="utf-8").write(s)
+p = "b6_head.py"; s = open(p, encoding="utf-8").read()
+s = s.replace("""    W = rs.uniform(0.70, 1.0) if var != 3 else rs.uniform(0.28, 0.45)""", """    W = rs.uniform(0.70, 1.0) if var != 3 else rs.uniform(0.28, 0.45)
+    if y < hcy - 3.5 and z > crown - 6.0: W = rs.uniform(0.40, 0.62); L = min(L, rs.uniform(1.2, 1.8))""")
+s = s.replace("flow = np.array([x * 0.10, -0.12, -1.0]) + rs.normal(0, 0.28, 3)", "flow = np.array([x * 0.12, -0.15, -1.0]) + rs.normal(0, 0.50, 3)")
+s = s.replace("W=rs.uniform(0.38, 0.55), var=2 if grey", "W=rs.uniform(0.30, 0.42), var=2 if grey").replace("L=rs.uniform(0.95, 1.55), W=rs", "L=rs.uniform(0.7, 1.6), W=rs")
+open(p, "w", encoding="utf-8").write(s)

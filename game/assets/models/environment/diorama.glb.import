@@ -1,0 +1,99 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dva2nda7kgs10"
+path="res://.godot/imported/diorama.glb-7d18c4b11cedd7489a11bed429d65a23.scn"
+
+[deps]
+
+source_file="res://assets/models/environment/diorama.glb"
+dest_files=["res://.godot/imported/diorama.glb-7d18c4b11cedd7489a11bed429d65a23.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"pal_board_joint": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_board_joint.tres",
+"use_external/path": "res://assets/materials/pbr/pal_board_joint.tres"
+},
+"pal_grass": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_grass.tres",
+"use_external/path": "res://assets/materials/pbr/pal_grass.tres"
+},
+"pal_grass_dark": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_grass_dark.tres",
+"use_external/path": "res://assets/materials/pbr/pal_grass_dark.tres"
+},
+"pal_ink": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_ink.tres",
+"use_external/path": "res://assets/materials/pbr/pal_ink.tres"
+},
+"pal_prop_blue": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_prop_blue.tres",
+"use_external/path": "res://assets/materials/pbr/pal_prop_blue.tres"
+},
+"pal_prop_cream": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_prop_cream.tres",
+"use_external/path": "res://assets/materials/pbr/pal_prop_cream.tres"
+},
+"pal_rock": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_rock.tres",
+"use_external/path": "res://assets/materials/pbr/pal_rock.tres"
+},
+"pal_soil": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_soil.tres",
+"use_external/path": "res://assets/materials/pbr/pal_soil.tres"
+},
+"pal_soil_dark": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_soil_dark.tres",
+"use_external/path": "res://assets/materials/pbr/pal_soil_dark.tres"
+},
+"pal_table": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/materials/pbr/pal_table.tres",
+"use_external/path": "res://assets/materials/pbr/pal_table.tres"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

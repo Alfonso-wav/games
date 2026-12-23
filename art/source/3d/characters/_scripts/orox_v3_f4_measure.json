@@ -1,0 +1,33 @@
+{
+ "F2_arco_max_deg": {
+  "frente": [
+   37.5,
+   34.0
+  ],
+  "perfil": [
+   31.1,
+   47.3
+  ]
+ },
+ "F3_bordes_diedro_gt25": {
+  "aristas": 1289,
+  "radio_mm_p5_p50_p95": [
+   7.4,
+   20.2,
+   44.9
+  ],
+  "menor_2mm": 0,
+  "entre_4_10mm_frac": 0.17
+ },
+ "aristas_vivas_diedro>60deg": 517,
+ "hand_L": {
+  "hueso_m": 0.094,
+  "malla_largo_m": 0.097
+ },
+ "hand_R": {
+  "hueso_m": 0.094,
+  "malla_largo_m": 0.097
+ },
+ "encorvado_malla_deg_z056_086": 13.3,
+ "encorvado_huesos_hips_chest_deg": 14.5
+}

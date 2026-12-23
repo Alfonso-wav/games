@@ -1,0 +1,47 @@
+{
+  "sheet": "art/source/3d/_previews/T-273.1_pawn_hook_contact.png",
+  "grid": {
+    "cols": 2,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 640
+  },
+  "panels": [
+    {
+      "label": "frente",
+      "source": "art/source/3d/_previews/pawn_hook_front.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 7.32,
+      "L_p10": 6.88,
+      "L_p90": 7.71
+    },
+    {
+      "label": "perfil",
+      "source": "art/source/3d/_previews/pawn_hook_side.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 7.32,
+      "L_p10": 6.88,
+      "L_p90": 7.36
+    },
+    {
+      "label": "tres cuartos",
+      "source": "art/source/3d/_previews/pawn_hook_tres4.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 7.32,
+      "L_p10": 6.88,
+      "L_p90": 7.71
+    },
+    {
+      "label": "tapa y etiqueta",
+      "source": "art/source/3d/_previews/pawn_hook_tapa.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 7.32,
+      "L_p10": 7.22,
+      "L_p90": 47.82
+    }
+  ]
+}

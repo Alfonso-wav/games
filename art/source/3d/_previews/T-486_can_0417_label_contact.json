@@ -1,0 +1,65 @@
+{
+  "sheet": "art/source/3d/_previews/T-486_can_0417_label_contact.png",
+  "grid": {
+    "cols": 3,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 640
+  },
+  "panels": [
+    {
+      "label": "tres_cuartos",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/1_tres_cuartos.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 71.15
+    },
+    {
+      "label": "frontal",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/2_etiqueta_frontal.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 71.63,
+      "L_p10": 3.12,
+      "L_p90": 93.11
+    },
+    {
+      "label": "izq",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/3_etiqueta_izq.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 70.9,
+      "L_p10": 3.12,
+      "L_p90": 92.04
+    },
+    {
+      "label": "der",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/4_etiqueta_der.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 70.79,
+      "L_p10": 3.12,
+      "L_p90": 92.39
+    },
+    {
+      "label": "dorso",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/5_etiqueta_dorso.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 73.63,
+      "L_p10": 3.12,
+      "L_p90": 92.76
+    },
+    {
+      "label": "tapa_asa",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r/6_perfil_tapa_asa.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 70.08
+    }
+  ]
+}

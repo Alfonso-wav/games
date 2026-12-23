@@ -1,0 +1,14 @@
+{
+  "title": "orox_hook_up",
+  "tarea": "T-360",
+  "prompt_used": "TrackType: SFX, Close-up dry recording of an old electric winch drum slowly reeling in a thin steel cable, a hook rising on a fine chain under motor strain, dark industrial room. (sound_source/action/material/space de T-360, subida)",
+  "seed": 609318115,
+  "raw_source": "audio/source/_generated/orox_hook_up_v2.wav",
+  "candidates": {"v1": "golpe de cierre a 1,2 s con pico alto (descartado)", "v2": "elegido: cuerpo estable de carga, golpe de 1,1 s contenido, cola a -41 dBFS", "v3": "mismo golpe a 1,15 s, cola algo más sucia (alternativa)"},
+  "post": "corte 0-1.5 s, fade in 3 ms, fade out 70 ms desde 1,43 s, ganancia -9,32 dB (pico a -12 dBFS), 44,1 kHz estéreo 24 bit",
+  "post_notes": "Elegido por medición de envolvente de 50 ms sobre mezcla mono (el pico estéreo se toma del sidecar del generador). Sin escucha. Variación de la bajada con la misma familia de torno; el cableado puede usar una u otra o alternarlas.",
+  "ogg": "game/assets/audio/sfx/orox_hook_up.ogg",
+  "ogg_quality_libvorbis": 6,
+  "measured": {"lufs_I_ogg": -31.8, "ogg_peak_dbfs": -11.9, "ref_take_lufs_I": -32.3, "ref_take_peak_dbfs": -12.1},
+  "seed_status": "verificada por generación (seed registrado en raw)"
+}

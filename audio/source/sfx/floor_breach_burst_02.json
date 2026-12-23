@@ -1,0 +1,50 @@
+{
+  "kind": "process",
+  "input_audio": ".\\audio\\source\\_generated\\floor_breach_burst_v2.wav",
+  "source": {
+    "kind": "generate",
+    "title": "floor_breach_burst",
+    "original_idea": "Un crujido fuerte de tablas que revientan desde abajo, con astillas (T-629.15)",
+    "audio_type": "sfx",
+    "prompt": "Dark, realistic, a single violent crack of old floorboards breaking open from underneath in a silent room.",
+    "prompt_used": "TrackType: SFX, Dark, realistic, a single violent crack of old floorboards breaking open from underneath in a silent room, old wooden floorboards splitting and bursting upward from below, a single heavy crack, one sharp loud crack and splintering snap, boards lifting, a few splinters and clods of earth dropping after, then quick decay to silence, dry aged pine, splintering fibres, hard transient, dirt and grit, small dark room interior, close microphone, dry with a short tail of wood resonance.",
+    "sound_fields": {
+      "source": "old wooden floorboards splitting and bursting upward from below, a single heavy crack",
+      "action": "one sharp loud crack and splintering snap, boards lifting, a few splinters and clods of earth dropping after, then quick decay to silence",
+      "material": "dry aged pine, splintering fibres, hard transient, dirt and grit",
+      "space": "small dark room interior, close microphone, dry with a short tail of wood resonance"
+    },
+    "bpm": null,
+    "seconds": 2.5,
+    "negative_prompt": null,
+    "cfg": 1.0,
+    "steps": 8,
+    "variations": 2,
+    "seed": 629171,
+    "candidate": 2,
+    "file": "floor_breach_burst_v2.wav",
+    "sample_rate": 44100,
+    "bit_depth": 24,
+    "created": "2026-12-23T09:28:40",
+    "backend": "sa3-torch",
+    "model": "medium + same-l",
+    "peak_dbfs": -1.0,
+    "raw_peak_dbfs": 0.0,
+    "ceiling_gain_db": -1.0
+  },
+  "created": "2026-12-23T09:29:35",
+  "format": "wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 2.43,
+  "steps": [
+    "trim 0.07–None",
+    "resample 44100→48000",
+    "fade 0.0/60.0 ms",
+    "peak normalize -1.5 dBFS (-0.64 dB)"
+  ],
+  "peak": 0.841,
+  "peak_dbfs": -1.5,
+  "rms": 0.0162,
+  "file": "floor_breach_burst_02.wav"
+}

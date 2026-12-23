@@ -1,0 +1,812 @@
+{
+ "blend": ".\\art\\source\\3d\\furniture_steampunk\\study\\desk_pedestal_oak.blend",
+ "objects": [
+  {
+   "name": "desk_pedestal_oak-convcolonly",
+   "tris": 48,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_body",
+   "tris": 2216,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_16",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_17",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_18",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -180.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_19",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_20",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_21",
+   "tris": 164,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_22",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -180.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_cantonera_23",
+   "tris": 160,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_clamp_32",
+   "tris": 128,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -180.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_clamp_33",
+   "tris": 128,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    -180.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_clamp_34",
+   "tris": 128,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_drawer_c",
+   "tris": 726,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_fitting_35",
+   "tris": 84,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_gauge_36",
+   "tris": 296,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_keyhole_07",
+   "tris": 68,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_keyhole_10",
+   "tris": 68,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_keyhole_13",
+   "tris": 68,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_metal",
+   "tris": 2126,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_01",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_02",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_03",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_04",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_05",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_06",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_08",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_09",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_11",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_12",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_14",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_pull_15",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_24",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_25",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_26",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_27",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_28",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_29",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_30",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  },
+  {
+   "name": "desk_pedestal_oak_rivet_31",
+   "tris": 24,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    90.0
+   ],
+   "applied": false
+  }
+ ],
+ "object_count": 40,
+ "dims_m": {
+  "x": 1.4007,
+  "y": 0.758,
+  "z": 1.08
+ },
+ "tris": 9048,
+ "origin": {
+  "bbox_min": [
+   -0.7,
+   -0.375,
+   0.0
+  ],
+  "bbox_max": [
+   0.7007,
+   0.383,
+   1.08
+  ],
+  "offset_from_base_center": [
+   -0.0004,
+   -0.004,
+   0.0
+  ],
+  "offset_from_base_corner": [
+   0.7,
+   0.375,
+   0.0
+  ],
+  "offset_from_center": [
+   -0.0004,
+   -0.004,
+   -0.54
+  ]
+ },
+ "unapplied": [
+  "desk_pedestal_oak_cantonera_17",
+  "desk_pedestal_oak_cantonera_18",
+  "desk_pedestal_oak_cantonera_19",
+  "desk_pedestal_oak_cantonera_21",
+  "desk_pedestal_oak_cantonera_22",
+  "desk_pedestal_oak_cantonera_23",
+  "desk_pedestal_oak_clamp_32",
+  "desk_pedestal_oak_clamp_33",
+  "desk_pedestal_oak_clamp_34",
+  "desk_pedestal_oak_rivet_24",
+  "desk_pedestal_oak_rivet_25",
+  "desk_pedestal_oak_rivet_26",
+  "desk_pedestal_oak_rivet_27",
+  "desk_pedestal_oak_rivet_28",
+  "desk_pedestal_oak_rivet_29",
+  "desk_pedestal_oak_rivet_30",
+  "desk_pedestal_oak_rivet_31"
+ ],
+ "materials": [
+  {
+   "name": "sp_oak",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": true,
+    "image": null
+   },
+   "roughness": {
+    "linked": true,
+    "image": null
+   }
+  },
+  {
+   "name": "sp_mahogany",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": true,
+    "image": null
+   },
+   "roughness": {
+    "linked": true,
+    "image": null
+   }
+  },
+  {
+   "name": "sp_leather",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": true,
+    "image": null
+   },
+   "roughness": {
+    "linked": false,
+    "image": null,
+    "value": 0.7
+   }
+  },
+  {
+   "name": "sp_brass",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": true,
+    "image": null
+   },
+   "roughness": {
+    "linked": true,
+    "image": null
+   }
+  },
+  {
+   "name": "sp_enamel",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": false,
+    "image": null
+   },
+   "roughness": {
+    "linked": false,
+    "image": null,
+    "value": 0.55
+   }
+  },
+  {
+   "name": "sp_copper",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": null
+   },
+   "normal": {
+    "linked": true,
+    "image": null
+   },
+   "roughness": {
+    "linked": true,
+    "image": null
+   }
+  }
+ ],
+ "textures": {},
+ "limits": {
+  "dims_min": [
+   1.39,
+   0.74,
+   1.07
+  ],
+  "dims_max": [
+   1.41,
+   0.76,
+   1.09
+  ],
+  "max_tris": 15600,
+  "max_tex_res": 2048,
+  "origin": "base_center",
+  "origin_tol": 0.01,
+  "name_prefixes": [
+   "desk_pedestal_oak",
+   "sp_"
+  ],
+  "require_applied": true,
+  "max_materials": 6
+ },
+ "criterios": {
+  "dims": {
+   "pass": true,
+   "detail": "medido [1.4007, 0.758, 1.08], min [1.39, 0.74, 1.07], max [1.41, 0.76, 1.09]"
+  },
+  "tris": {
+   "pass": true,
+   "detail": "9048 de max 15600"
+  },
+  "tex_res": {
+   "pass": true,
+   "detail": "lado mayor 0 de max 2048 (0 texturas)"
+  },
+  "origin": {
+   "pass": true,
+   "detail": "origen respecto a base_center = [-0.0004, -0.004, 0.0] (tol 0.01)"
+  },
+  "prefixes": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "applied": {
+   "pass": false,
+   "detail": "sin aplicar: ['desk_pedestal_oak_cantonera_17', 'desk_pedestal_oak_cantonera_18', 'desk_pedestal_oak_cantonera_19', 'desk_pedestal_oak_cantonera_21', 'desk_pedestal_oak_cantonera_22', 'desk_pedestal_oak_cantonera_23', 'desk_pedestal_oak_clamp_32', 'desk_pedestal_oak_clamp_33', 'desk_pedestal_oak_clamp_34', 'desk_pedestal_oak_rivet_24', 'desk_pedestal_oak_rivet_25', 'desk_pedestal_oak_rivet_26', 'desk_pedestal_oak_rivet_27', 'desk_pedestal_oak_rivet_28', 'desk_pedestal_oak_rivet_29', 'desk_pedestal_oak_rivet_30', 'desk_pedestal_oak_rivet_31']"
+  },
+  "materials_count": {
+   "pass": true,
+   "detail": "6 de max 6"
+  }
+ },
+ "pass": false
+}

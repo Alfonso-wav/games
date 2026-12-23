@@ -1,0 +1,24 @@
+{
+  "tarea": "T-396",
+  "sfx_tipo": "sfx",
+  "pico_objetivo_dbfs": -1.5,
+  "master": "WAV 24 bit 44.1 kHz estéreo",
+  "ogg": "libvorbis q6, 44.1 kHz",
+  "fade_out_ms": 20,
+  "modelo": "medium + same-l (Stable Audio 3)",
+  "referencia_nivel": {
+    "flag_throw_impact": -27.81,
+    "flag_whoosh": -19.75
+  },
+  "nota": "round-robin de flag_throw_impact / flag_whoosh; el cableado lo hace gameplay-programmer en T-392.1",
+  "nombre": "flag_throw_impact_02",
+  "origen_candidato": "audio/source/_generated/flag_throw_impact_t396_v3.wav",
+  "semilla_origen": 4522,
+  "prompt": "variante T-396: twang un poco más agudo (prompt de la variante t396, seed 4520 lote, candidato 3)",
+  "procesado": {
+    "recorte": "ninguno (1,00 s)",
+    "ajuste_cuerpo_db": 0.0,
+    "ventana_pico_ms": null
+  },
+  "seleccion": "variante T-396 con pico de impacto en 6 ms y twang más brillante; ya en -27,95 LUFS sin procesado de dinámica; cola a -40 dB a 0,66 s (original 0,52 s)"
+}

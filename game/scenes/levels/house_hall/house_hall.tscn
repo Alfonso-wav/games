@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/house_hall.gd" id="1_root"]
+[ext_resource type="PackedScene" path="res://scenes/board/board.tscn" id="2_board"]
+[ext_resource type="PackedScene" path="res://scenes/camera/camera_rig.tscn" id="3_cam"]
+[ext_resource type="PackedScene" path="res://scenes/mole/mole.tscn" id="4_mole"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/cinematics/house_real.tscn" id="6_house"]
+[ext_resource type="PackedScene" path="res://scenes/levels/house_hall/burrow_intro.tscn" id="7_burrow"]
+
+[node name="HouseHall" type="Node3D"]
+process_mode = 3
+script = ExtResource("1_root")
+
+[node name="World" type="Node3D" parent="."]
+process_mode = 1
+
+[node name="HouseReal" parent="World" instance=ExtResource("6_house")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.49, -0.62, -3.9)
+
+[node name="Board" parent="World" instance=ExtResource("2_board")]
+unique_name_in_owner = true
+
+[node name="CameraRig" parent="World" instance=ExtResource("3_cam")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.27, 1.05, 0.5)
+
+[node name="Mole" parent="World" instance=ExtResource("4_mole")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.27, 0.05, 0.5)
+
+[node name="HUD" parent="." instance=ExtResource("5_hud")]
+unique_name_in_owner = true
+
+[node name="BurrowIntro" parent="." instance=ExtResource("7_burrow")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91, -0.632, 3.7)

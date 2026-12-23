@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/posters/poster_odds_board.tres" id="m0"]
+[ext_resource type="Material" path="res://materials/posters/poster_house_rules.tres" id="m1"]
+[ext_resource type="Material" path="res://materials/posters/poster_neon_ad.tres" id="m2"]
+
+[sub_resource type="QuadMesh" id="q"]
+size = Vector2(1, 1.5)
+subdivide_width = 8
+subdivide_depth = 12
+
+[node name="Posters" type="Node3D"]
+metadata/_note = "T-051c (Ximena): carteles de Miri en penumbra, a 2 m o mas de la camara de juego. Torcidos y no centrados. Coordenadas de mundo."
+
+[node name="PosterOddsBoard" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.61884, 0.03785, 0, -0.03785, 0.61884, 0, 0, 0, 0.62, 5.2, 2.35, -20.985)
+mesh = SubResource("q")
+surface_material_override/0 = ExtResource("m0")
+cast_shadow = 0
+
+[node name="PosterHouseRules" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.57859, 0.040459, 0, 0.040459, 0.57859, 0, 0, 0, -0.58, 6.3, 2.1, 0.985)
+mesh = SubResource("q")
+surface_material_override/0 = ExtResource("m1")
+cast_shadow = 0
+
+[node name="PosterNeonAd" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 0, -0.66, -0.023034, 0.6596, 0, 0.6596, 0.023034, 0, 20.985, 2.2, -13.6)
+mesh = SubResource("q")
+surface_material_override/0 = ExtResource("m2")
+cast_shadow = 0

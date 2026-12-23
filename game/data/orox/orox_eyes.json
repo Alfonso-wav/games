@@ -1,0 +1,200 @@
+{
+  "_nota": "Orox aparcado (T-364, CEO 2026-12-17). No se lee con use_orox = false.",
+  "_meta": {
+    "task": "T-235",
+    "spec": "design/specs/orox_v3_eyes.md",
+    "version": "1.5",
+    "date": "2026-12-17",
+    "note": "Multiplicadores sobre el valor de reposo leido UNA vez del material y de la luz (orox_eye_tic.gd, _bind_eye). Nunca se multiplica sobre el valor actual. Los valores del tic NO viven aqui (siguen en @export de OroxEyeTic, L-011).",
+    "changelog": [
+      "1.0 (T-235): version inicial.",
+      "1.1 (T-270): umbrales coherentes de T-265. Regla: el halo nunca pasa de L* 27 en ninguna vision. Halo = canales iris y light (el glow de limbo sigue al iris). Reposo de diseno del halo L* 21 (max 21,4) a near_m. Techo de pico x1,52 = Y(27)/Y(21,4). breath_amp separado en breath_amp_halo / breath_amp_core. Halo fuera de distance_comp (applies_to solo core). Topes: iris_mult_max y light_mult_max 1,52; spikes 1,15/1,15/1,24; presion +0,06. Calculo de cada pico en design/specs/T-270-orox-eyes-halo.md y en halo.peaks.",
+      "1.2 (T-270, dato de Miriam T-269): banda de diseno H 17-26 en norm, deut y prot. Prot sale ~2,5 L* mas alto que norm con la misma k, asi que la banda en norm es 17,0-23,5. Reposo del halo L* 20,1 (ventana 20,0-20,2). Techo iris/light 1,29 (Y(23,5)/Y(20,2) = 1,299). Estados vivos con mult ~1 y la diferencia en breath_hz y en el nucleo. Presion +0,05 y sin amplitud extra en el halo. Spikes 1,10/1,10/1,11 (el recorte manda). defeat queda fuera de la banda [DECISION PENDIENTE]. Referencia que pasa: #2A78FF*(0,40+-0,055).",
+      "1.3 (T-340/T-341): el controlador LEE breath.applies_to (canales que laten; antes lo ignoraba) y el halo (iris, light) late explicitamente. distance_comp.applies_to sigue en [core]: eso no apaga el pulso del halo, solo evita que la compensacion de distancia lo recorte contra el techo 1,29. Nueva clave pulse_option (D-034 a): ajuste Pulso de los ojos, por defecto encendido; apagado deja el brillo fijo (respiracion y tic a 1) con fundido fade_s. No se toca idle.amp (espera T-244.3).",
+      "1.4 (T-350.3): solo la nota de distance_comp pasa del suelo del nucleo E8 de 85 a 77 (D-047 a, medido en T-350.1). Ningun valor numerico cambia.",
+      "1.5 (T-270.1): D-038 a, la derrota es un apagado narrativo exento de la banda de halo (L* 17-26) y del suelo 15. Nueva clave halo.defeat_exempt y etiqueta del caso defeat en halo.peaks (antes DECISION PENDIENTE; cierra la pendiente de 1.2). Ningun valor numerico cambia."
+    ]
+  },
+  "color": {
+    "iris_hex": "#1A6EFF",
+    "core_hex": "#C8E4FF",
+    "limbal_ring_emission_mult": 0.2,
+    "hue_locked": true,
+    "captured_hue_min_deg": 210,
+    "captured_hue_max_deg": 235,
+    "captured_saturation_min": 0.55
+  },
+  "halo": {
+    "_note": "T-270 v1.2. Contrato de diseno, no lo lee el controlador (el tope real lo aplican limits.iris_mult_max y limits.light_mult_max). La tech-artist calibra la energia de reposo de luz e iris para que H (ring_L_p90) en idle, fase 0, sin presion, a near_m, en vision norm, quede en rest_L_target (ventana rest_L_min-rest_L_max). Si mide otro reposo, el techo se recalcula: mult_max = Y(norm_band_max) / Y(H_reposo_medido), con Y = ((L*+16)/116)^3.",
+    "channels": ["iris", "light"],
+    "source": "T-269 (Miriam): H entre 17 y 26 en norm, deut y prot; prot ~ +2,5 L* sobre norm con la misma k. Limites medidos P9 <= 27 y P10 >= 15.",
+    "band_L": [17.0, 26.0],
+    "prot_offset_L": 2.5,
+    "norm_band_L": [17.0, 23.5],
+    "rest_L_target": 20.1,
+    "rest_L_min": 20.0,
+    "rest_L_max": 20.2,
+    "ceiling_L": 27.0,
+    "mask_L": 30.0,
+    "floor_L": 15.0,
+    "peak_ratio_max": 1.29,
+    "reference_pass": "#2A78FF * (0,40 +- 0,055) en sRGB: plano da L* 17,5-24,0 en norm (Y x1,28 / x0,76 sobre k 0,40). Nuestro idle (x1,22 / x0,78 en Y) cae dentro de ese recorrido.",
+    "peaks_formula": "F = mult_estado * (1 + mult_add_presion * p) * (1 + breath_amp_halo) * spike, recortado a 1,29 ; L* = 116 * cbrt(Y_reposo * F) - 16 ; picos con reposo 20,2 -> L* = 36,2 * cbrt(F) - 16 ; valles con reposo 20,0 -> L* = 36,0 * cbrt(F) - 16 ; prot = norm + 2,5",
+    "peaks": [
+      { "case": "idle/walk p0 pico",            "F": 1.220, "L_norm": 22.7, "L_prot": 25.2 },
+      { "case": "idle/walk p0 valle",           "F": 0.780, "L_norm": 17.1, "L_prot": 19.6 },
+      { "case": "idle/walk p1 pico",            "F": 1.281, "L_norm": 23.3, "L_prot": 25.8 },
+      { "case": "idle/walk p1 valle",           "F": 0.819, "L_norm": 17.7, "L_prot": 20.2 },
+      { "case": "run p0 valle",                 "F": 0.798, "L_norm": 17.4, "L_prot": 19.9 },
+      { "case": "run p1 pico",                  "F": 1.283, "L_norm": 23.3, "L_prot": 25.8 },
+      { "case": "probe p1 + probe_impact",      "F": 1.273, "L_norm": 23.2, "L_prot": 25.7 },
+      { "case": "flag p1 + flag_plant",         "F": 1.261, "L_norm": 23.1, "L_prot": 25.6 },
+      { "case": "unflag p1 pico",               "F": 1.135, "L_norm": 21.8, "L_prot": 24.3 },
+      { "case": "victory pico",                 "F": 1.283, "L_norm": 23.3, "L_prot": 25.8 },
+      { "case": "victory valle",                "F": 0.837, "L_norm": 17.9, "L_prot": 20.4 },
+      { "case": "mine_surge cualquier estado (recortado a 1,29)", "F": 1.290, "L_norm": 23.4, "L_prot": 25.9 },
+      { "case": "defeat (apagado narrativo, exento de banda; D-038 a)", "F": 0.480, "L_norm": 12.3, "L_prot": 14.8 }
+    ],
+    "defeat_exempt": {
+      "_note": "D-038 a (T-270.1, CEO 2026-12-17): la derrota es un apagado narrativo (corte seco, montaje estilo Tarantino). El halo puede salir de la banda estable band_L (17-26) y del suelo floor_L (15), y se apaga con los ojos (~12 norm, ~15 prot). Exento de la medida de banda: P9 (halo <= 27), P10 (>= 15) y el halo E8 (<= 28) NO se exigen en defeat ni defeat_loop ni en defeat_sequence. El techo ceiling_L 27 sigue valiendo por arriba: la secuencia de parpadeos no debe superar 1,29 (keys max 0,90). Los valores numericos no cambian.",
+      "applies_to_states": ["defeat", "defeat_loop"],
+      "applies_to_sequence": "defeat_sequence",
+      "exempt_from": ["band_L", "floor_L", "norm_band_L"],
+      "still_enforced": ["ceiling_L", "limits.iris_mult_max", "limits.light_mult_max"],
+      "decision": "D-038 a",
+      "expected_L_norm": 12.3,
+      "expected_L_prot": 14.8
+    },
+    "amplitude_pp_norm_at_20_1": { "idle": 5.3, "walk": 5.3, "run": 5.1, "victory": 5.2 }
+  },
+  "limits": {
+    "iris_mult_min": 0.25,
+    "iris_mult_max": 1.29,
+    "core_mult_min": 0.25,
+    "core_mult_max": 1.9,
+    "core_scale_min": 0.7,
+    "core_scale_max": 1.3,
+    "light_mult_min": 0.2,
+    "light_mult_max": 1.29,
+    "max_flashes_per_s": 3.0
+  },
+  "distance_comp": {
+    "near_m": 2.4,
+    "far_m": 4.5,
+    "mult_at_far": 1.6,
+    "applies_to": ["core"],
+    "_note": "T-270: el halo (iris y light) queda fuera. x1,6 a 4,5 m sobre un techo de x1,29 no deja sitio al pulso. La legibilidad lejana la lleva el nucleo (E8 nucleo >= 77, T-350.3). El controlador debe LEER applies_to (hoy aplica a todo menos light)."
+  },
+  "breath": {
+    "clock": "global_monotonic_pausable",
+    "waveform": "sine",
+    "applies_to": ["iris", "core", "light"],
+    "halo_channels": ["iris", "light"],
+    "amp_by_channel": { "iris": "breath_amp_halo", "light": "breath_amp_halo", "core": "breath_amp_core" },
+    "_note": "T-270: breath_amp (legacy) se mantiene igual a breath_amp_halo como respaldo si faltan las claves nuevas. Con las nuevas, breath_amp no se usa."
+  },
+  "pulse_option": {
+    "_note": "D-034 a (T-341). Ajuste Pulso de los ojos (pausa, tecla O; se guarda en prefs). Apagado: respiracion y tic del ojo valen 1 (brillo fijo en el reposo del estado). No afecta a picos (probe/flag/mina) ni a la secuencia de derrota: son eventos, no latido.",
+    "default_on": true,
+    "fade_s": 0.35,
+    "freezes": ["breath", "tic"]
+  },
+  "transition": {
+    "easing": "smoothstep",
+    "from": "current_displayed_value",
+    "default_s": 0.35
+  },
+  "states": {
+    "idle":         { "iris_mult": 1.00, "core_mult": 1.00, "core_scale": 1.00, "light_mult": 1.00, "breath_hz": 0.25, "breath_amp": 0.22, "breath_amp_halo": 0.22, "breath_amp_core": 0.03, "enter_s": 0.50, "hum_db": 0.0,  "hum_pitch": 1.00 },
+    "walk":         { "iris_mult": 1.00, "core_mult": 1.00, "core_scale": 1.00, "light_mult": 1.00, "breath_hz": 0.30, "breath_amp": 0.22, "breath_amp_halo": 0.22, "breath_amp_core": 0.02, "enter_s": 0.40, "hum_db": 0.0,  "hum_pitch": 1.00 },
+    "run":          { "iris_mult": 1.01, "core_mult": 1.05, "core_scale": 0.95, "light_mult": 1.01, "breath_hz": 0.50, "breath_amp": 0.21, "breath_amp_halo": 0.21, "breath_amp_core": 0.02, "enter_s": 0.40, "hum_db": 1.0,  "hum_pitch": 1.03 },
+    "probe":        { "iris_mult": 1.06, "core_mult": 1.10, "core_scale": 0.85, "light_mult": 1.06, "breath_hz": 0.25, "breath_amp": 0.04, "breath_amp_halo": 0.04, "breath_amp_core": 0.02, "enter_s": 0.15, "hum_db": 1.5,  "hum_pitch": 1.02 },
+    "flag":         { "iris_mult": 1.05, "core_mult": 1.05, "core_scale": 0.90, "light_mult": 1.05, "breath_hz": 0.25, "breath_amp": 0.04, "breath_amp_halo": 0.04, "breath_amp_core": 0.02, "enter_s": 0.15, "hum_db": 1.0,  "hum_pitch": 1.02 },
+    "flag_v5":      { "iris_mult": 1.05, "core_mult": 1.05, "core_scale": 0.90, "light_mult": 1.05, "breath_hz": 0.25, "breath_amp": 0.04, "breath_amp_halo": 0.04, "breath_amp_core": 0.02, "enter_s": 0.15, "hum_db": 1.0,  "hum_pitch": 1.02 },
+    "unflag":       { "iris_mult": 1.02, "core_mult": 1.00, "core_scale": 0.95, "light_mult": 1.02, "breath_hz": 0.25, "breath_amp": 0.06, "breath_amp_halo": 0.06, "breath_amp_core": 0.02, "enter_s": 0.15, "hum_db": 0.5,  "hum_pitch": 1.00 },
+    "victory":      { "iris_mult": 1.06, "core_mult": 1.20, "core_scale": 1.10, "light_mult": 1.06, "breath_hz": 0.20, "breath_amp": 0.21, "breath_amp_halo": 0.21, "breath_amp_core": 0.03, "enter_s": 0.60, "hum_db": 2.0,  "hum_pitch": 1.05 },
+    "victory_loop": { "iris_mult": 1.06, "core_mult": 1.20, "core_scale": 1.10, "light_mult": 1.06, "breath_hz": 0.20, "breath_amp": 0.21, "breath_amp_halo": 0.21, "breath_amp_core": 0.03, "enter_s": 0.60, "hum_db": 2.0,  "hum_pitch": 1.05 },
+    "defeat":       { "iris_mult": 0.40, "core_mult": 0.45, "core_scale": 0.80, "light_mult": 0.40, "breath_hz": 0.15, "breath_amp": 0.20, "breath_amp_halo": 0.20, "breath_amp_core": 0.03, "enter_s": 0.00, "hum_db": -4.0, "hum_pitch": 0.82 },
+    "defeat_loop":  { "iris_mult": 0.40, "core_mult": 0.45, "core_scale": 0.80, "light_mult": 0.40, "breath_hz": 0.15, "breath_amp": 0.20, "breath_amp_halo": 0.20, "breath_amp_core": 0.03, "enter_s": 0.00, "hum_db": -4.0, "hum_pitch": 0.82 }
+  },
+  "action_return_s": 0.35,
+  "spikes": {
+    "probe_impact": { "marker": "impact", "iris_mult": 1.10, "attack_s": 0.03, "release_s": 0.12 },
+    "flag_plant":   { "marker": "plant",  "iris_mult": 1.10, "attack_s": 0.03, "release_s": 0.10 },
+    "mine_surge":   { "event": "mine_exploded", "iris_mult": 1.11, "attack_s": 0.02, "release_s": 0.06 }
+  },
+  "defeat_sequence": {
+    "start_on": "defeat_blackout_off",
+    "fallback_start_s": 0.70,
+    "hum_cut_on_blackout_s": 0.02,
+    "hum_return_s": 0.60,
+    "hum_pitch_glide_s": 1.50,
+    "keys": [
+      { "t": 0.00, "mult": 0.25 },
+      { "t": 0.10, "mult": 0.90 },
+      { "t": 0.30, "mult": 0.30 },
+      { "t": 0.55, "mult": 0.75 },
+      { "t": 0.70, "mult": 0.28 },
+      { "t": 1.00, "mult": 0.60 },
+      { "t": 1.15, "mult": 0.30 },
+      { "t": 1.60, "mult": 0.45 },
+      { "t": 2.40, "mult": 0.40 }
+    ],
+    "applies_to": ["iris", "core", "light"]
+  },
+  "modifiers": {
+    "look":            { "hum_db": -6.0,  "transition_s": 0.40 },
+    "paused":          { "hum_db": -10.0, "transition_s": 0.25, "eyes_frozen": true },
+    "cine":            { "pressure_enabled": false, "hum_db": 0.0, "transition_s": 0.30 },
+    "defeat_blackout": { "hum_db": -80.0, "transition_s": 0.02 },
+    "board_reset":     { "eyes_snap_s": 0.0, "hum_glide_s": 0.30 }
+  },
+  "pressure_proposal": {
+    "status": "PROPUESTA",
+    "enabled": true,
+    "source": "PressureMeter.display_pressure()",
+    "active_in": ["idle", "walk", "run", "probe", "flag", "flag_v5", "unflag"],
+    "iris_mult_add": 0.05,
+    "core_mult_add": 0.08,
+    "light_mult_add": 0.05,
+    "breath_hz_add": 0.35,
+    "breath_amp_add": 0.0,
+    "breath_amp_add_halo": 0.0,
+    "breath_amp_add_core": 0.0,
+    "hum_pitch_add": 0.04,
+    "hum_02_db_at_p0": -40.0,
+    "hum_02_db_at_p1": -10.0
+  },
+  "hum": {
+    "base_clip": "res://assets/audio/sfx/orox/orox_eye_hum_01.ogg",
+    "layer_clip": "res://assets/audio/sfx/orox/orox_eye_hum_02.ogg",
+    "base_volume_db": -6.0,
+    "base_volume_status": "PENDIENTE_OIDO",
+    "player": "AudioStreamPlayer3D",
+    "attach": "cabeza de Orox (hijo del hueso de cabeza)",
+    "unit_size": 1.5,
+    "max_distance_m": 12.0,
+    "pitch_glide_s": 0.30
+  },
+  "tic": {
+    "values_source": "game/scripts/mole/orox_eye_tic.gd (@export)",
+    "eyes": ["L"],
+    "light_affected": ["L"],
+    "layer": "multiplica sobre el valor del estado: shown = state_value * lerp(1, energy_factor, pulse)",
+    "active_in_states": ["idle", "walk", "run", "probe", "flag", "flag_v5", "unflag", "victory", "victory_loop"]
+  },
+  "blink_proposal": {
+    "status": "PROPUESTA",
+    "shape_key": "eye_blink",
+    "direction": "abajo_arriba",
+    "interval_min_s": 4.0,
+    "interval_max_s": 7.0,
+    "duration_s": 0.19,
+    "emission_mult_closed": 0.15,
+    "left_eye_delay_s": 0.067,
+    "sfx": "orox_eye_blink_01",
+    "defeat_fast_blinks_min": 2,
+    "defeat_fast_blinks_max": 3,
+    "defeat_fast_blink_gap_s": 0.12
+  }
+}

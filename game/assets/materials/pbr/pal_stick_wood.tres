@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_stick_wood"
+cull_mode = 2
+albedo_color = Color(0.85098034, 0.70196074, 0.47843137, 1)
+metallic_specular = 0.35
+roughness = 0.8

@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/screen_vignette.gdshader" id="1_shader"]
+
+[sub_resource type="ShaderMaterial" id="Mat_vignette"]
+shader = ExtResource("1_shader")
+shader_parameter/strength = 0.11
+shader_parameter/inner = 0.45
+shader_parameter/tint = Color(0.04, 0.03, 0.05, 1)
+
+[node name="Vignette" type="CanvasLayer"]
+layer = 0
+
+[node name="Rect" type="ColorRect" parent="."]
+material = SubResource("Mat_vignette")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

@@ -1,0 +1,20 @@
+{
+  "kind": "generate+cut",
+  "audio_type": "sfx",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "ogg": "game/assets/audio/sfx/orox/sfx_chip_seat.ogg",
+  "ogg_quality_libvorbis": 6,
+  "created": "2026-12-16",
+  "tarea": "T-273.3 / T-276",
+  "task": "T-273.3 S3",
+  "raw": "audio/source/_generated/sfx_chip_seat_v1.wav",
+  "seed": 2751,
+  "cut": "0-0.3 s, fade 20 ms",
+  "target_peak_dbfs": -6,
+  "measured_lufs": -28.8,
+  "ogg_peak_dbfs": -6.1,
+  "nota": "pico de la mezcla"
+}

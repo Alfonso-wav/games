@@ -1,0 +1,65 @@
+{
+  "sheet": "art/source/3d/_previews/T-629.14b_tunnel_sheet.png",
+  "grid": {
+    "cols": 3,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 480
+  },
+  "panels": [
+    {
+      "label": "rotura de cerca",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/breach_close.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 51.43,
+      "L_p10": 25.17,
+      "L_p90": 73.2
+    },
+    {
+      "label": "rotura desde arriba (camara de juego)",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/breach_alta.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 58.03,
+      "L_p10": 31.72,
+      "L_p90": 73.45
+    },
+    {
+      "label": "rotura con humano de 0,10 m",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/breach_escala.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 57.71,
+      "L_p10": 25.29,
+      "L_p90": 71.8
+    },
+    {
+      "label": "rotura cerrada",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/closed_close.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 63.91,
+      "L_p10": 46.34,
+      "L_p90": 73.8
+    },
+    {
+      "label": "boca de cerca",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/mouth_close.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 36.67,
+      "L_p10": 6.64,
+      "L_p90": 63.19
+    },
+    {
+      "label": "boca desde arriba",
+      "source": "art/source/3d/_previews/T-629.14b_tmp/mouth_alta.png",
+      "width": 800,
+      "height": 600,
+      "L_median": 41.1,
+      "L_p10": 25.17,
+      "L_p90": 52.3
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "tarea": "T-630.6c3",
+  "modelo": "art/source/3d/characters/tiny_human_v4_common.blend",
+  "hoja": "T-630.6c3_common_sheet.png",
+  "triangulos_evaluados": {
+    "cuerpo_y_ojos": {"valor": 13445, "limite": 13500},
+    "ropa": {"valor": 10981, "limite": 11000, "nota": "incluye v4_yugo 600, rodete 960, puños 640, caña 768, soles 560, hombrera 144, tiras de rodillera 380"},
+    "torno": {"valor": 1970, "limite": 2000},
+    "geofono_y_cartuchos": {"valor": 556, "limite": 1500},
+    "correaje_y_hombrera": {"valor": 960, "limite": 1000},
+    "total_sin_pelo": {"valor": 27912, "limite": 29000},
+    "pelo_aparte": 7312
+  },
+  "pesos": {"grupos": 66, "vertices_sin_peso": 0},
+  "silueta_vs_c1": {"bbox_orig_mm": [44.55, 29.31, 100.08], "bbox_nuevo_mm": [44.17, 29.31, 99.79], "dif_max_perfil_mm": 2.27, "dif_media_perfil_mm": 0.6},
+  "medidas_mm": {
+    "rodete_alto": 6.0,
+    "suela_extension_z_total": 2.88,
+    "suela_labio_sobre_fondo": 2.0,
+    "rodillera_dist_max_a_pantalon": 2.06,
+    "hombrera_largo": 14.0,
+    "hombrera_ancho": 10.96,
+    "hombrera_grosor_sobre_manga_medida_centro": 0.33,
+    "cinturon_alto": 8.0
+  },
+  "hundimientos_REST_min_mm": {
+    "v4_cinturon": -2.09, "v4_diagonal": -0.49, "v4_hebilla": -0.48, "v4_parche": -0.47,
+    "v4_grapas": -1.1, "v4_hombrera": -1.3, "v4_rodilleras": -0.33, "v4_rodilleras_tiras": -0.38,
+    "v4_cana_botas": -0.26, "v4_ataduras_mangas": -0.19
+  },
+  "piel_visible_tras_yugo_muestras": {
+    "espalda_z80": "75 muestras, x -9.9..10.1, y 0.7..3.2 (rendija fina entre yugo y coraza)",
+    "frente_z78_80": "93 muestras, x -8.8..7.8, y -4.7..-2.7",
+    "nota": "z>=82 es el cuello, a la vista a propósito; z 58-62 es la mano"
+  }
+}

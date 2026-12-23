@@ -1,0 +1,74 @@
+{
+  "sheet": "art/source/3d/_previews/T-572_defeat_contact.png",
+  "grid": {
+    "cols": 3,
+    "rows": 3,
+    "panel_w": 560,
+    "panel_h": 560
+  },
+  "panels": [
+    {
+      "label": "f0 defeat (de pie)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p1_f00.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.07,
+      "L_p10": 1.66,
+      "L_p90": 20.53
+    },
+    {
+      "label": "f10 contacto",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p2_f10.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.1,
+      "L_p10": 4.79,
+      "L_p90": 20.53
+    },
+    {
+      "label": "f14 reposo",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p3_f14.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.1,
+      "L_p10": 3.37,
+      "L_p90": 20.53
+    },
+    {
+      "label": "loop f30",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p4_loop30.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.07,
+      "L_p10": 0.63,
+      "L_p90": 20.53
+    },
+    {
+      "label": "f14 cabeza y bigotes",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p5_f14_head.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.1,
+      "L_p10": 1.17,
+      "L_p90": 20.53
+    },
+    {
+      "label": "f14 espalda arnes y baston",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p6_f14_back.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.1,
+      "L_p10": 0.82,
+      "L_p90": 20.53
+    },
+    {
+      "label": "f14 cenital baston",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t572_sheet_p7_f14_top.png",
+      "width": 720,
+      "height": 720,
+      "L_median": 20.07,
+      "L_p10": 0.82,
+      "L_p90": 20.53
+    }
+  ]
+}

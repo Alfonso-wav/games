@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/lighting.tscn" id="1_l"]
+[ext_resource type="PackedScene" path="res://scenes/props/arena_final.tscn" id="2_a"]
+
+[node name="BakeRoot" type="Node3D"]
+
+[node name="Lighting" parent="." instance=ExtResource("1_l")]
+
+[node name="Arena" parent="." instance=ExtResource("2_a")]

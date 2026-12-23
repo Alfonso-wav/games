@@ -1,0 +1,122 @@
+{
+ "cloth": {
+  "albedo_luma_p5_p50_p95": [
+   28.86,
+   33.86,
+   37.86
+  ],
+  "albedo_max_sRGB": 40,
+  "albedo_p999_luma": 39.79,
+  "sat_p50": 0.0625,
+  "sat_p95": 0.0882,
+  "rough_p5_p50_p95": [
+   0.827,
+   0.902,
+   0.949
+  ],
+  "normal_z_min": 0.42,
+  "espectro_pico_sobre_mediana": 1281.1,
+  "capas": {
+   "polvo": 0.283,
+   "desgaste": 0.1611,
+   "pilling_rozadura": 0.0544,
+   "grasa": 0.0619,
+   "remiendos": 0.1174
+  },
+  "sha256_12": {
+   "albedo": "422007e689e2",
+   "normal": "10c6334ac48c",
+   "rough": "4cb5e6014dbe"
+  }
+ },
+ "knit": {
+  "albedo_luma_p5_p50_p95": [
+   29.14,
+   35.07,
+   38.35
+  ],
+  "albedo_max_sRGB": 40,
+  "albedo_p999_luma": 39.86,
+  "sat_p50": 0.0789,
+  "sat_p95": 0.0909,
+  "rough_p5_p50_p95": [
+   0.792,
+   0.871,
+   0.933
+  ],
+  "normal_z_min": 0.467,
+  "espectro_pico_sobre_mediana": 1181.1,
+  "capas": {
+   "polvo": 0.2957,
+   "desgaste": 0.1618,
+   "pilling_rozadura": 0.0552,
+   "grasa": 0.0523,
+   "remiendos": 0.1174
+  },
+  "sha256_12": {
+   "albedo": "8c1f8e354d6f",
+   "normal": "1a709463ed9d",
+   "rough": "0e7623b5f692"
+  }
+ },
+ "neoprene": {
+  "albedo_luma_p5_p50_p95": [
+   31.07,
+   36.65,
+   38.65
+  ],
+  "albedo_max_sRGB": 40,
+  "albedo_p999_luma": 39.57,
+  "sat_p50": 0.0541,
+  "sat_p95": 0.0789,
+  "rough_p5_p50_p95": [
+   0.659,
+   0.737,
+   0.765
+  ],
+  "normal_z_min": 0.757,
+  "espectro_pico_sobre_mediana": 1544.5,
+  "capas": {
+   "polvo": 0.2702,
+   "desgaste": 0.1643,
+   "pilling_rozadura": 0.0165,
+   "grasa": 0.0728,
+   "remiendos": 0.1174
+  },
+  "sha256_12": {
+   "albedo": "299d71b5c019",
+   "normal": "c8b49d1d77f9",
+   "rough": "13ef8e4ca351"
+  }
+ },
+ "rubber": {
+  "albedo_luma_p5_p50_p95": [
+   26.21,
+   30.14,
+   33.93
+  ],
+  "albedo_max_sRGB": 38,
+  "albedo_p999_luma": 36.93,
+  "sat_p50": 0.0333,
+  "sat_p95": 0.0667,
+  "rough_p5_p50_p95": [
+   0.663,
+   0.733,
+   0.769
+  ],
+  "normal_z_min": 0.867,
+  "espectro_pico_sobre_mediana": 821.3,
+  "capas": {
+   "polvo": 0.2933,
+   "desgaste": 0.1644,
+   "pilling_rozadura": 0.0159,
+   "grasa": 0.0645,
+   "remiendos": 0.1174
+  },
+  "sha256_12": {
+   "albedo": "da05964a6a63",
+   "normal": "16aecdb2ccce",
+   "rough": "26e4e87ccdf8"
+  }
+ }
+}

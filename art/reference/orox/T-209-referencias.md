@@ -1,0 +1,15 @@
+# T-209 — Referencias para Orox v3 (Johannes, director creativo)
+
+Inspiración, no copia: tomamos materiales, costuras y técnicas, nunca un diseño de personaje ni de prenda.
+Estilo que manda: `studio/IDENTIDAD.md` y la orden del CEO del 2026-12-16 (brief `art/briefs/orox/T-209-orox-v3.md`).
+
+| # | Referencia | Qué tomamos | Cómo encaja |
+|---|---|---|---|
+| 1 | Pasamontañas técnico negro con costuras planas: [H&M Sports balaclava DryMove](https://www2.hm.com/en_gb/productpage.1297341001.html), [The North Face Tekware balaclava](https://www.asos.com/us/the-north-face/the-north-face-tekware-balaclava-in-black/prd/24322818) | Costura plana *flatlock* (cordón de 4–6 mm con puntadas en zigzag), panel horizontal que une dos piezas, faldón que cae sobre hombros y cuello. Tela de punto elástico, lisa de lejos y con grano de cerca | La capucha de Orox se cose con paneles como una prenda real: las costuras son el relieve que se lee a cámara de juego, no las aristas. Tejido de punto mate y sin brillo, como pide el CEO |
+| 2 | Neopreno en paneles: [Seirus Combo Clava (REI)](https://www.rei.com/product/725707), [Airhole Neoprene Balaclava](https://www.backcountry.com/airhole-neoprene-balaclava) | El neopreno va en **paneles** (máscara, refuerzos), no en toda la prenda. Borde cortado en crudo con grosor visible (3–4 mm), piel de goma con micro-poro, pliegue grueso y redondeado en la compresión | Máscara de la cara y rodilleras de Orox en neopreno: curva gruesa y blanda en los pliegues, el punto intermedio entre «globo» y «caja» que pide el CEO |
+| 3 | Malla con textura de rejilla: [Backcountry Technical Balaclava](https://www.backcountry.com/backcountry-technical-balaclava) | Textura de rejilla de alto estiramiento; donde la tela se estira, el tejido se abre y se aclara un poco | Paneles de rejilla en la nuca y el costado: textura que se ve de espaldas (es la vista principal de la cámara) |
+| 4 | Ojo de esfera con córnea refractiva en Godot 4: [Refractive Procedural Eye (godotshaders)](https://godotshaders.com/shader/eye/), [RoboPoets digital_human (MIT)](https://github.com/RoboPoets/digital_human), [Unity HDRP: cómo se construye un ojo](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/understand-eyes.html) | Una sola esfera opaca con el iris por paralaje bajo una córnea abombada (IOR 1,376), oscurecimiento del limbo y brillo especular de córnea. El iris emisivo es nuestro: ninguna de las tres fuentes lo trae | Base técnica para Miriam: la prueba de ojo suelto (T-209.2) y el montaje en el modelo (T-209.5). El neón azul se añade como emisión del iris; la córnea sigue dando el brillo blanco de la luz principal, que es lo que lo hace «ojo real» y no pegatina |
+
+Complemento: `research/knowledge/T-211-orox-v3.md` (Carlos, investigador) recoge la técnica y los valores de partida.
+El brief los adopta, salvo en dos puntos. El albedo baja a sRGB 22–34 por orden del CEO. La capucha se mantiene, y
+quitarla queda como opción del CEO. Los valores finales los fija la prueba T-209.2.

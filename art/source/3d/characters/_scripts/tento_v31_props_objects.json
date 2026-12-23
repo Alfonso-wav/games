@@ -1,0 +1,26 @@
+{
+ "objects": [
+  "Tento_claws_hand",
+  "Tento_claws_foot",
+  "Tento_eyes",
+  "Tento_lids",
+  "Tento_harness",
+  "Tento_tag",
+  "Tento_splint",
+  "Tento_stick",
+  "Tento_quiver",
+  "Tento_flags"
+ ],
+ "tris": {
+  "Tento_claws_hand": 480,
+  "Tento_claws_foot": 300,
+  "Tento_eyes": 200,
+  "Tento_lids": 400,
+  "Tento_harness": 928,
+  "Tento_tag": 340,
+  "Tento_splint": 1516,
+  "Tento_stick": 296,
+  "Tento_quiver": 640,
+  "Tento_flags": 367
+ }
+}

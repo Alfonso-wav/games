@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://d1q2t72d6txeb" path="res://assets/models/characters/tiny_human_v3d.glb" id="1_glb"]
+
+[node name="TinyHuman" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_glb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.003037, 0)
+
+[node name="AnimationPlayer" parent="Model" index="1"]
+autoplay = "relaxed_pose_outfit"
+
+[node name="hair_cards" parent="Model/TinyHuman_body_rig/Skeleton3D" index="12"]
+cast_shadow = 0
+
+[node name="beard_strands" parent="Model/TinyHuman_body_rig/Skeleton3D" index="0"]
+cast_shadow = 0
+
+[node name="brow_strands" parent="Model/TinyHuman_body_rig/Skeleton3D" index="1"]
+cast_shadow = 0

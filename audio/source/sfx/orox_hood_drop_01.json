@@ -1,0 +1,31 @@
+{
+  "kind": "generate",
+  "title": "orox_hood_drop_01",
+  "original_idea": "foley del traje del Orox v3: capucha de neopreno que cae, seca y discreta",
+  "audio_type": "sfx",
+  "prompt": "Realistic close-up foley of a heavy neoprene hood dropping and settling on a surface, dry and muffled, dark room, no cartoon effects.",
+  "prompt_used": "TrackType: SFX, Realistic close-up foley of a heavy neoprene hood dropping and settling on a surface, dry and muffled, dark room, no cartoon effects, heavy neoprene hood falling loosely onto a table, a soft fabric drop with one light settle, slumping, no bounce, ends in a dull thud of cloth, thick matte neoprene, heavy and damp-sounding, low frequencies, no hard transient, no shine, dark indoor room, very close microphone, dry, no reverb, no background.",
+  "sound_fields": {
+    "source": "heavy neoprene hood falling loosely onto a table",
+    "action": "a soft fabric drop with one light settle, slumping, no bounce, ends in a dull thud of cloth",
+    "material": "thick matte neoprene, heavy and damp-sounding, low frequencies, no hard transient, no shine",
+    "space": "dark indoor room, very close microphone, dry, no reverb, no background"
+  },
+  "bpm": null,
+  "seconds": 1.2,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 2401,
+  "candidate": 1,
+  "file": "orox_hood_drop_01_v1.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-16T23:20:00",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -6.37,
+  "raw_peak_dbfs": -6.37,
+  "ceiling_gain_db": 0.0
+}

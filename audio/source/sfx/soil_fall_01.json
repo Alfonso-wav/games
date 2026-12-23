@@ -1,0 +1,49 @@
+{
+  "kind": "process",
+  "input_audio": ".\\audio\\source\\_generated\\soil_fall_v1.wav",
+  "source": {
+    "kind": "generate",
+    "title": "soil_fall",
+    "original_idea": "Tierra y piedrecitas que caen (T-629.15)",
+    "audio_type": "sfx",
+    "prompt": "Dark, realistic, dry earth and pebbles falling in a small enclosed hole.",
+    "prompt_used": "TrackType: SFX, Dark, realistic, dry earth and pebbles falling in a small enclosed hole, loose dry soil clods and small pebbles falling onto a wooden or hard surface, a small trickle of earth and gravel that starts, runs for a moment, with a few clumps thudding down, then sparse and decaying to silence, dry earth, gravel and grit, dull soft impacts, no bright highs, small enclosed space, close microphone, dry, very little reverb.",
+    "sound_fields": {
+      "source": "loose dry soil clods and small pebbles falling onto a wooden or hard surface",
+      "action": "a small trickle of earth and gravel that starts, runs for a moment, with a few clumps thudding down, then sparse and decaying to silence",
+      "material": "dry earth, gravel and grit, dull soft impacts, no bright highs",
+      "space": "small enclosed space, close microphone, dry, very little reverb"
+    },
+    "bpm": null,
+    "seconds": 2.0,
+    "negative_prompt": null,
+    "cfg": 1.0,
+    "steps": 8,
+    "variations": 3,
+    "seed": 629180,
+    "candidate": 1,
+    "file": "soil_fall_v1.wav",
+    "sample_rate": 44100,
+    "bit_depth": 24,
+    "created": "2026-12-23T09:28:48",
+    "backend": "sa3-torch",
+    "model": "medium + same-l",
+    "peak_dbfs": -6.54,
+    "raw_peak_dbfs": -6.54,
+    "ceiling_gain_db": 0.0
+  },
+  "created": "2026-12-23T09:29:32",
+  "format": "wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 2.0,
+  "steps": [
+    "resample 44100→48000",
+    "fade 5.0/40.0 ms",
+    "peak normalize -1.5 dBFS (+5.11 dB)"
+  ],
+  "peak": 0.841,
+  "peak_dbfs": -1.5,
+  "rms": 0.0307,
+  "file": "soil_fall_01.wav"
+}

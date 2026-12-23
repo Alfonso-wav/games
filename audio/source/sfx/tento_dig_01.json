@@ -1,0 +1,13 @@
+{
+  "title": "tento_dig_01",
+  "audio_type": "sfx",
+  "prompt_used": "Close-up of a worn wooden stick and a metal trowel digging into damp packed earth in a cramped stone chamber, gritty and heavy, no voice.",
+  "seed": 3731,
+  "duration_seconds": 3.0,
+  "raw_source": "audio/source/_generated/tento_dig_raw_v1.wav",
+  "raw_sidecar": "audio/source/_generated/tento_dig_raw_v1.wav.json",
+  "post": "atrim 0-3.0 s, fade in 5 ms, fade out 60 ms, ajuste de ganancia a -30 LUFS (ebur128 con apad 2 s), WAV 44.1 kHz 24 bit; OGG libvorbis q6",
+  "post_notes": "Referencia de mezcla: foley de personaje (T-176, pasos a -29,3 a -30,5 LUFS). Pico final -6 a -10 dBFS, TP OGG por debajo de -1 dBTP. Sin escucha: elegido por medicion de envolvente (T-372).",
+  "seed_status": "verificada: seed registrada por audio-studio en el sidecar crudo",
+  "seed_check": "no aplica"
+}

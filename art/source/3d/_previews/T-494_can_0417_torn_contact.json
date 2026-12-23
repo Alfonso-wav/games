@@ -1,0 +1,47 @@
+{
+  "sheet": "art/source/3d/_previews/T-494_can_0417_torn_contact.png",
+  "grid": {
+    "cols": 2,
+    "rows": 2,
+    "panel_w": 640,
+    "panel_h": 640
+  },
+  "panels": [
+    {
+      "label": "frente_0417",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r2/1_frente_0417.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 82.52
+    },
+    {
+      "label": "atras_rotura",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r2/2_atras_rotura.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 3.33,
+      "L_p10": 3.12,
+      "L_p90": 82.79
+    },
+    {
+      "label": "rotura_alta",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r2/3_cerca_rotura_alta.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 62.44,
+      "L_p10": 35.55,
+      "L_p90": 78.66
+    },
+    {
+      "label": "rotura_baja",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/r2/4_cerca_rotura_baja.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 60.31,
+      "L_p10": 27.28,
+      "L_p90": 78.37
+    }
+  ]
+}

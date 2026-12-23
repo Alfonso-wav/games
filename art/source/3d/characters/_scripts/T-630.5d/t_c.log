@@ -1,0 +1,8 @@
+clothes_c T 3072 ppm 30.4 area 2707
+  media albedo peto_front [43.0, 34.0, 29.0] 958328 px
+  media albedo peto_back [46.0, 36.0, 31.0] 672440 px
+  media albedo strap [47.0, 37.0, 30.0] 711146 px
+  media albedo ties VACIO 0 px
+  media albedo button VACIO 0 px
+  media albedo btnthread [118.0, 109.0, 92.0] 45601 px
+clothes_c {'T': 3072, 'ppm': 30.366073608398438, 'area_mm2': 2706.5458984375, 'metal_area_mm2': 0, 'albedo_min': 30.0, 'albedo_max': 200.42938232421875, 'sat_p99': 0.3401136100292206, 'sat_max': 0.34019753336906433}

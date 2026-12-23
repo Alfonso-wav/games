@@ -1,0 +1,27 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/orox_modules/chip_01_albedo.png" id="1_alb"]
+[ext_resource type="Texture2D" path="res://assets/textures/orox_modules/chip_01_normal.png" id="2_nrm"]
+[ext_resource type="Texture2D" path="res://assets/textures/orox_modules/chip_01_orm.png" id="3_orm"]
+
+[resource]
+resource_name = "chip_01"
+albedo_texture = ExtResource("1_alb")
+metallic = 1.0
+metallic_texture = ExtResource("3_orm")
+metallic_texture_channel = 2
+metallic_specular = 0.4
+roughness = 1.0
+roughness_texture = ExtResource("3_orm")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("2_nrm")
+ao_enabled = true
+ao_light_affect = 0.6
+ao_texture = ExtResource("3_orm")
+ao_texture_channel = 0
+rim_enabled = true
+rim = 0.25
+rim_tint = 0.5
+texture_filter = 5

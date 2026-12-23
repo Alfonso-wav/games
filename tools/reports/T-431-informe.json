@@ -1,0 +1,98 @@
+{
+ "tarea": "T-431",
+ "selftest_normal_map": {
+  "tarea": "T-431",
+  "work": "C:\\Users\\usuario\\AppData\\Local\\Temp\\prop_check_selftest_pzh_a31e",
+  "casos": {
+   "normalmap_img": {
+    "esperado_pass": true,
+    "obtenido_pass": true,
+    "ok": true,
+    "maps": {
+     "pass": true,
+     "detail": "ok"
+    }
+   },
+   "bump_img": {
+    "esperado_pass": true,
+    "obtenido_pass": true,
+    "ok": true,
+    "maps": {
+     "pass": true,
+     "detail": "ok"
+    }
+   },
+   "bump_normalmap": {
+    "esperado_pass": true,
+    "obtenido_pass": true,
+    "ok": true,
+    "maps": {
+     "pass": true,
+     "detail": "ok"
+    }
+   },
+   "normalmap_noimg": {
+    "esperado_pass": false,
+    "obtenido_pass": false,
+    "ok": true,
+    "maps": {
+     "pass": false,
+     "detail": "faltan ['can_test_mat.normal']"
+    }
+   },
+   "bump_noimg": {
+    "esperado_pass": false,
+    "obtenido_pass": false,
+    "ok": true,
+    "maps": {
+     "pass": false,
+     "detail": "faltan ['can_test_mat.normal']"
+    }
+   },
+   "normal_unlinked": {
+    "esperado_pass": false,
+    "obtenido_pass": false,
+    "ok": true,
+    "maps": {
+     "pass": false,
+     "detail": "faltan ['can_test_mat.normal']"
+    }
+   }
+  },
+  "todos_ok": true
+ },
+ "import_can_peach_syrup": {
+  "tarea": "T-431",
+  "resultado": {
+   "can": {
+    "ok": true,
+    "code": 0,
+    "blend": "art/source/3d/props/can_peach_syrup.blend",
+    "glb": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/glb/props/can_test.glb",
+    "prop_check": "tools/reports/T-431-import-can-peach-prop_check.json",
+    "warnings": [
+     "ORIGEN: el pivote NO esta en el centro de la base: origen respecto a base_center = [-0.026, -0.0155, 0.0] (tol 0.01). El glb sale con ese offset; pidele a Paco que lo corrija (Origin to base center)."
+    ],
+    "fallos": [],
+    "dims_m": {
+     "x": 0.1528,
+     "y": 0.1313,
+     "z": 0.1609
+    },
+    "tris": 1056,
+    "origin": [
+     -0.026,
+     -0.0155,
+     0.0
+    ],
+    "glb_bytes": 15968796
+   }
+  }
+ },
+ "import_all_assets_reales": {
+  "can_0417": "exit 3 FALTA_BLEND",
+  "flag_throw": "base .blend existe pero sin accion flag_throw: IMPORT_FAIL exit 1 (C1,C2,C3,C5)",
+  "exit_all": 3
+ },
+ "prop_check_cambios": "ninguno: _linked_image ya atravesaba Normal Map y Bump; cubierto con prop_check_selftest.py"
+}

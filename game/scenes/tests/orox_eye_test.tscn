@@ -1,0 +1,233 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/dark_room.tscn" id="1_room"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_eye_v3_test.tres" id="2_eye"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_cornea_v3_test.tres" id="3_cornea"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_cloth28.tres" id="4_cloth"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_neoprene24.tres" id="5_neo24"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_neoprene32.tres" id="6_neo32"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_leather30.tres" id="7_leather"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_mesh25.tres" id="8_mesh"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_cloth24.tres" id="9_c24"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_cloth32.tres" id="10_c32"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_cloth38ref.tres" id="11_c38"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_cloth28_tint85.tres" id="12_t85"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_test/orox_v3_swatch_knit28_backlight.tres" id="13_knit"]
+[ext_resource type="Material" path="res://materials/characters/orox_v3_cloth.tres" id="14_real"]
+
+[sub_resource type="SphereMesh" id="Mesh_eye"]
+radius = 0.029
+height = 0.058
+radial_segments = 64
+rings = 32
+
+[sub_resource type="SphereMesh" id="Mesh_cornea"]
+radius = 0.0299
+height = 0.0598
+radial_segments = 48
+rings = 24
+
+[sub_resource type="TorusMesh" id="Mesh_rim"]
+inner_radius = 0.0224
+outer_radius = 0.0344
+rings = 48
+ring_segments = 16
+
+[sub_resource type="CapsuleMesh" id="Mesh_lid_up"]
+radius = 0.011
+height = 0.075
+
+[sub_resource type="CapsuleMesh" id="Mesh_lid_low"]
+radius = 0.008
+height = 0.065
+
+[sub_resource type="BoxMesh" id="Mesh_face"]
+size = Vector3(0.36, 0.26, 0.12)
+
+[sub_resource type="QuadMesh" id="Mesh_swatch"]
+size = Vector2(0.3, 0.3)
+
+[node name="OroxEyeTest" type="Node3D"]
+
+[node name="DarkRoom" parent="." instance=ExtResource("1_room")]
+
+[node name="Rig" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -6)
+
+[node name="FillCool" type="OmniLight3D" parent="Rig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0.9)
+light_color = Color(0.62, 0.72, 1, 1)
+light_energy = 0.5
+light_specular = 0.3
+omni_range = 3.0
+omni_attenuation = 1.5
+
+[node name="RimCool" type="SpotLight3D" parent="Rig"]
+transform = Transform3D(-1, 0, 0, 0, 0.6428, 0.766, 0, 0.766, -0.6428, 0, 1.9, -0.9)
+light_color = Color(0.6, 0.75, 1, 1)
+light_energy = 8.0
+spot_range = 4.0
+spot_angle = 35.0
+
+[node name="Head" type="Node3D" parent="Rig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0)
+
+[node name="Face" type="MeshInstance3D" parent="Rig/Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0658)
+layers = 3
+mesh = SubResource("Mesh_face")
+surface_material_override/0 = ExtResource("4_cloth")
+
+[node name="EyeL" type="Node3D" parent="Rig/Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 0, 0)
+
+[node name="Eye" type="MeshInstance3D" parent="Rig/Head/EyeL"]
+layers = 3
+mesh = SubResource("Mesh_eye")
+surface_material_override/0 = ExtResource("2_eye")
+
+[node name="Cornea" type="MeshInstance3D" parent="Rig/Head/EyeL"]
+layers = 3
+cast_shadow = 0
+mesh = SubResource("Mesh_cornea")
+surface_material_override/0 = ExtResource("3_cornea")
+
+[node name="SocketRim" type="MeshInstance3D" parent="Rig/Head/EyeL"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.0058)
+layers = 3
+mesh = SubResource("Mesh_rim")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="UpperLid" type="MeshInstance3D" parent="Rig/Head/EyeL"]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.0285, 0.012)
+layers = 3
+mesh = SubResource("Mesh_lid_up")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="LowerLid" type="MeshInstance3D" parent="Rig/Head/EyeL"]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, -0.0325, 0.01)
+layers = 3
+mesh = SubResource("Mesh_lid_low")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="ContactLight" type="OmniLight3D" parent="Rig/Head/EyeL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.04)
+light_color = Color(0.102, 0.431, 1, 1)
+light_energy = 0.3
+light_specular = 0.2
+light_cull_mask = 2
+omni_range = 0.3
+
+[node name="EyeR" type="Node3D" parent="Rig/Head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.075, 0, 0)
+
+[node name="Eye" type="MeshInstance3D" parent="Rig/Head/EyeR"]
+layers = 3
+mesh = SubResource("Mesh_eye")
+surface_material_override/0 = ExtResource("2_eye")
+
+[node name="Cornea" type="MeshInstance3D" parent="Rig/Head/EyeR"]
+layers = 3
+cast_shadow = 0
+mesh = SubResource("Mesh_cornea")
+surface_material_override/0 = ExtResource("3_cornea")
+
+[node name="SocketRim" type="MeshInstance3D" parent="Rig/Head/EyeR"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.0058)
+layers = 3
+mesh = SubResource("Mesh_rim")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="UpperLid" type="MeshInstance3D" parent="Rig/Head/EyeR"]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.0285, 0.012)
+layers = 3
+mesh = SubResource("Mesh_lid_up")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="LowerLid" type="MeshInstance3D" parent="Rig/Head/EyeR"]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, -0.0325, 0.01)
+layers = 3
+mesh = SubResource("Mesh_lid_low")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="ContactLight" type="OmniLight3D" parent="Rig/Head/EyeR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.04)
+light_color = Color(0.102, 0.431, 1, 1)
+light_energy = 0.3
+light_specular = 0.2
+light_cull_mask = 2
+omni_range = 0.3
+
+[node name="Swatches" type="Node3D" parent="Rig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+
+[node name="Swatch_cloth28" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.68, 0, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("4_cloth")
+
+[node name="Swatch_neoprene24" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 0, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("5_neo24")
+
+[node name="Swatch_neoprene32" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("6_neo32")
+
+[node name="Swatch_leather30" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 0, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("7_leather")
+
+[node name="Swatch_mesh25" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 0, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("8_mesh")
+
+[node name="Swatch_cloth24" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("9_c24")
+
+[node name="Swatch_cloth32" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("10_c32")
+
+[node name="Swatch_cloth38ref" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("11_c38")
+
+[node name="Swatch_cloth28_tint85" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("12_t85")
+
+[node name="Swatch_knit28_backlight" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("13_knit")
+
+[node name="Swatch_orox_v3_cloth" type="MeshInstance3D" parent="Rig/Swatches"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, -0.36, 0)
+layers = 3
+mesh = SubResource("Mesh_swatch")
+surface_material_override/0 = ExtResource("14_real")
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.35, -4.9)
+current = true
+fov = 40.0

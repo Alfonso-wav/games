@@ -1,0 +1,56 @@
+{
+  "sheet": "art/source/3d/_previews/T-145.4c_orox_v2.png",
+  "grid": {
+    "cols": 5,
+    "rows": 1,
+    "panel_w": 520,
+    "panel_h": 650
+  },
+  "panels": [
+    {
+      "label": "frente",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/v2c/lab2c_frente.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 66.36,
+      "L_p10": 9.02,
+      "L_p90": 77.08
+    },
+    {
+      "label": "perfil (cotas)",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/v2c/lab2c_perfil.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 69.64,
+      "L_p10": 12.18,
+      "L_p90": 77.15
+    },
+    {
+      "label": "3/4 frontal",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/v2c/lab2c_tq_frontal.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 66.62,
+      "L_p10": 6.17,
+      "L_p90": 76.76
+    },
+    {
+      "label": "cabeza: menton y chaflan",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/v2c/lab2c_cabeza.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 23.02,
+      "L_p10": 5.82,
+      "L_p90": 67.33
+    },
+    {
+      "label": "pico de perfil",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/v2c/lab2c_pico.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 37.36,
+      "L_p10": 6.46,
+      "L_p90": 75.98
+    }
+  ]
+}

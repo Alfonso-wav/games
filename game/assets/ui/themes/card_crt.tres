@@ -1,0 +1,26 @@
+[gd_resource type="Theme" load_steps=3 format=3]
+
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_crt_title.tres" id="1_t"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_vt323.tres" id="2_d"]
+
+[resource]
+CardCrtTitle/base_type = &"Label"
+CardCrtTitle/colors/font_color = Color(0.490, 1, 0.620, 1)
+CardCrtTitle/font_sizes/font_size = 100
+CardCrtTitle/fonts/font = ExtResource("1_t")
+CardCrtTitleAlert/base_type = &"Label"
+CardCrtTitleAlert/colors/font_color = Color(0.435, 0.627, 1, 1)
+CardCrtTitleAlert/font_sizes/font_size = 100
+CardCrtTitleAlert/fonts/font = ExtResource("1_t")
+CardCrtData/base_type = &"Label"
+CardCrtData/colors/font_color = Color(0.490, 1, 0.620, 1)
+CardCrtData/font_sizes/font_size = 52
+CardCrtData/fonts/font = ExtResource("2_d")
+CardCrtDataAlert/base_type = &"Label"
+CardCrtDataAlert/colors/font_color = Color(0.435, 0.627, 1, 1)
+CardCrtDataAlert/font_sizes/font_size = 52
+CardCrtDataAlert/fonts/font = ExtResource("2_d")
+CardCrtRec/base_type = &"Label"
+CardCrtRec/colors/font_color = Color(0.490, 1, 0.620, 1)
+CardCrtRec/font_sizes/font_size = 52
+CardCrtRec/fonts/font = ExtResource("2_d")

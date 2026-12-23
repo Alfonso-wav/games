@@ -1,0 +1,92 @@
+{
+  "sheet": "./art/source/3d/_previews/T-319_chip_clips_left_contact.png",
+  "grid": {
+    "cols": 5,
+    "rows": 2,
+    "panel_w": 560,
+    "panel_h": 560
+  },
+  "panels": [
+    {
+      "label": "take f1",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_take_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 28.38,
+      "L_p10": 7.22,
+      "L_p90": 79.2
+    },
+    {
+      "label": "take f8",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_take_07.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 30.48,
+      "L_p10": 7.36,
+      "L_p90": 77.1
+    },
+    {
+      "label": "take f9",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_take_08.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 30.51,
+      "L_p10": 7.36,
+      "L_p90": 77.1
+    },
+    {
+      "label": "take f15",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_take_14.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.68,
+      "L_p10": 7.36,
+      "L_p90": 77.32
+    },
+    {
+      "label": "mount f1",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_mount_00.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 31.8,
+      "L_p10": 7.71,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f12",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_mount_11.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.09,
+      "L_p10": 11.23,
+      "L_p90": 76.95
+    },
+    {
+      "label": "mount f13",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_mount_12.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.09,
+      "L_p10": 11.59,
+      "L_p90": 76.98
+    },
+    {
+      "label": "mount f14",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_mount_13.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 33.19,
+      "L_p10": 11.57,
+      "L_p90": 77.0
+    },
+    {
+      "label": "mount f18",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t319/final/chip_mount_17.png",
+      "width": 640,
+      "height": 640,
+      "L_median": 16.88,
+      "L_p10": 7.22,
+      "L_p90": 47.48
+    }
+  ]
+}

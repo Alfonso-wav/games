@@ -1,0 +1,92 @@
+{
+  "sheet": "art/source/3d/_previews/T-209.0-forma.png",
+  "grid": {
+    "cols": 3,
+    "rows": 3,
+    "panel_w": 520,
+    "panel_h": 669
+  },
+  "panels": [
+    {
+      "label": "A front",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/A_front.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.26,
+      "L_p90": 18.27
+    },
+    {
+      "label": "A 3/4",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/A_q34.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 20.86
+    },
+    {
+      "label": "A perfil",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/A_side.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 19.29
+    },
+    {
+      "label": "B front",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/B_front.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 6.96,
+      "L_p90": 21.1
+    },
+    {
+      "label": "B 3/4",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/B_q34.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 23.87
+    },
+    {
+      "label": "B perfil",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/B_side.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 21.69
+    },
+    {
+      "label": "C front",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/C_front.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 6.96,
+      "L_p90": 16.54
+    },
+    {
+      "label": "C 3/4",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/C_q34.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 21.1
+    },
+    {
+      "label": "C perfil",
+      "source": "C:/Users/usuario/AppData/Local/Temp/v3r/C_side.png",
+      "width": 700,
+      "height": 900,
+      "L_median": 7.44,
+      "L_p10": 7.3,
+      "L_p90": 17.48
+    }
+  ]
+}

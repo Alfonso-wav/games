@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/environment/garden_burrow_mouth.glb" id="1_glb"]
+
+[node name="BurrowMouth" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_glb")]
+
+[node name="HelmetLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, -0.16)
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 2.0
+light_specular = 0.5
+omni_range = 0.45
+omni_attenuation = 1.6

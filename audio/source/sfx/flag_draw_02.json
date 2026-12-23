@@ -1,0 +1,32 @@
+{
+  "tarea": "T-409",
+  "sfx_tipo": "sfx",
+  "pico_objetivo_dbfs": -1.5,
+  "master": "WAV 24 bit 44.1 kHz estéreo",
+  "ogg": "libvorbis q6, 44.1 kHz",
+  "fade_out_ms": 20,
+  "modelo": "medium + same-l (Stable Audio 3), audio-a-audio desde flag_draw.wav, strength 0.4",
+  "referencia_nivel": {
+    "flag_draw_original_ogg": {
+      "lufs_i": -16.3,
+      "pico_dbfs": -1.6,
+      "duracion_s": 0.5
+    }
+  },
+  "nota": "round-robin de flag_draw (original = v1). El cableado lo hace gameplay-programmer en T-392.1 / T-409",
+  "prompt": "variación de flag_draw.wav: 'Close dry recording of a thin metal pole being drawn out of a leather quiver, a short grim scrape with no music, worn leather and steel shaft, dry friction, sharp transient, dark cold room, very little reverb.'",
+  "nombre": "flag_draw_02",
+  "origen_candidato": "audio/source/_generated/flag_draw_t409_v3.wav",
+  "semilla_origen": 409003,
+  "procesado": {
+    "recorte": "ninguno (0,50 s)",
+    "ganancia_db": -0.51,
+    "pico_wav_objetivo_dbfs": -1.65,
+    "fade_out_ms": 20,
+    "medido_ogg": {
+      "lufs_i": -16.4,
+      "pico_dbfs": -1.4
+    }
+  },
+  "seleccion": "candidato t409 v3: crest 14,75 frente a 14,79 del original; pico a 0,27 s como el original; corr. con el original 0,09 (variación de forma)"
+}

@@ -1,0 +1,83 @@
+{
+  "sheet": "./art/source/3d/_previews/T-174d_orox_v2_clips.png",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "panel_w": 420,
+    "panel_h": 420
+  },
+  "panels": [
+    {
+      "label": "walk_00",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/walk_00_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 58.48,
+      "L_p90": 79.89
+    },
+    {
+      "label": "walk_04",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/walk_04_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 60.4,
+      "L_p90": 79.89
+    },
+    {
+      "label": "walk_08",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/walk_08_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 59.66,
+      "L_p90": 79.89
+    },
+    {
+      "label": "walk_12",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/walk_12_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 60.04,
+      "L_p90": 79.89
+    },
+    {
+      "label": "run_00",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/run_00_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 58.86,
+      "L_p90": 79.89
+    },
+    {
+      "label": "run_03",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/run_03_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 58.2,
+      "L_p90": 79.89
+    },
+    {
+      "label": "run_06",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/run_06_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 59.36,
+      "L_p90": 79.89
+    },
+    {
+      "label": "run_09",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots_d/run_09_mk.png",
+      "width": 420,
+      "height": 420,
+      "L_median": 79.53,
+      "L_p10": 59.36,
+      "L_p90": 79.89
+    }
+  ]
+}

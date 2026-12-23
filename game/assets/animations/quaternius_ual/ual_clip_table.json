@@ -1,0 +1,14 @@
+{
+	"_comment": "Tabla de clips de tento_ual_library.tres (T-021.E4b). T-021.E4c aplica la eleccion de Yumiko (art/plans/T-021-A12a-eleccion-clips.md §7): idle=Idle; victory_loop=Idle_Torch; victory=Idle_Rail_Call solo relleno hasta A13; defeat=Hit_Knockback (UAL2); defeat_loop=Sitting_Idle relleno; walk/run UAL provisionales (finales propios en A4). Antes: PROVISIONAL: Yumiko elige entre los dos candidatos de cada clip (informe game/plans/T-021-E4b-retarget.md). Nombres de la spec T-003 v1.3 §14. probe y flag son relleno hasta T-021.A2. Para cambiar un clip: editar «source»/«clip» aquí y volver a ejecutar HumanoidRetargetTools.build_library_file(). Medidas: author_speed_* en el informe.",
+	"clips": [
+		{"name": "idle", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Idle", "loop": true, "retime": 90, "note": "Retemporizar a 90 f (TimeScale 0.833) + idle_style_add (A13)"},
+		{"name": "walk", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Walk", "loop": true, "alt": "Walk_Formal"},
+		{"name": "run", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Jog_Fwd", "loop": true, "alt": "Sprint"},
+		{"name": "probe", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Punch_Jab", "loop": false, "placeholder": true},
+		{"name": "flag", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Interact", "loop": false, "placeholder": true},
+		{"name": "victory", "source": "res://assets/animations/quaternius_ual/UAL2_Standard.glb", "clip": "Idle_Rail_Call", "loop": false, "placeholder": true, "note": "Relleno hasta A13: victory final es propio, 36 f, golpes en f9 y f18"},
+		{"name": "victory_loop", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Idle_Torch", "loop": true, "placeholder": true, "retime": 60, "note": "Retemporizar a 60 f (TimeScale 0.63) + victory_style_add (A13)"},
+		{"name": "defeat", "source": "res://assets/animations/quaternius_ual/UAL2_Standard.glb", "clip": "Hit_Knockback", "loop": false, "note": "f0-8 usables; el resto propio (A13). Verificar a mano antes"},
+		{"name": "defeat_loop", "source": "res://assets/animations/quaternius_ual/UAL1_Standard.glb", "clip": "Sitting_Idle", "loop": true, "placeholder": true, "note": "Relleno: defeat_loop final es propio"}
+	]
+}

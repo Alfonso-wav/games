@@ -1,0 +1,82 @@
+{
+ "cloth": {
+  "L_media": 12.9,
+  "L_std": 1.45,
+  "2.4": {
+   "px_por_tile": 26.6,
+   "texels_por_pixel": 38.5,
+   "energia_albedo_sobre_nyquist": 0.467,
+   "L_std_tras_mip": 1.019,
+   "normal_xy_std_tras_mip": 0.008,
+   "rough_std_tras_mip": 0.0201
+  },
+  "4.5": {
+   "px_por_tile": 14.2,
+   "texels_por_pixel": 72.2,
+   "energia_albedo_sobre_nyquist": 0.631,
+   "L_std_tras_mip": 0.782,
+   "normal_xy_std_tras_mip": 0.0041,
+   "rough_std_tras_mip": 0.0154
+  }
+ },
+ "knit": {
+  "L_media": 13.4,
+  "L_std": 1.47,
+  "2.4": {
+   "px_por_tile": 26.6,
+   "texels_por_pixel": 38.5,
+   "energia_albedo_sobre_nyquist": 0.437,
+   "L_std_tras_mip": 1.052,
+   "normal_xy_std_tras_mip": 0.0131,
+   "rough_std_tras_mip": 0.0219
+  },
+  "4.5": {
+   "px_por_tile": 14.2,
+   "texels_por_pixel": 72.2,
+   "energia_albedo_sobre_nyquist": 0.587,
+   "L_std_tras_mip": 0.857,
+   "normal_xy_std_tras_mip": 0.0046,
+   "rough_std_tras_mip": 0.017
+  }
+ },
+ "neoprene": {
+  "L_media": 14.2,
+  "L_std": 1.19,
+  "2.4": {
+   "px_por_tile": 26.6,
+   "texels_por_pixel": 38.5,
+   "energia_albedo_sobre_nyquist": 0.257,
+   "L_std_tras_mip": 0.962,
+   "normal_xy_std_tras_mip": 0.0037,
+   "rough_std_tras_mip": 0.0214
+  },
+  "4.5": {
+   "px_por_tile": 14.2,
+   "texels_por_pixel": 72.2,
+   "energia_albedo_sobre_nyquist": 0.428,
+   "L_std_tras_mip": 0.831,
+   "normal_xy_std_tras_mip": 0.0021,
+   "rough_std_tras_mip": 0.018
+  }
+ },
+ "rubber": {
+  "L_media": 11.3,
+  "L_std": 1.23,
+  "2.4": {
+   "px_por_tile": 26.6,
+   "texels_por_pixel": 38.5,
+   "energia_albedo_sobre_nyquist": 0.345,
+   "L_std_tras_mip": 0.907,
+   "normal_xy_std_tras_mip": 0.0026,
+   "rough_std_tras_mip": 0.019
+  },
+  "4.5": {
+   "px_por_tile": 14.2,
+   "texels_por_pixel": 72.2,
+   "energia_albedo_sobre_nyquist": 0.601,
+   "L_std_tras_mip": 0.718,
+   "normal_xy_std_tras_mip": 0.0012,
+   "rough_std_tras_mip": 0.0153
+  }
+ }
+}

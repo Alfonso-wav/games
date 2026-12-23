@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "task": "T-049h",
+  "_changes_t384": "Regla de la deuda (D-054a) unificada en board.json house._debt_rule. victory.shots[2] v03_crt: text (+crt_debt_pay, +crt_debt) y _note. victory.shots[4] v05_stamp: _note. Sin cambios de tiempos, camaras ni sfx.",
+  "_changes_t381": "Orox aparcado, vuelve Tento (D-052a..D-055a). s02_floor.mole y d03_trunk.mole: clip defeat_loop (Tento tumbado), sin freeze_frame ni clip_fallback. d01_flash: fuera orox/orox_eye_blink_01 de sfx y sfx_at_s. Notas de s02, d01, d03, v01 y sfx_level_db reescritas. Sin tos ni respiracion.",
+  "_changes_t324": "Limpieza de claves sin lector (auditoria T-316, Grep T-324). Borradas: lens_mm (defeat, victory y t5_insert; el codigo usa fov), card_s (s12_t1; la duracion viene de dur_s), text_pick (d05, v05; el texto se elige por defeat_/victory_ en HUD), sfx_note (v02) y t5_insert.view. Conservadas: cut (nota de montaje), new_markers (lo lee test_cine_end), silent_shots (lo lee test_cine_audio), task y metadatos. Ningun codigo lee 'version' de este fichero.",
+  "_note": "Tabla de planos de la apertura en frio (T-049-cine.md §2, vigente tras cortar el plano 3 original). Formato de game/plans/T-049i-plan.md §1.2. sum(dur_s) == board.json cine.opening_total_s (39). Corte seco: 'hard' = a secas, 'to_black' = a negro de golpe. Claves de texto = ui_text.json (v2.2). sfx = nombre de assets/audio/sfx/ sin .ogg; lista vacia si no hay asset (no falla). camera = Marker3D de Shots ('' = sin 3D). Nombres de marcador a confirmar con quien monte cine_stage.tscn.",
+  "total_s": 39,
+  "audio_t056c": {
+    "_note": "T-056c: sonido por plano (brief audio T-045, Cine T-049s3). sfx_at_s = segundos desde el inicio del plano. loop = ambiente que suena durante el plano. Cambios sobre el brief: el murmullo se apaga al entrar el plano 9 (no en el toc) y en el plano 4 lo corta la tarjeta (0,1 s) y vuelve en el 5. T-073 (mapa de sonoridad, ajuste 9): murmullo level_db -18 -> -10 y los planos que iban a -24 (6 y d03) -> -16; cualquier '-18 dB' o '-24 dB' en las notas de plano es historico, manda este bloque y loop_level_db.",
+    "sfx_level_db": { "_note": "T-078b: nivel propio (dB absoluto, sustituye al -5 del pool del cine) de los SFX que destacan; lo leen CineDirector y CineEndDirector via CineAudioPool. Antes estaba en el codigo (sfx_level_db @export). T-073 (#1, #7): tinnitus_loss. T-277: quitados los niveles de tos y jadeo. T-381 (D-055a): la derrota de Tento no lleva tos ni respiracion; la tos vive solo en el texto (crt_ticker_17).","tinnitus_loss": -5.0, "chapter_cut_01": 0.6, "chapter_cut_02": -0.3, "cam_beep_01": 2.0, "cam_beep_02": 3.0, "coin_wet_tile": -7.8, "crt_power_on": -5.7, "hatch_slam": 3.1, "hinge_rust": 3.0, "defeat_drain": 1.6, "relay_click": 1.3, "stamp_house_01": -4.2, "stamp_house_02": -2.7, "pencil_sign": 2.3, "probe_tap": 3.1 },
+    "crowd_murmur_loop": { "shots": [1, 2, 3, 5, 6, 7, 8], "silent_shots": [4, 9, 10], "level_db": -10.8, "level_db_shot6": -16.8, "fade_in_s": 1.0 },
+    "derrota_plano_1": { "sfx": ["tinnitus_loss"], "at_s": 0.0, "_note": "Mismo clip que la apertura; sin murmullo (la sala ya no se oye). Lo monta quien tenga la cinematica de derrota; no esta en este JSON." },
+    "victoria_plano_2": { "sfx": ["hinge_rust"], "at_s": 0.0, "_note": "Chirrido de la puerta al abrirse. Lo monta quien tenga la cinematica de victoria; no esta en este JSON." }
+  },
+  "shots": [
+    { "n": 1, "id": "s01_ear", "dur_s": 4.0, "camera": "", "card": "", "text": [], "crt": {}, "mole": null, "lights": true, "sfx": ["tinnitus_loss"], "sfx_at_s": { "tinnitus_loss": 0.0 }, "loop": "crowd_murmur_loop", "cam_overlay": false, "cut": "hard",
+      "_note": "Negro. T-056c: tinnitus_loss en 0,0 s (pitido tras el fogonazo, se apaga solo en 3 s; ear_ring solo si queda corto). Murmullo crowd_murmur_loop arranca en 0,0 s a -10 dB (T-073; antes -18) con subida de 1,0 s. Sin tos: el brief de audio dice sin toses." },
+    { "n": 2, "id": "s02_floor", "dur_s": 5.0, "camera": "Shot02_Floor", "card": "", "text": [], "crt": {}, "mole": { "marker": "Shot02_Floor", "clip": "defeat_loop" }, "lights": true, "sfx": [], "sfx_at_s": {}, "cam_overlay": false, "cut": "hard",
+      "_note": "T-381 (D-052a, T-003 T.4): plano bajo, Tento TUMBADO boca abajo junto a la compuerta en defeat_loop (casco torcido, bigotes caidos, vara floja a un palmo de la mano), tiznado. Sin freeze_frame: el loop ya es la postura. Sin tos ni respiracion audible (T-277/T-279). [aparcado: Orox, T-283] Orox de pie congelado en el frame impact de probe." },
+    { "n": 3, "id": "s03_ledger", "dur_s": 3.0, "camera": "Shot03_Ledger", "card": "", "text": ["crt_debt_charge", "crt_debt"], "crt": { "M3": "ledger_loss" }, "mole": null, "lights": true, "sfx": [], "cam_overlay": false, "cut": "to_black",
+      "_note": "M3: crt_debt_charge n=reload_fee_loss (60) y crt_debt n=debt_start+reload_fee_loss (3.172), calculados de board.json house. Moneda: sin asset." },
+    { "n": 4, "id": "s04_t2", "dur_s": 3.0, "camera": "", "card": "T2", "text": ["cine_before_title", "cine_before_sub"], "crt": {}, "mole": null, "lights": true, "sfx": ["chapter_cut_02"], "cam_overlay": false, "cut": "hard",
+      "_note": "Tarjeta a negro, 3,0 s (B10.3 minimo). Corta ambiente 0,1 s." },
+    { "n": 5, "id": "s05_hatch", "dur_s": 4.0, "camera": "Shot05_Hatch", "card": "", "text": [], "crt": {}, "mole": null, "lights": true, "sfx": ["hinge_rust"], "sfx_at_s": { "hinge_rust": 0.0 }, "loop": "crowd_murmur_loop", "cam_overlay": false, "cut": "hard",
+      "_note": "Compuerta contraluz. Plan R2: sin Tento si no hay clip de pata con ferula. T-056c: hinge_rust en 0,0 s (transitorio en el fotograma 0, coincide con el corte); el chirrido sube la compuerta, el golpe seco al parar cae en ~1,6 s. Murmullo vuelve tras el corte del plano 4." },
+    { "n": 6, "id": "s06_cam2", "dur_s": 4.0, "camera": "Shot06_Cam2", "card": "", "text": ["crt_cam_2", "crt_cam_shot7_sub"], "crt": {}, "mole": { "marker": "Shot06_Cam2", "clip": "walk" }, "lights": true, "sfx": ["cam_beep_01", "cam_beep_02"], "sfx_at_s": { "cam_beep_01": [0.0, 2.0], "cam_beep_02": [1.0, 3.0] }, "loop": "crowd_murmur_loop", "cam_overlay": true, "cut": "hard",
+      "_note": "Overlay CAM 2 con codigo de tiempo 20:00:03. T-056c: pitido cada segundo (REC), alterna 01,02,01,02 en 0,1,2,3 s, sincronizado con el parpadeo del punto REC. Murmullo baja a -16 dB en este plano (T-073; antes -24) para que se oiga el bip." },
+    { "n": 7, "id": "s07_sign", "dur_s": 3.0, "camera": "Shot07_Sign", "card": "", "text": [], "crt": {}, "mole": { "marker": "Shot07_Sign", "clip": "walk" }, "lights": true, "sfx": [], "cam_overlay": false, "cut": "hard",
+      "_note": "Cartel NORMAS del muro sur (plano-sala.md): se lee «NORMAS DEL SÓTANO … 5. LA DEUDA NO CADUCA. TÚ, SÍ.», el 5 en rojo; sin clave. Olfateo: si no hay clip, walk lento (plan R2)." },
+    { "n": 8, "id": "s08_tag", "dur_s": 4.0, "camera": "Shot08_Tag", "card": "", "text": [], "crt": {}, "mole": null, "lights": true, "sfx": [], "cam_overlay": false, "cut": "hard",
+      "_note": "Etiqueta LOTE N 0417 y reverso a lapiz 'debe 3.112 — no fiar': texto en el modelo/textura, sin clave." },
+    { "n": 9, "id": "s09_slab", "dur_s": 3.0, "camera": "Shot09_Slab", "card": "", "text": [], "crt": {}, "mole": { "marker": "Shot09_Slab", "clip": "probe" }, "lights": true, "sfx": [], "cam_overlay": false, "cut": "hard", "loop": "crowd_murmur_loop", "loop_fade_out_s": 0.4,
+      "_note": "Alza la vara. Silencio absoluto. T-056c CAMBIO: el murmullo (planos 1-9) se apaga con fundido de 0,4 s al ENTRAR este plano, no se mantiene hasta el toc: si no, 'silencio absoluto' es mentira y el toc del plano 10 pierde su golpe. Quedan ~2,6 s de silencio antes de la vara." },
+    { "n": 10, "id": "s10_probe", "dur_s": 1.0, "camera": "Shot10_Probe", "card": "", "text": [], "crt": {}, "mole": { "marker": "Shot10_Probe", "clip": "probe" }, "lights": true, "sfx": ["probe_tap"], "cam_overlay": false, "cut": "to_black",
+      "_note": "El toc: reutiliza probe_tap.ogg (board.json audio.clips.probe_hit)." },
+    { "n": 11, "id": "s11_crt5", "dur_s": 2.0, "camera": "Shot11_Crt5", "card": "", "text": ["crt_ticker_03"], "crt": { "M5": "text_only" }, "mole": null, "lights": false, "sfx": ["coin_wet_tile", "crt_power_on"], "sfx_at_s": { "coin_wet_tile": 0.0, "crt_power_on": 0.8 }, "cam_overlay": false, "cut": "hard",
+      "_note": "T-056c: coin_wet_tile en 0,0 s en la oscuridad (moneda que rueda), crt_power_on en 0,8 s: la moneda cae y despues se enciende la M5 con APUESTAS ABIERTAS. Sala a oscuras, M5 sola. Si no existe el grupo room_lights, degrada a sala encendida (plan R10)." },
+    { "n": 12, "id": "s12_t1", "dur_s": 3.0, "camera": "", "card": "T1", "text": ["cine_title_card"], "crt": {}, "mole": null, "lights": true, "sfx": ["chapter_cut_01"], "cam_overlay": false, "cut": "to_black",
+      "_note": "T1 2,5 s (cine §1) dentro de un plano de 3,0 s: 0,5 s de negro de cola. Rotulo EN 'The Downstairs Room' va en la misma tarjeta (cine_title_card en EN, sin clave extra). Es el plano al que salta el skip." }
+  ],
+  "_note_end_blocks": "T-049y: bloques defeat y victory (T-049-cine.md §3, §4 y §4b aprobada en T-049x). Mismo formato que 'shots'. fov = FOV vertical Godot en grados (lente 35 mm=38, 24 mm=53, 50 mm=27, 18 mm=67; fov = 2*atan(12/f)): DE PARTIDA, Fernando los afina de ojo. sfx_at_s en segundos desde el inicio del plano; un valor negativo = J (suena antes de que empiece el plano, relativo a su inicio). 'tail_s' = L (cola que sigue sobre el plano siguiente). Tiempos J/L de partida, se afinan de oido. Camara fija o dolly lento, sin zoom ni mano. Marcadores nuevos (Ximena): ver 'new_markers'. Sin audios nuevos (T-049x): aplauso = crowd_murmur_loop subido; portazo = cola de hinge_rust.",
+  "new_markers": ["End_D1_Room", "End_D3_TileTrunk", "End_D4_Crt", "End_V1_Gutter_A", "End_V1_Gutter_B", "End_V2_Door", "End_V3_Crt", "T5_TopDown"],
+  "defeat": {
+    "total_s": 12.0,
+    "shots": [
+      { "n": 1, "id": "d01_flash", "dur_s": 1.5, "camera": "End_D1_Room", "fov": 38, "move": "fixed", "card": "", "text": [], "crt": {}, "mole": { "marker": "End_D1_Room", "clip": "defeat" }, "lights": true, "flash_frames": 2, "flash_at_s": 0.35, "sfx": ["defeat_drain", "relay_click", "tinnitus_loss"], "sfx_at_s": { "defeat_drain": 0.35, "relay_click": 0.4, "tinnitus_loss": 0.45 }, "cut": "to_black",
+        "_note": "T-381 (D-052a, D-036, T-003 T.4): general de sala, Tento se derrumba hacia delante con el clip defeat (15 f, 0,5 s; vara que se escapa). El fogonazo de 2 frames cae en flash_at_s 0,35, con el cuerpo aun cayendo: la caida no se termina de ver, se termina en el negro. defeat_drain bajo el fogonazo (0,35 s); relay_click 0,4 s; tinnitus_loss entra en el negro a 0,45 s. Sin tos ni respiracion. [aparcado: Orox, T-283] crepitar de ojos con orox/orox_eye_blink_01 en 0,05/0,16/0,25 s; se recupera de T-003 Parte O si vuelve use_orox." },
+      { "n": 2, "id": "d02_black", "dur_s": 2.5, "camera": "", "fov": 0, "card": "", "text": [], "crt": {}, "mole": null, "lights": false, "sfx": ["crowd_murmur_loop"], "sfx_at_s": { "crowd_murmur_loop": 0.0 }, "loop": "crowd_murmur_loop", "cut": "hard",
+        "_note": "Negro. J: murmullo sube en el negro (aplauso contenido = murmullo subido). T-279: sin respiracion de Tento (orden del CEO)." },
+      { "n": 3, "id": "d03_trunk", "dur_s": 3.0, "camera": "End_D3_TileTrunk", "fov": 67, "move": "fixed", "card": "", "text": [], "crt": {}, "mole": { "marker": "End_D3_TileTrunk", "clip": "defeat_loop" }, "lights": true, "sfx": [], "sfx_at_s": {}, "loop": "crowd_murmur_loop", "loop_level_db": -16.8, "cut": "hard",
+        "_note": "T-381 (D-052a, T-003 T.4): vuelve la imagen; Tento TUMBADO boca abajo sobre la losa a media sala en defeat_loop (misma postura que s02_floor), tiznado, hocico hacia la camara, hasta R. Camara a ras de losa, 18 mm: el casco torcido y la vara floja en primer termino; la bombilla L1 le pasa la luz por encima. Sin tos ni respiracion. Murmullo a media altura, sin musica. La lata no sale (queda junto a la compuerta, fuera de cuadro). [aparcado: Orox, T-283] Orox de pie congelado en impact de probe." },
+      { "n": 4, "id": "d04_crt", "dur_s": 2.5, "camera": "End_D4_Crt", "fov": 27, "move": "fixed", "card": "", "text": ["crt_loss_big", "crt_new_odds", "crt_debt_charge"], "crt": { "M1": "loss_big", "M3": "ledger_loss" }, "mole": null, "lights": true, "sfx": ["crt_hum_loop"], "sfx_at_s": { "crt_hum_loop": 0.0 }, "loop_stop": { "crowd_murmur_loop": 0.0 }, "cut": "hard",
+        "_note": "L corto: el murmullo se corta en el corte a este plano (silencio de la casa); solo crt_hum_loop y la moneda (sin asset, no falla). M3: +60 / DEBE 3.172 (board.json house). Fija, sin dolly." },
+      { "n": 5, "id": "d05_stamp", "dur_s": 2.5, "camera": "", "fov": 0, "card": "", "text": ["defeat_01", "cine_signature"], "crt": {}, "mole": null, "lights": false, "sfx": ["crt_hum_loop", "stamp_house_01", "pencil_sign"], "sfx_at_s": { "crt_hum_loop": 0.0, "stamp_house_01": 0.5, "pencil_sign": 1.3 }, "tail_s": { "crt_hum_loop": 0.5 }, "cut": "to_black",
+        "_note": "Negro, tampon rojo girado y firma a lapiz. L: el zumbido de la CRT sigue 0,5 s sobre el negro; luego stamp_house_01/_02 en el fotograma de aparicion (0,5 s) y pencil_sign con la firma. Remate opcional defeat_final en lapiz. El texto defeat_0N se elige al azar entre 01..03." }
+    ]
+  },
+  "victory": {
+    "total_s": 12.0,
+    "shots": [
+      { "n": 1, "id": "v01_breath", "dur_s": 3.0, "camera": "End_V1_Gutter_A", "camera_to": "End_V1_Gutter_B", "fov": 38, "move": "dolly_lateral", "dolly_speed_mps": 0.3, "dolly_len_m": 0.9, "card": "", "text": [], "crt": {}, "mole": { "marker": "End_V1_Gutter_A", "clip": "idle" }, "lights": true, "sfx": ["hinge_rust"], "sfx_at_s": { "hinge_rust": 2.5 }, "loop": "crowd_murmur_loop", "loop_fade_out_s": 3.0, "cut": "hard",
+        "_note": "Idea C corta: dolly lateral muy lento paralelo a la canaleta, sin zoom. Tento apoyado en la vara, quieto (sin respiracion audible, T-279); murmullo baja a cero durante el plano. J: hinge_rust entra en 2,5 s, 0,5 s antes del plano 2. Clip 'idle' por confirmar con Fernando (alivio, sin saltos)." },
+      { "n": 2, "id": "v02_door", "dur_s": 2.5, "camera": "End_V2_Door", "fov": 53, "move": "fixed", "card": "", "text": [], "crt": {}, "mole": { "marker": "End_V2_Door", "clip": "idle" }, "lights": true, "sfx": [], "cut": "hard",
+        "_note": "Fija, baja. Tento de espaldas y pequeno en primer termino; al fondo la puerta norte y franja de luz fria. Profundidad, no corte. Sin musica." },
+      { "n": 3, "id": "v03_crt", "dur_s": 3.0, "camera": "End_V3_Crt", "fov": 27, "move": "fixed", "card": "", "text": ["crt_win_big", "crt_pay", "crt_debt_pay", "crt_debt_interest", "crt_debt"], "crt": { "M1": "win_big", "M3": "ledger_win" }, "mole": null, "lights": true, "sfx": ["crt_hum_loop"], "sfx_at_s": { "crt_hum_loop": 0.0 }, "cut": "hard",
+        "_note": "T-384 (D-054a): M1 SALE / PAGA 40 FICHAS. M3 en dos golpes, regla en board.json house._debt_rule: 0,0 s PAGA +40 / DEBE 3.072 (la deuda baja; la moneda cae aqui, sin asset); a ledger_win_interest_at_s (1,4 s) INTERESES +52 / DEBE 3.124, corte seco de cifra, sin animar el numero. El 'oh' de decepcion de arriba cae con los intereses, no con el pago (sin fichero: murmullo corto subido o nada)." },
+      { "n": 4, "id": "v04_door_shut", "dur_s": 1.5, "camera": "End_V2_Door", "fov": 53, "move": "fixed", "card": "", "text": [], "crt": {}, "mole": { "marker": "End_V2_Door", "clip": "idle" }, "lights": true, "sfx": ["hatch_slam"], "sfx_at_s": { "hatch_slam": 0.0 }, "tail_s": { "hatch_slam": 0.4 }, "cut": "to_black",
+        "_note": "MISMO marcador y FOV que el plano 2. La franja se cierra de golpe; Tento no se ha movido. Portazo = hatch_slam entero en 8,5 s (T-045d; ya hay fichero de portazo). L: la cola sigue 0,4 s sobre el negro." },
+      { "n": 5, "id": "v05_stamp", "dur_s": 2.0, "camera": "", "fov": 0, "card": "", "text": ["victory_01", "cine_signature"], "crt": {}, "mole": null, "lights": false, "sfx": ["stamp_house_01", "pencil_sign"], "sfx_at_s": { "stamp_house_01": 0.4, "pencil_sign": 1.1 }, "cut": "to_black",
+        "_note": "Negro, tampon y firma a lapiz. El texto victory_0N se elige al azar entre 01..03. Deuda: board.json house._debt_rule (bajo 1,4 s en v03, cierra en 3.124)." }
+    ]
+  },
+  "t5_insert": {
+    "id": "t5_topdown_m5",
+    "enabled_if_crt_dynamic": true,
+    "dur_s": 1.2,
+    "camera": "T5_TopDown",
+    "fov": 38,
+    "move": "fixed",
+    "blocks_input": false,
+    "text": ["round_title_chapter", "round_title_sub_flag"],
+    "sfx": [],
+    "cut": "hard",
+    "_note": "T-049x: inserto cenital de 1,2 s en la CRT M5 para T5 (primera baliza de la sesion, una vez). SOLO si la M5 es dinamica; si es textura fija, T5 queda como estaba y este bloque se ignora. Nunca en derrota ni victoria. FOV de partida."
+  },
+  "post_opening": [
+    { "id": "t3_first_round", "card": "T3", "dur_s": 1.2, "bg": "black", "blocks_input": true, "text": ["round_title_chapter", "round_title_sub_first"], "sfx": ["chapter_cut_02"],
+      "_note": "DECISION REVERSIBLE (T-049h, Johannes): bg 'black' = T3 sobre negro y bloquea ~1,2 s al arrancar (valor por defecto, lo que describe el plan T-049i §2.1). bg 'none' = overlay sobre la sala, sin negro; entonces poner blocks_input=false. Fuera de los 39 s." }
+  ]
+}

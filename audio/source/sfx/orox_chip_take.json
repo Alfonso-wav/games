@@ -1,0 +1,13 @@
+{
+  "title": "orox_chip_take",
+  "tarea": "T-314",
+  "prompt_used": "TrackType: SFX, Close-up dry recording of a rusted tin robot hand picking up a small silicon chip, metallic pinch and tiny rattle, gritty and cold.",
+  "seed": 605928875,
+  "raw_source": "audio/source/_generated/orox_chip_take_v2.wav",
+  "post": "corte 0-0.9 s, fade in 3 ms, fade out 60 ms, ganancia -9.04 dB (pico a -12 dBFS)",
+  "post_notes": "Elegido por medición de envolvente (v2: pico crudo más bajo, sin cola alta; v1 y v3 con repunte al final). Sin escucha.",
+  "ogg": "game/assets/audio/sfx/orox_chip_take.ogg",
+  "ogg_quality_libvorbis": 6,
+  "measured": {"lufs_I": -32.3, "wav_peak_dbfs": -12.0, "ogg_peak_dbfs": -12.1},
+  "seed_status": "verificada por generación (seed registrado en raw)"
+}

@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/burrow_intro.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/props/burrow_mouth.tscn" id="2_mouth"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/tunnel_scratch_soil_01.ogg" id="3_scratch"]
+
+[sub_resource type="Environment" id="Env_night"]
+background_mode = 1
+background_color = Color(0.008, 0.009, 0.014, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.56, 0.67, 0.84, 1)
+ambient_light_energy = 0.06
+tonemap_mode = 3
+
+[node name="BurrowIntro" type="Node3D"]
+process_mode = 1
+process_priority = -10
+physics_interpolation_mode = 2
+script = ExtResource("1_script")
+scratch_stream = ExtResource("3_scratch")
+
+[node name="BurrowMouth" parent="." instance=ExtResource("2_mouth")]
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.075, 0.52)
+environment = SubResource("Env_night")
+fov = 46.0
+near = 0.02
+far = 60.0
+
+[node name="Moon" type="SpotLight3D" parent="."]
+transform = Transform3D(-0.419, 0.61, -0.672, 0, 0.74, 0.672, 0.908, 0.282, -0.31, -2.6, 2.6, -1.2)
+visible = false
+light_color = Color(0.56, 0.667, 0.839, 1)
+light_energy = 3.0
+shadow_enabled = true
+spot_range = 9.0
+spot_angle = 30.0
+
+[node name="Scratch" type="AudioStreamPlayer" parent="."]

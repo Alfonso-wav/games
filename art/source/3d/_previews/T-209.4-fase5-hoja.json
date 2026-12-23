@@ -1,0 +1,56 @@
+{
+  "sheet": "art/source/3d/_previews/T-209.4-fase5-hoja.png",
+  "grid": {
+    "cols": 5,
+    "rows": 1,
+    "panel_w": 380,
+    "panel_h": 584
+  },
+  "panels": [
+    {
+      "label": "frente",
+      "source": "art/source/3d/_previews/_f5_front.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 19.04
+    },
+    {
+      "label": "3/4",
+      "source": "art/source/3d/_previews/_f5_q34.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 22.16
+    },
+    {
+      "label": "perfil 13,3 deg",
+      "source": "art/source/3d/_previews/_f5_side_annot.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 19.54
+    },
+    {
+      "label": "retrato",
+      "source": "art/source/3d/_previews/_f5_portrait.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.86,
+      "L_p10": 9.36,
+      "L_p90": 30.66
+    },
+    {
+      "label": "sien",
+      "source": "art/source/3d/_previews/_f5_temple.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.86,
+      "L_p10": 9.72,
+      "L_p90": 35.34
+    }
+  ]
+}

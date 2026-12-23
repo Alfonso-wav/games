@@ -1,0 +1,33 @@
+# Godot
+game/.godot/
+game/export/
+*.translation
+
+# Blender / GIMP
+*.blend1
+*.blend2
+
+# Audio generado sin elegir todavía (lo elegido se copia a audio/source/)
+audio/source/_generated/
+
+# Oficina virtual (registro local de actividad)
+office/events.jsonl
+office/.runtime/
+
+# Claude Code (ajustes personales)
+.claude/settings.local.json
+
+# Varios
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+.claude/hooks/.compact-state.json
+.claude/hooks/.double-session.json
+_bak/
+
+.worktrees/
+
+# Intermedios de Blender que regeneran los scripts
+art/source/3d/**/_work_*.blend

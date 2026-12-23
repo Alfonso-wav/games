@@ -1,0 +1,128 @@
+{
+  "sheet": "./art/source/3d/_previews/T-392.3_flag_throw_contact.png",
+  "grid": {
+    "cols": 5,
+    "rows": 3,
+    "panel_w": 380,
+    "panel_h": 475
+  },
+  "panels": [
+    {
+      "label": "game f0",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/game_f00.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "game f3",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/game_f03.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "game f7",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/game_f07.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "game f11",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/game_f11.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "game f15",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/game_f15.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "front f3",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/front_f03.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "front f5",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/front_f05.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "front f7",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/front_f07.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "front f9",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/front_f09.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "top f3",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/top_f03.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "top f5",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/top_f05.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "top f7",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/top_f07.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    },
+    {
+      "label": "top f9",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d890a1e2-d7a6-4a7e-9ec6-420ced66102a/scratchpad/shots/top_f09.png",
+      "width": 640,
+      "height": 800,
+      "L_median": 5.06,
+      "L_p10": 4.68,
+      "L_p90": 5.43
+    }
+  ]
+}

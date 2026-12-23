@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "pal_prop_cream"
+cull_mode = 2
+albedo_color = Color(0.94509804, 0.9019608, 0.8, 1)
+roughness = 0.45

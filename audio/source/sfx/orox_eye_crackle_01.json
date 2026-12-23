@@ -1,0 +1,22 @@
+{
+  "kind": "generate+cut",
+  "audio_type": "sfx",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "ogg": "game/assets/audio/sfx/orox/orox_eye_crackle_01.ogg",
+  "ogg_quality_libvorbis": 6,
+  "created": "2026-12-16",
+  "tarea": "T-273.3 / T-276",
+  "task": "T-276",
+  "raw": "audio/source/_generated/orox_eye_crackle_01_v1.wav",
+  "seed": 2276,
+  "candidate": "v1 (v2 y v3 descartados: v2 sin energia en 0-0.35 s; v3 con cola en 0.35-0.40 s de -28 dB)",
+  "cut": "0-0.37 s, fade out 20 ms desde 0.35 s",
+  "gain_db": -7.8,
+  "target": "-32 LUFS (nivel SFX Orox T-222)",
+  "measured_lufs": -32.1,
+  "ogg_peak_dbfs": -13,
+  "nota": "generacion minima 0.5 s; recorte a 0.37 s; sin voz"
+}

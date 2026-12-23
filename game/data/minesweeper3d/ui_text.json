@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "task": "T-004, T-037.6, T-049d, T-049f, T-150, T-145.5, T-296, T-308, T-365, T-384",
+    "version": "2.8",
+    "game": "minesweeper3d",
+    "default_locale": "es",
+    "locales": ["es", "en"],
+    "notes": "max_chars se aplica al texto ya rellenado. Las variantes _01.._03 se eligen al azar sin repetir la anterior. El signo negativo del contador es U+2212. v2.0: vocabulario de la spec V.1 (baliza, carga, canaleta, compuerta, Mirar). Las claves de v1.1 se conservan con texto nuevo. Fuente de tono: narrative.md v2.0.",
+    "new_keys": ["hint_look", "pause_shake_on", "pause_shake_off", "pause_pulse_on", "pause_pulse_off", "look_rec", "look_cam_label", "round_title_chapter", "round_title_line", "round_title_sub_first", "round_title_sub_01..12", "crt_*", "cine_title_card", "cine_before_title", "cine_before_sub", "round_title_sub_flag", "round_end_chapter", "cine_signature", "defeat_final", "crt_ticker_06..19", "crt_cam_1..4", "crt_cam_shot7_sub", "crt_fail_01..04", "chip_received_01"]
+  },
+  "strings": {
+    "game_title": {
+      "es": "El Cuarto de Abajo",
+      "en": "The Downstairs Room",
+      "max_chars": 25,
+      "context": "Título definitivo del juego y de la ventana (decisión del CEO D-003, 2026-12-14). Descartadas: Tentar a la Suerte; La Casa Siempre Cobra."
+    },
+    "character_name": {
+      "es": "Tento",
+      "en": "Tento",
+      "max_chars": 12,
+      "context": "Protagonista (T-365, orden del CEO 2026-12-17: Orox se descarta y vuelve el topo Tento). No habla. Canon D-016 (A. El lote) adaptado: Tento es el lote 0417 de Empeños El Regreso y paga su deuda resolviendo puzzles. No aparece en el HUD. [historial] T-150: Orox sustituyó a Tento; Orox queda aparcado."
+    },
+
+    "hud_mines_label": {
+      "es": "CARGAS",
+      "en": "CHARGES",
+      "max_chars": 8,
+      "context": "Etiqueta junto al contador de cargas, arriba a la izquierda. Estilo de sobreimpresión de vigilancia (mayúsculas, guía B7.1)."
+    },
+    "hud_mines_value": {
+      "es": "{n}",
+      "en": "{n}",
+      "max_chars": 4,
+      "context": "Cargas que quedan = 15 - balizas. Puede ser negativo: «−2»."
+    },
+    "hud_timer_label": {
+      "es": "TIEMPO",
+      "en": "TIME",
+      "max_chars": 8,
+      "context": "Etiqueta junto al cronómetro, arriba a la derecha. Opcional: el código de tiempo se entiende solo."
+    },
+    "hud_timer_value": {
+      "es": "{mm}:{ss}",
+      "en": "{mm}:{ss}",
+      "max_chars": 5,
+      "context": "Cronómetro mm:ss con tope en 99:59."
+    },
+
+    "hint_move": {
+      "es": "WASD: andar",
+      "en": "WASD: walk",
+      "max_chars": 25,
+      "context": "Pista de controles, abajo en el centro. Se oculta tras el primer sondeo. «Andar»: no hay correr."
+    },
+    "hint_camera": {
+      "es": "Ratón: cámara",
+      "en": "Mouse: camera",
+      "max_chars": 25,
+      "context": "Pista de controles."
+    },
+    "hint_zoom": {
+      "es": "Rueda: zoom",
+      "en": "Wheel: zoom",
+      "max_chars": 25,
+      "context": "Pista de controles."
+    },
+    "hint_look": {
+      "es": "Mantén Tab: Mirar",
+      "en": "Hold Tab: Look",
+      "max_chars": 25,
+      "context": "NUEVA. Pista de la vista «Mirar» (cámara de vigilancia, GDD §7.3). Hay que añadirla a hud.hint_rows de board.json."
+    },
+    "hint_probe": {
+      "es": "Clic / Espacio: sondear",
+      "en": "Click / Space: probe",
+      "max_chars": 25,
+      "context": "Pista de controles. Sondear la losa del foco."
+    },
+    "hint_flag": {
+      "es": "Clic der. / F: baliza",
+      "en": "Right-click / F: beacon",
+      "max_chars": 25,
+      "context": "Pista de controles. Poner o quitar baliza."
+    },
+    "hint_restart_hold": {
+      "es": "Mantén R: reiniciar",
+      "en": "Hold R: restart",
+      "max_chars": 25,
+      "context": "Pista de controles."
+    },
+    "hint_pause": {
+      "es": "Esc: pausa",
+      "en": "Esc: pause",
+      "max_chars": 25,
+      "context": "Pista de controles."
+    },
+
+    "restart_hold": {
+      "es": "Mantén R para reiniciar",
+      "en": "Hold R to restart",
+      "max_chars": 25,
+      "context": "Junto a la barra circular mientras se mantiene R en ronda (0,6 s)."
+    },
+    "restart_press": {
+      "es": "Pulsa R: otra ronda",
+      "en": "Press R: next round",
+      "max_chars": 25,
+      "context": "Bajo el mensaje de victoria o derrota. Reinicio instantáneo, también durante el negro."
+    },
+
+    "pause_title": {
+      "es": "Pausa",
+      "en": "Paused",
+      "max_chars": 25,
+      "context": "Título del panel de pausa."
+    },
+    "pause_resume": {
+      "es": "Esc: seguir",
+      "en": "Esc: resume",
+      "max_chars": 25,
+      "context": "Panel de pausa."
+    },
+    "pause_quit": {
+      "es": "Q: salir",
+      "en": "Q: quit",
+      "max_chars": 25,
+      "context": "Panel de pausa. Cierra el juego."
+    },
+    "pause_shake_on": {
+      "es": "Temblor de cámara: sí",
+      "en": "Camera shake: on",
+      "max_chars": 25,
+      "context": "NUEVA. Interruptor del temblor de cámara al hombro (GDD §7.1), activo. Si se añade tecla delante, comprobar que cabe."
+    },
+    "pause_shake_off": {
+      "es": "Temblor de cámara: no",
+      "en": "Camera shake: off",
+      "max_chars": 25,
+      "context": "NUEVA. El mismo interruptor, desactivado."
+    },
+    "pause_pulse_on": {
+      "es": "Pulso de los ojos: sí",
+      "en": "Eye pulse: on",
+      "max_chars": 25,
+      "context": "T-341 (D-034 a). Ajuste de accesibilidad: el brillo de los ojos del protagonista late (T-365: ahora Tento; el ajuste solo aplica si Tento conserva ese brillo). Activo. El sufijo '  [O]' se añade fuera del max_chars, como en pause_shake."
+    },
+    "pause_pulse_off": {
+      "es": "Pulso de los ojos: no",
+      "en": "Eye pulse: off",
+      "max_chars": 25,
+      "context": "T-341 (D-034 a). El mismo ajuste, desactivado: el brillo queda fijo."
+    },
+
+    "look_rec": {
+      "es": "REC",
+      "en": "REC",
+      "max_chars": 4,
+      "context": "NUEVA. Sobreimpresión de «Mirar», junto al piloto rojo (guía B7.2)."
+    },
+    "look_cam_label": {
+      "es": "CAM 2 · CUARTO DE ABAJO",
+      "en": "CAM 2 · DOWNSTAIRS",
+      "max_chars": 25,
+      "context": "NUEVA. Rótulo de la cámara de vigilancia en «Mirar», arriba a la izquierda, tipografía de código de tiempo."
+    },
+
+    "round_title_chapter": {
+      "es": "CAPÍTULO {n}",
+      "en": "CHAPTER {n}",
+      "max_chars": 14,
+      "context": "NUEVA. Rótulo de ronda a lo Tarantino, línea 1. {n} = número de ronda de la sesión. 1,2 s, nunca bloquea."
+    },
+    "round_title_line": {
+      "es": "CAPÍTULO {n}: {sub}",
+      "en": "CHAPTER {n}: {sub}",
+      "max_chars": 40,
+      "context": "NUEVA. Variante en una sola línea. {sub} = uno de los subtítulos round_title_sub_*."
+    },
+    "round_title_sub_first": {
+      "es": "EL LOTE 0417",
+      "en": "LOT 0417",
+      "max_chars": 22,
+      "context": "NUEVA. Subtítulo fijo de la primera ronda de la sesión. 0417 es el número de Tento en la casa de empeños (D-016, A. El lote; T-365: vuelve a Tento tras el paso de Orox, T-145.5)."
+    },
+    "round_title_sub_01": { "es": "INTERESES", "en": "INTEREST", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo (grupo al azar, sin repetir hasta agotarlo)." },
+    "round_title_sub_02": { "es": "ARRIBA SE RÍEN", "en": "THEY LAUGH UPSTAIRS", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_03": { "es": "LA CUOTA BAJA", "en": "THE ODDS DROP", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_04": { "es": "QUINCE LATAS", "en": "FIFTEEN TINS", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo. Las cargas van en latas." },
+    "round_title_sub_05": { "es": "EL SUELO ESCUCHA", "en": "THE FLOOR LISTENS", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_06": { "es": "LA BOMBILLA NO APUESTA", "en": "THE BULB DOESN'T BET", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo. Es el más largo (22)." },
+    "round_title_sub_07": { "es": "DEUDA A PLAZOS", "en": "DEBT IN INSTALMENTS", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_08": { "es": "CUENTA HASTA OCHO", "en": "COUNT TO EIGHT", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo. Alude al número más alto." },
+    "round_title_sub_09": { "es": "LA CASA PRESTA", "en": "THE HOUSE LENDS", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo. T-308: antes «LA CASA INVITA» / «ON THE HOUSE» (regalaba; la casa presta)." },
+    "round_title_sub_10": { "es": "OTRA VEZ ABAJO", "en": "DOWN AGAIN", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_11": { "es": "SILENCIO, QUE SONDEA", "en": "QUIET. PROBING.", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+    "round_title_sub_12": { "es": "LAS LATAS NO AVISAN", "en": "TINS DON'T WARN YOU", "max_chars": 22, "context": "NUEVA. Subtítulo de capítulo." },
+
+    "victory_01": {
+      "es": "La casa paga. Poco.",
+      "en": "The house pays. Barely.",
+      "max_chars": 25,
+      "context": "Mensaje de victoria, variante 1. Voz de la casa: seca."
+    },
+    "victory_02": {
+      "es": "Limpio. Arriba, silencio.",
+      "en": "Clean. Upstairs, silence.",
+      "max_chars": 25,
+      "context": "Mensaje de victoria, variante 2. El público que apostó en contra se calla. Justo 25."
+    },
+    "victory_03": {
+      "es": "Hoy cobras tú. Algo.",
+      "en": "You get paid. A little.",
+      "max_chars": 25,
+      "context": "Mensaje de victoria, variante 3."
+    },
+    "victory_time": {
+      "es": "Tiempo: {time}",
+      "en": "Time: {time}",
+      "max_chars": 25,
+      "context": "Bajo el mensaje de victoria. {time} en mm:ss."
+    },
+    "chip_received_01": {
+      "es": "Chip prestado. Se cobra.",
+      "en": "Chip on loan. Billed.",
+      "max_chars": 25,
+      "context": "[aparcado: Orox, T-384] Solo con use_orox = true (spec T-003 Parte O). Con Tento NO sale: no recibe nada (D-054a, T.5); lo lee solo orox_chip_scene.gd. Original (T-296, cadena T-273): panel de victoria, sale una vez, en la primera victoria, cuando el gancho baja la lata del lote 0417 y el protagonista encaja chip_01 en la cadera (t ≈ 3,5 s). Va bajo victory_0x, misma caja y mismo tope de 25 (ES 24, EN 21). La casa no regala: presta a su propio lote (deuda: board.json › house._debt_rule). Voz de la casa, seca, de recibo. Sin exclamaciones ni tono de logro (nada de «¡Nuevo chip!» ni «Desbloqueado»). Una sola clave: _01 es el número del chip, no una variante; chip_02 en adelante tendrán su clave. Descartadas: «PRÉSTAMO: UN CHIP. INTERESES APARTE.» (36, no cabe en el panel) y «LA CASA PRESTA.» (versión corta para CRT, por si se mueve allí)."
+    },
+
+    "defeat_01": {
+      "es": "Esa lata sí estaba.",
+      "en": "That tin was there.",
+      "max_chars": 25,
+      "context": "Mensaje de derrota, variante 1. La carga estaba ahí: no se culpa al azar."
+    },
+    "defeat_02": {
+      "es": "Arriba aplauden.",
+      "en": "Upstairs, applause.",
+      "max_chars": 25,
+      "context": "Mensaje de derrota, variante 2. Humor negro: ganan los que apostaron en contra. Nunca alude a la herida."
+    },
+    "defeat_03": {
+      "es": "La casa cobra. Otra.",
+      "en": "House collects. Again.",
+      "max_chars": 25,
+      "context": "Mensaje de derrota, variante 3 (T-278, T-384). Sale con Tento tumbado boca abajo tras la explosión, tiznado, casco torcido y vara floja (spec T-003 T.4, D-052a): la casa cobra y el lote sigue en el suelo para la siguiente. Sin tos ni respiración (D-055a). [historial] T-145.5: Tento tosiendo; T-255: versión del protagonista aparcado."
+    },
+
+    "crt_odds_title": { "es": "¿SALE?", "en": "WALKS OUT?", "max_chars": 12, "context": "NUEVA. CRT M1 (cuotas), cabecera durante la ronda." },
+    "crt_odds_out": { "es": "SALE  {a} A {b}", "en": "OUT  {a} TO {b}", "max_chars": 18, "context": "NUEVA. CRT M1. Cuota de que Tento salga. Formato «X A Y»; el cálculo lo decide el game-designer. Inicio sugerido: 1 A 4." },
+    "crt_odds_stays": { "es": "NO SALE  {a} A {b}", "en": "STAYS  {a} TO {b}", "max_chars": 18, "context": "NUEVA. CRT M1. Cuota contraria. Inicio sugerido: 3 A 1." },
+    "crt_hesitate": { "es": "EL TOPO DUDA", "en": "THE MOLE HESITATES", "max_chars": 18, "context": "T-365: vuelve a «EL TOPO DUDA» (T-150 lo había cambiado a «EL BICHO DUDA» para Orox). La sala de apuestas llama «topo» a Tento, sin nombre: la casa lo trata como un lote. ES 12, EN 18. CRT M1, parpadea cuando el protagonista lleva un rato sin sondear (sugerencia: 8 s)." },
+    "crt_odds_drop": { "es": "LA CUOTA BAJA", "en": "THE ODDS DROP", "max_chars": 18, "context": "NUEVA. CRT M1, cuando las cuotas se mueven en contra de Tento." },
+    "crt_win_big": { "es": "SALE", "en": "OUT", "max_chars": 8, "context": "NUEVA. CRT M1 en victoria, grande." },
+    "crt_pay": { "es": "PAGA {n} FICHAS", "en": "PAYS {n} CHIPS", "max_chars": 18, "context": "NUEVA. CRT M1 en victoria, tras «SALE». Sugerido n = 40." },
+    "crt_loss_big": { "es": "NO SALE", "en": "STAYS", "max_chars": 8, "context": "NUEVA. CRT M1 en derrota, al volver la imagen." },
+    "crt_new_odds": { "es": "OTRAS CUOTAS", "en": "REPRICED", "max_chars": 18, "context": "NUEVA. CRT M1 en derrota, tras «NO SALE» (GDD §6.4: las pantallas cambian las cuotas)." },
+    "crt_debt_lot": { "es": "LOTE 0417", "en": "LOT 0417", "max_chars": 12, "context": "NUEVA. CRT M3 (libro), cabecera fija." },
+    "crt_debt": { "es": "DEBE {n}", "en": "OWES {n}", "max_chars": 14, "context": "CRT M3. Deuda de la sesión; empieza en 3.112. Sin guardado. Cómo sube y baja: board.json › house._debt_rule (T-384). En victoria sale dos veces: tras el pago (3.072) y tras los intereses (3.124)." },
+    "crt_debt_pay": { "es": "PAGA +{n}", "en": "PAID +{n}", "max_chars": 14, "context": "CRT M3 en victoria, primer golpe: va con DEBE {debt_start − payout_win} (3.072), la deuda baja a la vista (D-054a). Regla: board.json › house._debt_rule (T-384)." },
+    "crt_debt_interest": { "es": "INTERESES +{m}", "en": "INTEREST +{m}", "max_chars": 18, "context": "CRT M3 en victoria, a ledger_win_interest_at_s (1,4 s) del pago. m = interest_win (52): rehace la deuda que el pago acaba de bajar y la deja 12 por encima. Regla: board.json › house._debt_rule (T-384)." },
+    "crt_debt_charge": { "es": "REPOSICIÓN DE CARGA +{n}", "en": "CHARGE REPLACED +{n}", "max_chars": 25, "context": "NUEVA. CRT M3 en derrota: le cobran la lata que ha saltado. Sugerido n = 60." },
+    "crt_no_signal": { "es": "SIN SEÑAL", "en": "NO SIGNAL", "max_chars": 12, "context": "NUEVA. CRT M4, parpadea entre la nieve." },
+    "crt_cam": { "es": "CAM 2 · REC", "en": "CAM 2 · REC", "max_chars": 12, "context": "NUEVA. CRT M2, sobre el plano de vigilancia." },
+    "crt_ticker_01": { "es": "SILENCIO DURANTE EL TOC", "en": "QUIET DURING THE KNOCK", "max_chars": 25, "context": "NUEVA. CRT M5, aviso en rotación. T-365: «toc» es el golpe de sondeo de Tento sobre la losa (vuelve la vara/toque del topo; D-018 queda a lo que fije T-364)." },
+    "crt_ticker_02": { "es": "LA CASA NO FÍA", "en": "THE HOUSE GIVES NO CREDIT", "max_chars": 25, "context": "NUEVA. CRT M5, aviso en rotación." },
+    "crt_ticker_03": { "es": "APUESTAS ABIERTAS", "en": "BETS ARE OPEN", "max_chars": 25, "context": "NUEVA. CRT M5, aviso en rotación." },
+    "crt_ticker_04": { "es": "NO SE ADMITEN DEVOLUCIONES", "en": "NO REFUNDS", "max_chars": 26, "context": "NUEVA. CRT M5, aviso en rotación. 26: solo en CRT, no en el HUD." },
+    "crt_ticker_05": { "es": "EMPEÑOS EL REGRESO", "en": "EL REGRESO PAWNSHOP", "max_chars": 25, "context": "NUEVA. CRT M5, nombre de la tienda de arriba." },
+    "crt_win_ticker": { "es": "LA CASA PAGA", "en": "THE HOUSE PAYS", "max_chars": 18, "context": "NUEVA. CRT M5 en victoria." },
+    "crt_loss_ticker": { "es": "LA CASA COBRA", "en": "THE HOUSE COLLECTS", "max_chars": 18, "context": "NUEVA. CRT M5 en derrota." },
+
+    "crt_ticker_06": { "es": "LOTE 0417: SIN DEVOLUCIÓN", "en": "LOT 0417: NOT RETURNABLE", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5. ES 25, EN 24." },
+    "crt_ticker_07": { "es": "EL CONTABLE REVISA", "en": "THE ACCOUNTANT CHECKS", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_08": { "es": "LA DEUDA NO DUERME", "en": "DEBT NEVER SLEEPS", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_09": { "es": "CUOTA 1 A 4. SIGUE ABAJO", "en": "ODDS 1 TO 4. STILL DOWN", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5. Coincide con la cuota inicial sugerida 1 A 4; si el game-designer la cambia, cambiar aquí." },
+    "crt_ticker_10": { "es": "SE ACEPTAN LATAS VACÍAS", "en": "EMPTY TINS ACCEPTED", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_11": { "es": "EL TOPO NO ES SOCIO", "en": "THE MOLE IS NOT A PARTNER", "max_chars": 25, "context": "T-365: vuelve a «EL TOPO NO ES SOCIO» (T-150 lo cambió a «BICHO» para Orox). Pool de rótulo CRT M5. ES 19, EN 25." },
+    "crt_ticker_12": { "es": "INTERESES SIN AVISO", "en": "INTEREST WITHOUT NOTICE", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_13": { "es": "ARRIBA SE APUESTA FUERTE", "en": "UPSTAIRS BETS BIG", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_14": { "es": "NADIE PREGUNTA POR 0417", "en": "NOBODY ASKS ABOUT 0417", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_15": { "es": "PAGO A PLAZOS DE POR VIDA", "en": "LIFETIME INSTALMENTS", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5. ES justo 25." },
+    "crt_ticker_16": { "es": "LA CASA TAMBIÉN APUESTA", "en": "THE HOUSE BETS TOO", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_17": { "es": "CUOTAS SUJETAS A TOS", "en": "ODDS SUBJECT TO COUGHS", "max_chars": 25, "context": "T-365: vuelve a «CUOTAS SUJETAS A TOS» (la tos es de Tento; T-145.5 lo cambió a CHISPAS para Orox). Pool de rótulo CRT M5. ES 20, EN 22." },
+    "crt_ticker_18": { "es": "ESCALERA: SOLO DE BAJADA", "en": "STAIRS: DOWN ONLY", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+    "crt_ticker_19": { "es": "EL SÓTANO NO TIENE HORA", "en": "THE CELLAR HAS NO CLOCK", "max_chars": 25, "context": "NUEVA (T-049f). Pool de rótulo CRT M5." },
+
+    "crt_cam_1": { "es": "CAM 1 · COMPUERTA · REC", "en": "CAM 1 · HATCH · REC", "max_chars": 25, "context": "NUEVA (T-049f). Rótulo de cámara 1 en CRT M2. Solo ambiental." },
+    "crt_cam_2": { "es": "CAM 2 · SÓTANO · REC", "en": "CAM 2 · CELLAR · REC", "max_chars": 25, "context": "NUEVA (T-049f). Rótulo de cámara 2. Es el del plano 7 de la apertura. Sustituye a crt_cam (12 car., que se conserva como versión corta para la CRT pequeña)." },
+    "crt_cam_3": { "es": "CAM 3 · CANALETA · REC", "en": "CAM 3 · CHANNEL · REC", "max_chars": 25, "context": "NUEVA (T-049f). Rótulo de cámara 3 en CRT M2." },
+    "crt_cam_4": { "es": "CAM 4 · CAJA · REC", "en": "CAM 4 · CASHIER · REC", "max_chars": 25, "context": "NUEVA (T-049f). Rótulo de cámara 4 en CRT M2. La caja de arriba." },
+    "crt_cam_shot7_sub": { "es": "LOTE 0417 · BAJANDO", "en": "LOT 0417 · DESCENDING", "max_chars": 25, "context": "NUEVA (T-049f). Plano 7: segunda línea bajo crt_cam_2, junto al código de tiempo 20:00:03." },
+
+    "crt_fail_01": { "es": "SEÑAL PERDIDA", "en": "SIGNAL LOST", "max_chars": 18, "context": "NUEVA (T-049f). CRT parpadea: fallo de señal. «SIN SEÑAL» (crt_no_signal) sigue siendo el principal." },
+    "crt_fail_02": { "es": "FALLO DE CINTA", "en": "TAPE FAULT", "max_chars": 18, "context": "NUEVA (T-049f). CRT parpadea, líneas de cinta." },
+    "crt_fail_03": { "es": "AJUSTE VERTICAL", "en": "VERTICAL HOLD", "max_chars": 18, "context": "NUEVA (T-049f). CRT parpadea, imagen que rueda." },
+    "crt_fail_04": { "es": "CÁMARA SIN RESPUESTA", "en": "CAMERA NOT RESPONDING", "max_chars": 25, "context": "NUEVA (T-049f). CRT M2 parpadea. Solo en CRT, no en HUD." },
+
+    "cine_title_card": { "es": "EL CUARTO DE ABAJO", "en": "THE DOWNSTAIRS ROOM", "max_chars": 25, "context": "NUEVA (T-049). Tarjeta T1: fin de la apertura en frío, una vez por sesión. Estarcido hueso sobre negro." },
+    "cine_before_title": { "es": "UNA HORA ANTES", "en": "ONE HOUR EARLIER", "max_chars": 22, "context": "NUEVA (T-049). Tarjeta T2, línea 1: rebobinado de la apertura." },
+    "cine_before_sub": { "es": "LA CASA ABRE A LAS OCHO", "en": "THE HOUSE OPENS AT EIGHT", "max_chars": 25, "context": "NUEVA (T-049). Tarjeta T2, línea 2. ES 23, EN 24." },
+    "round_title_sub_flag": { "es": "LA PRIMERA BALIZA", "en": "THE FIRST BEACON", "max_chars": 22, "context": "NUEVA (T-049). Tarjeta T5: primera baliza puesta en la sesión, una vez por sesión, en CRT M5." },
+    "round_end_chapter": { "es": "FIN DEL CAPÍTULO {n}", "en": "END OF CHAPTER {n}", "max_chars": 25, "context": "NUEVA (T-049). Rótulo en tampón sobre el mensaje de victoria o derrota. {n} = ronda + chapter_number_offset." },
+    "cine_signature": { "es": "— el Contable", "en": "— the Accountant", "max_chars": 20, "context": "NUEVA (T-049). Firma a lápiz bajo los mensajes de victoria y derrota. Voz de la casa, nunca de Tento (que no habla)." },
+    "defeat_final": { "es": "La casa cobra. Vuelve cuando quieras.", "en": "The house collects. Come back anytime.", "max_chars": 40, "context": "NUEVA (T-049). Remate opcional de la derrota, a lápiz, en dos líneas. Solo cine, no HUD." }
+  }
+}

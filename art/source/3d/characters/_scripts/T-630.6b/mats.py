@@ -1,0 +1,32 @@
+# T-630.6b: materiales planos por HEX del brief (sin texturas)
+from rlib import mat
+
+def M():
+    d = {}
+    d['rubber'] = mat('#232425', 0.52, 0.0, name='v4_goma')
+    d['rubber_patch'] = mat('#2D2E30', 0.62, 0.0, name='v4_goma_parche')
+    d['rubber_wear'] = mat('#55534E', 0.5, 0.0, name='v4_goma_roce')
+    d['umbrella'] = mat('#3A3D3A', 0.7, 0.0, name='v4_tela_paraguas')
+    d['wool'] = mat('#3F454B', 0.95, 0.0, name='v4_lana_rodete')
+    d['canvas'] = mat('#5A5344', 0.8, 0.0, name='v4_lona')
+    d['leather'] = mat('#3D3029', 0.55, 0.0, name='v4_cuero')
+    d['steel'] = mat('#6E7072', 0.45, 0.75, name='v4_acero')
+    d['steel_bright'] = mat('#8C8F93', 0.3, 0.8, name='v4_acero_roce')
+    d['steel_dark'] = mat('#3A3D42', 0.5, 0.75, name='v4_acero_oscuro')
+    d['brass'] = mat('#6F5E3C', 0.55, 0.7, name='v4_laton_sucio')
+    d['brass_wear'] = mat('#9A8048', 0.3, 0.8, name='v4_laton_roce')
+    d['linen'] = mat('#8A7F6C', 0.9, 0.0, name='v4_lino')
+    d['glass_black'] = mat('#1F2022', 0.15, 0.0, name='v4_vidrio_negro')
+    d['felt'] = mat('#4A4640', 1.0, 0.0, name='v4_fieltro')
+    d['lime'] = mat('#A8A498', 0.9, 0.0, name='v4_cal')
+    d['soot'] = mat('#1F2022', 0.95, 0.0, name='v4_hollin')
+    d['wood'] = mat('#5C5043', 0.8, 0.0, name='v4_madera')
+    d['membrane'] = mat('#8F877A', 0.7, 0.0, name='v4_membrana')
+    d['copper'] = mat('#7A5B44', 0.45, 0.7, name='v4_cobre')
+    d['carbide'] = mat('#777570', 0.9, 0.0, name='v4_carburo')
+    d['glass_clear'] = mat('#B8C4C8', 0.1, 0.0, name='v4_vidrio_fusible')
+    d['mud_wet'] = mat('#3B3029', 0.38, 0.0, name='v4_barro_humedo')
+    d['mud_dry'] = mat('#7A6A58', 0.9, 0.0, name='v4_barro_seco')
+    d['flame'] = mat('#FFC68A', 0.5, 0.0, emit=('#FFC68A', 40.0), name='v4_llama')
+    d['filament'] = mat('#FFBE86', 0.5, 0.0, emit=('#FFBE86', 30.0), name='v4_filamento')
+    return d

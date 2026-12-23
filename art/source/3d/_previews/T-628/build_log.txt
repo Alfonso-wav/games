@@ -1,0 +1,7 @@
+parches aplicados y T-625.4 cargado 0.4 s
+estudio listo 1.1 s
+dormitorio listo 1.6 s
+recibidor listo 2.0 s
+torre lista 2.0 s
+pasillo listo 2.1 s
+GUARDADO .\art\source\3d\rooms\steampunk\house_interior.blend mallas 199 tris 138034 luces ['bedroom_bulb_light', 'study_bulb_light', 'study_gas_lamp_light'] 2.4 s

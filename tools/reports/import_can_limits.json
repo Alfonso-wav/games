@@ -1,0 +1,1 @@
+{"max_tris": 20000, "max_tex_res": 2048, "origin": "base_center", "origin_tol": 0.01, "require_applied": true, "require_maps": ["base_color", "normal", "roughness"], "require_textures": true}

@@ -1,0 +1,42 @@
+{
+  "kind": "generate",
+  "title": "flag_throw_impact",
+  "original_idea": "Punta clavándose en baldosa vieja con crujido de lechada y vibración grave del mástil que muere rápido.",
+  "audio_type": "sfx",
+  "prompt": "Metal spear point stabbing into an old cracked stone floor tile with a grout crunch, then a short damped low metal twang that dies quickly, no music.",
+  "prompt_used": "TrackType: SFX, Metal spear point stabbing into an old cracked stone floor tile with a grout crunch, then a short damped low metal twang that dies quickly, no music, metal spear point driven into an old cracked hydraulic stone floor tile, mast vibrating afterwards, sharp impact and crunch of grout breaking, then a damped low metallic twang of the shaft that dies out quickly, steel on old cement tile, grit and grout crunch, low resonant metal ring, fast decay, close, dry, small stone room, cold, no long reverb.",
+  "sound_fields": {
+    "source": "metal spear point driven into an old cracked hydraulic stone floor tile, mast vibrating afterwards",
+    "action": "sharp impact and crunch of grout breaking, then a damped low metallic twang of the shaft that dies out quickly",
+    "material": "steel on old cement tile, grit and grout crunch, low resonant metal ring, fast decay",
+    "space": "close, dry, small stone room, cold, no long reverb"
+  },
+  "bpm": null,
+  "seconds": 1.0,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 1677491300,
+  "candidate": 2,
+  "file": "flag_throw_impact_v2.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-17T23:23:56",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -2.08,
+  "raw_peak_dbfs": -2.08,
+  "ceiling_gain_db": 0.0,
+  "nombre": "flag_throw_impact",
+  "tarea": "T-392.2",
+  "origen_candidato": "audio/source/_generated/flag_throw_impact_v2.wav",
+  "procesado": {
+    "ganancia_db": 0.58,
+    "objetivo_pico_dbfs": -1.5,
+    "fade_out_ms": 20,
+    "master": "WAV 24 bit 44.1 kHz",
+    "ogg": "libvorbis q6, 44.1 kHz"
+  },
+  "seleccion": "variations 3, elegida v2 (impacto inicial, cola a -79 dB a 1 s)"
+}

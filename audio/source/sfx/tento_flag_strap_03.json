@@ -1,0 +1,31 @@
+{
+  "kind": "generate",
+  "title": "tento_flag_strap",
+  "original_idea": "Roce de tela y correa de cuero al sacar la bandera del carcaj de la espalda (T-429).",
+  "audio_type": "sfx",
+  "prompt": "Close foley of a cloth flag sliding out of a leather quiver strap on a backpack, rough and dry, dark and gritty.",
+  "prompt_used": "TrackType: SFX, Close foley of a cloth flag sliding out of a leather quiver strap on a backpack, rough and dry, dark and gritty, leather shoulder strap and coarse cloth flag fabric, slow pull out of a quiver, cloth rubbing against leather, leather creak at the end, 0.4 seconds, worn leather, rough canvas, dry friction, gritty texture, dry, extremely close microphone, no room reverb, small dim room.",
+  "sound_fields": {
+    "source": "leather shoulder strap and coarse cloth flag fabric",
+    "action": "slow pull out of a quiver, cloth rubbing against leather, leather creak at the end, 0.4 seconds",
+    "material": "worn leather, rough canvas, dry friction, gritty texture",
+    "space": "dry, extremely close microphone, no room reverb, small dim room"
+  },
+  "bpm": null,
+  "seconds": 0.5,
+  "negative_prompt": null,
+  "cfg": 1.0,
+  "steps": 8,
+  "variations": 3,
+  "seed": 640970517,
+  "candidate": 3,
+  "file": "tento_flag_strap_v3.wav",
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-18T09:30:43",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "peak_dbfs": -20.98,
+  "raw_peak_dbfs": -20.98,
+  "ceiling_gain_db": 0.0
+}

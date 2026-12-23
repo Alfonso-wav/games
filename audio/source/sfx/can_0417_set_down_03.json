@@ -1,0 +1,10 @@
+{
+  "title": "can_0417_set_down_03",
+  "task": "T-440",
+  "prompt_used": "TrackType: SFX, close-up foley, dark small room, dry (ver can_0417_*_raw_*.wav.json en _generated)",
+  "seed": 226759424,
+  "raw_source": "audio/source/_generated/can_0417_set_down_raw_v1.wav",
+  "post": "cut 0-0.35 s; fade in 3 ms, fade out 30 ms; gain to peak -1.5 dBFS (WAV); OGG libvorbis q6 44.1 kHz",
+  "seed_status": "seed de generacion, no re-verificada por contenido",
+  "listening": "sin escucha: elegido por medicion (silencedetect -45 dB, volumedetect por franjas)"
+}

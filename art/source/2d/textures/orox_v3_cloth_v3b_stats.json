@@ -1,0 +1,88 @@
+{
+  "albedo_build": {
+    "desat_gain": 0.6,
+    "exposure_k": 0.59701,
+    "spread_gain": 1.0,
+    "src_sat_median": 0.1333
+  },
+  "albedo_sRGB_B_p5_p50_p95": [
+    26.0,
+    30.0,
+    34.0
+  ],
+  "albedo_sRGB_G_p5_p50_p95": [
+    24.0,
+    28.0,
+    32.0
+  ],
+  "albedo_sRGB_R_p5_p50_p95": [
+    23.0,
+    27.0,
+    32.0
+  ],
+  "albedo_sRGB_luma_p5_p50_p95": [
+    23.9318,
+    27.9318,
+    32.1444
+  ],
+  "albedo_sRGB_max": 42,
+  "albedo_sRGB_mean_RGB": [
+    27.372,
+    27.925,
+    30.071
+  ],
+  "albedo_saturation_p50_pct": 9.38,
+  "author": "Paco (artista-3d)",
+  "normal_identical_to_orig": true,
+  "orig_albedo_sRGB_R_p5_p50_p95": [
+    32.0,
+    37.0,
+    42.0
+  ],
+  "orig_albedo_sRGB_luma_p5_p50_p95": [
+    33.0762,
+    38.0762,
+    43.1484
+  ],
+  "orig_rough_p5_p50_p95": [
+    0.8078,
+    0.8392,
+    0.8588
+  ],
+  "params": {
+    "albedo_p50_target": 28.0,
+    "albedo_p95_max": 34.0,
+    "rough_p50_target": 0.9,
+    "rough_p5_min": 0.855,
+    "rough_p95_max": 0.945,
+    "sat_target": 0.08
+  },
+  "reentry_identical_in_memory": true,
+  "rough_build": {
+    "gain": 1.4344,
+    "src_p5_p50_p95": [
+      0.8078,
+      0.8392,
+      0.8588
+    ]
+  },
+  "rough_min_max": [
+    0.8588,
+    0.949
+  ],
+  "rough_p5_p50_p95": [
+    0.8588,
+    0.902,
+    0.9294
+  ],
+  "sha256": {
+    "orox_v3_cloth_albedo.png": "01fda57143b1b207ed776920273af3d5d86da8a1c813e2343e72047c3439b5a1",
+    "orox_v3_cloth_normal.png": "a18155f55cf88386eebcd2166096c938e2294b312b099fa121b9f700ffc7da32",
+    "orox_v3_cloth_rough.png": "f5c417ee0923cb5ad829d52089bdcc19e6bb0151df115be61e504d677ee2ff8f"
+  },
+  "size_px": [
+    1024,
+    1024
+  ],
+  "task": "T-243"
+}

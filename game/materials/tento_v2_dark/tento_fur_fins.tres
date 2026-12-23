@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/characters/dy_fur_fin.gdshader" id="1_fin"]
+
+[resource]
+resource_name = "tento_fur_fins"
+shader = ExtResource("1_fin")
+shader_parameter/fin_normal_zup = false

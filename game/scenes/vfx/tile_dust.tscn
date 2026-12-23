@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/vfx/tile_dust.gd" id="1_dust"]
+[ext_resource type="Shader" path="res://assets/shaders/vfx_soft.gdshader" id="2_soft"]
+[ext_resource type="Shader" path="res://assets/shaders/vfx_flash_ring.gdshader" id="3_fx"]
+
+[sub_resource type="ShaderMaterial" id="Mat_dust"]
+shader = ExtResource("2_soft")
+shader_parameter/shade = 0.0
+
+[sub_resource type="ShaderMaterial" id="Mat_flash"]
+render_priority = 2
+shader = ExtResource("3_fx")
+
+[sub_resource type="BoxMesh" id="Mesh_mote"]
+size = Vector3(1, 0.3, 1)
+
+[sub_resource type="QuadMesh" id="Mesh_flash"]
+size = Vector2(1, 1)
+
+[sub_resource type="MultiMesh" id="MM_dust"]
+transform_format = 1
+use_colors = true
+mesh = SubResource("Mesh_mote")
+
+[sub_resource type="MultiMesh" id="MM_flash"]
+transform_format = 1
+use_custom_data = true
+mesh = SubResource("Mesh_flash")
+
+[node name="TileDust" type="Node3D"]
+script = ExtResource("1_dust")
+
+[node name="Dust" type="MultiMeshInstance3D" parent="."]
+material_override = SubResource("Mat_dust")
+cast_shadow = 0
+multimesh = SubResource("MM_dust")
+
+[node name="RodFlash" type="MultiMeshInstance3D" parent="."]
+material_override = SubResource("Mat_flash")
+cast_shadow = 0
+multimesh = SubResource("MM_flash")

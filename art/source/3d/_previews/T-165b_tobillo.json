@@ -1,0 +1,83 @@
+{
+  "sheet": "art/source/3d/_previews/T-165b_tobillo.png",
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "panel_w": 360,
+    "panel_h": 360
+  },
+  "panels": [
+    {
+      "label": "walk_00",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/walk_00.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.48,
+      "L_p90": 64.56
+    },
+    {
+      "label": "walk_04",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/walk_04.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.86,
+      "L_p90": 64.56
+    },
+    {
+      "label": "walk_08",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/walk_08.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.86,
+      "L_p90": 64.56
+    },
+    {
+      "label": "walk_12",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/walk_12.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.86,
+      "L_p90": 64.56
+    },
+    {
+      "label": "run_00",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/run_00.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.45,
+      "L_p90": 64.56
+    },
+    {
+      "label": "run_03",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/run_03.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 59.71,
+      "L_p90": 64.56
+    },
+    {
+      "label": "run_06",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/run_06.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 60.86,
+      "L_p90": 64.56
+    },
+    {
+      "label": "run_09",
+      "source": "C:/Users/usuario/AppData/Local/Temp/claude/02bff579acb121c5/d84d66e2-0803-406c-93ed-944c159f4bad/scratchpad/shots/run_09.png",
+      "width": 360,
+      "height": 360,
+      "L_median": 64.29,
+      "L_p10": 59.74,
+      "L_p90": 64.56
+    }
+  ]
+}

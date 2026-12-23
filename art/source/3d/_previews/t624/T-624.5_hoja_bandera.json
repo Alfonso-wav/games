@@ -1,0 +1,119 @@
+{
+  "sheet": "art/source/3d/_previews/t624/T-624.5_hoja_bandera.png",
+  "grid": {
+    "cols": 4,
+    "rows": 3,
+    "panel_w": 380,
+    "panel_h": 380
+  },
+  "panels": [
+    {
+      "label": "ANTES f0",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/rest_walk_limp_000_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.51,
+      "L_p90": 24.14
+    },
+    {
+      "label": "ANTES f5",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/rest_walk_limp_005_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.7,
+      "L_p90": 24.14
+    },
+    {
+      "label": "ANTES f10",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/rest_walk_limp_010_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.66,
+      "L_p90": 24.14
+    },
+    {
+      "label": "ANTES f15",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/rest_walk_limp_015_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.43,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES f0",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_000_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.51,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES f5",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_005_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.7,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES f10",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_010_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.66,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES f15",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_015_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.44,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES slow f8",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_slow_008_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.7,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES slow f22",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_slow_022_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.41,
+      "L_p90": 24.14
+    },
+    {
+      "label": "DESPUES lateral f10",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_walk_limp_010_side.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 15.13,
+      "L_p90": 25.44
+    },
+    {
+      "label": "DESPUES idle f54",
+      "source": "C:/Users/usuario/AppData/Local/Temp/t6245/sec_idle_limp_054_back.png",
+      "width": 520,
+      "height": 520,
+      "L_median": 23.73,
+      "L_p10": 1.65,
+      "L_p90": 24.14
+    }
+  ]
+}

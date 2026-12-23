@@ -1,0 +1,8 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797372889
+attach_module.gd::GDScript::3754106073637650449::1797372921::0::1::::AttachModule<>RefCounted<><>0<>0<><>::
+test.gd::GDScript::8664795106468967409::1797373780::0::1::::<>SceneTree<><>0<>0<><>::
+::res://glb/::1797372890
+module_test.glb::PackedScene::1722319703193282094::1797373789::1797372889::1::::<><><>0<>0<>90da4d73ff257bbc82ae33d111dc69d5<>res://.godot/imported/module_test.glb-bef8959f008b36aeb980e32e86288133.scn::
+orox_sockets_A.glb::PackedScene::2815521701591549303::1797373789::1797373792::1::::<><><>0<>0<>0b90bb2ecd64ca2fc385cb3816c59a1b<>res://.godot/imported/orox_sockets_A.glb-3050aa165ecc50399de2843251721378.scn::
+orox_sockets_B.glb::PackedScene::3911624414071482629::1797373789::1797373793::1::::<><><>0<>0<>0f021befd03c781472f86b682e9c1772<>res://.godot/imported/orox_sockets_B.glb-1aebc4d4ef7a0c5c53c8f7d1988736f6.scn::

@@ -1,0 +1,6 @@
+clothes_b T 2048 ppm 24.9 area 4485
+  media albedo trousers [93.0, 85.0, 74.0] 1535480 px
+  media albedo boots [45.0, 36.0, 31.0] 782922 px
+  media albedo soles [54.0, 47.0, 42.0] 701254 px
+  media albedo lacing [126.0, 116.0, 99.0] 258556 px
+clothes_b {'T': 2048, 'ppm': 24.863876342773438, 'area_mm2': 4484.64599609375, 'metal_area_mm2': 0, 'albedo_min': 30.0, 'albedo_max': 230.08970642089844, 'sat_p99': 0.33333340287208557, 'sat_max': 0.340194970369339}

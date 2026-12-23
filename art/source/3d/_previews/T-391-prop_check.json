@@ -1,0 +1,195 @@
+{
+ "blend": ".\\art\\source\\3d\\props\\can_0417.blend",
+ "objects": [
+  {
+   "name": "can_0417_body",
+   "tris": 820,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "can_0417_handle",
+   "tris": 120,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "name": "can_0417_lid",
+   "tris": 144,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "applied": true
+  }
+ ],
+ "object_count": 3,
+ "dims_m": {
+  "x": 0.0784,
+  "y": 0.0826,
+  "z": 0.1758
+ },
+ "tris": 1084,
+ "origin": {
+  "bbox_min": [
+   -0.0392,
+   -0.0434,
+   0.0
+  ],
+  "bbox_max": [
+   0.0392,
+   0.0392,
+   0.1758
+  ],
+  "offset_from_base_center": [
+   0.0,
+   0.0021,
+   0.0
+  ],
+  "offset_from_base_corner": [
+   0.0392,
+   0.0434,
+   0.0
+  ],
+  "offset_from_center": [
+   0.0,
+   0.0021,
+   -0.0879
+  ]
+ },
+ "unapplied": [],
+ "materials": [
+  {
+   "name": "ms_can_0417",
+   "principled": true,
+   "base_color": {
+    "linked": true,
+    "image": "can_0417_albedo.png"
+   },
+   "normal": {
+    "linked": true,
+    "image": "can_0417_normal.png"
+   },
+   "roughness": {
+    "linked": true,
+    "image": "can_0417_rough.png"
+   }
+  }
+ ],
+ "textures": {
+  "can_0417_albedo.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "colorspace": "sRGB",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\..\\..\\game\\assets\\textures\\can_0417_albedo.png"
+  },
+  "can_0417_normal.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\..\\..\\game\\assets\\textures\\can_0417_normal.png"
+  },
+  "can_0417_rough.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "path": ".\\art\\source\\3d\\props\\..\\..\\..\\..\\game\\assets\\textures\\can_0417_rough.png"
+  }
+ },
+ "limits": {
+  "dims_min": [
+   0.074,
+   0.074,
+   0.16
+  ],
+  "dims_max": [
+   0.09,
+   0.1,
+   0.195
+  ],
+  "max_tris": 1200,
+  "max_tex_res": 1024,
+  "origin": "base_center",
+  "origin_tol": 0.01,
+  "name_prefixes": [
+   "can_0417",
+   "ms_can_0417"
+  ],
+  "require_applied": true,
+  "require_maps": [
+   "base_color",
+   "normal",
+   "roughness"
+  ],
+  "max_materials": 1
+ },
+ "criterios": {
+  "dims": {
+   "pass": true,
+   "detail": "medido [0.0784, 0.0826, 0.1758], min [0.074, 0.074, 0.16], max [0.09, 0.1, 0.195]"
+  },
+  "tris": {
+   "pass": true,
+   "detail": "1084 de max 1200"
+  },
+  "tex_res": {
+   "pass": true,
+   "detail": "lado mayor 1024 de max 1024 (3 texturas)"
+  },
+  "origin": {
+   "pass": true,
+   "detail": "origen respecto a base_center = [0.0, 0.0021, 0.0] (tol 0.01)"
+  },
+  "prefixes": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "applied": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "principled": {
+   "pass": true,
+   "detail": "1 materiales, Principled: ['ms_can_0417']"
+  },
+  "maps": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "materials_count": {
+   "pass": true,
+   "detail": "1 de max 1"
+  }
+ },
+ "pass": true
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "generate",
+  "title": "orox_eye_hum_01",
+  "original_idea": "Zumbido de neón para los ojos esféricos del Orox v3: hum de tubo o balasto, bucle sutil, eléctrico, frío y lúgubre.",
+  "audio_type": "sfx",
+  "prompt": "",
+  "prompt_used": "TrackType: SFX, fluorescent tube ballast and a cold neon tube, electrical hum of a lamp in a dark room, continuous steady low electrical hum with a slow, faint tonal flicker that drifts in and out, no attack, no silence, seamless drone, cold, bright, electric buzz with tonal hum around 100 and 120 hertz, thin high harmonics, dark and eerie, not playful, tiny dark enclosure, extreme close-up, dry, no reverb, no room echo.",
+  "sound_fields": {
+    "source": "fluorescent tube ballast and a cold neon tube, electrical hum of a lamp in a dark room",
+    "action": "continuous steady low electrical hum with a slow, faint tonal flicker that drifts in and out, no attack, no silence, seamless drone",
+    "material": "cold, bright, electric buzz with tonal hum around 100 and 120 hertz, thin high harmonics, dark and eerie, not playful",
+    "space": "tiny dark enclosure, extreme close-up, dry, no reverb, no room echo"
+  },
+  "bpm": null,
+  "seconds": 8,
+  "negative_prompt": null,
+  "cfg": 1,
+  "steps": 8,
+  "variations": 1,
+  "seed": 2171,
+  "seed_status": "CONFIRMADA (T-250, regresión por ventanas con numpy, L-242): prompt_used idéntico al de audio/source/_generated/orox_eye_hum_raw_01.wav.json (seed 2171); el WAV de 8 s es el raw de 10 s en 0,5–8,0 s al mismo índice de muestra (desfase 0), con ganancia constante y residuo 0,00000 % (master _orig no rotado: ganancia 1,5311). La cabeza 0–0,5 s es el crossfade de cola (mezcla de raw 0–0,5 s y raw 8,0–8,5 s).",
+  "generation": "confirmada (T-250): recorte de 8 s de audio/source/_generated/orox_eye_hum_raw_01.wav (generado 2026-12-16T22:40:34, sa3-torch, medium + same-l)",
+  "raw_source": "audio/source/_generated/orox_eye_hum_raw_01.wav",
+  "raw_seconds": 10,
+  "sample_rate": 44100,
+  "bit_depth": 24,
+  "created": "2026-12-16T22:40:34",
+  "backend": "sa3-torch",
+  "model": "medium + same-l",
+  "post": {
+    "task": "T-232",
+    "loop_rotation_sample": 153211,
+    "ogg_quality": 8
+  },
+  "post_notes": "Master rotado: el WAV actual es el original rotado a la muestra 153211 (cruce por cero de baja energía). El original sin rotar está en audio/source/sfx/_orig/orox_eye_hum_01_orig_master.wav (md5 c5822e0a3f93e209cada159cd66e4b9f). ogg_quality 8 según el registro de T-232 (escala de oggenc, no la de process_audio 0.1–1.0).",
+  "seed_check": {
+    "task": "T-250",
+    "supersedes": "T-241 (método con stdlib, sin numpy)",
+    "method": "regresión por ventanas de 0,5 s con numpy: para cada ventana del WAV final, búsqueda de desfase libre sobre el raw (sin suponer el mismo índice), ajuste de ganancia por mínimos cuadrados, correlación y residuo; cabeza ajustada con dos regresores (raw 0–0,5 s y raw 8,0–8,5 s)",
+    "result": "coincide",
+    "umbral": "corr >= 0,999 y residuo < 1 % en las ventanas fuera de la cabeza",
+    "medido": {
+      "desfase_muestras": 0,
+      "ventanas_fuera_de_cabeza": "15 de 15 con corr 1,00000 y residuo 0,00000 %",
+      "ganancia": "master _orig no rotado: ganancia 1,5311",
+      "control_cruzado": "corr 0,00 al cruzar raw_01 y raw_02 con el final del otro",
+      "nota_rotacion": "el master actual es exactamente np.roll(master_orig, -153211): diferencia máxima 0,0 (T-232)"
+    }
+  },
+  "post_t266": {
+    "task": "T-266",
+    "gain_db": 3.5,
+    "source_wav": "audio/source/sfx/orox_eye_hum_01.wav",
+    "ogg": "game/assets/audio/sfx/orox/orox_eye_hum_01.ogg",
+    "ogg_quality_libvorbis": 8,
+    "target_lufs": -20.5,
+    "measured_lufs": -20.5,
+    "ogg_peak_dbfs": -9.8,
+    "loop_import": "loop=true (ya en orox/orox_eye_hum_01.ogg.import desde T-228)",
+    "seam_ratio_doubled_ogg": "ch0 1.60 / ch1 1.17 (pasa <2)",
+    "note": "Encoder ffmpeg directo (process_audio no tiene ganancia fija; L-170/T-176b). Publicado en sfx/orox/ (ruta que usan game/data y design/data), no en sfx/ plano."
+  }
+}

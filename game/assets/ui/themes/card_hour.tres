@@ -1,0 +1,14 @@
+[gd_resource type="Theme" load_steps=3 format=3]
+
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_hour_title.tres" id="1_t"]
+[ext_resource type="FontVariation" path="res://assets/ui/themes/font_hour_data.tres" id="2_d"]
+
+[resource]
+CardHourTitle/base_type = &"Label"
+CardHourTitle/colors/font_color = Color(0.847, 0.824, 0.769, 1)
+CardHourTitle/font_sizes/font_size = 123
+CardHourTitle/fonts/font = ExtResource("1_t")
+CardHourData/base_type = &"Label"
+CardHourData/colors/font_color = Color(0.490, 1, 0.620, 1)
+CardHourData/font_sizes/font_size = 48
+CardHourData/fonts/font = ExtResource("2_d")

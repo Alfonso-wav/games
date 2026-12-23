@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cckwf87dp44yn"]
+
+[ext_resource type="Script" uid="uid://ccv0b6d1g8g76" path="res://tests/_scratch/ual_stage.gd" id="1_vepxo"]
+
+[node name="UalStage" type="Node3D" unique_id=793445219]
+script = ExtResource("1_vepxo")

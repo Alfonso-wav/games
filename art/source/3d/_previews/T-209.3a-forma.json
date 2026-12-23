@@ -1,0 +1,47 @@
+{
+  "sheet": "art/source/3d/_previews/T-209.3a-forma.png",
+  "grid": {
+    "cols": 4,
+    "rows": 1,
+    "panel_w": 560,
+    "panel_h": 860
+  },
+  "panels": [
+    {
+      "label": "frente",
+      "source": "art/source/3d/_previews/_t2093a_front.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 21.45
+    },
+    {
+      "label": "perfil",
+      "source": "art/source/3d/_previews/_t2093a_side.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 20.43
+    },
+    {
+      "label": "3-4",
+      "source": "art/source/3d/_previews/_t2093a_q34.png",
+      "width": 560,
+      "height": 860,
+      "L_median": 9.82,
+      "L_p10": 9.72,
+      "L_p90": 24.49
+    },
+    {
+      "label": "ojo",
+      "source": "art/source/3d/_previews/_t2093a_eye.png",
+      "width": 560,
+      "height": 560,
+      "L_median": 29.86,
+      "L_p10": 9.72,
+      "L_p90": 43.78
+    }
+  ]
+}

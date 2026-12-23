@@ -1,0 +1,15 @@
+{
+  "title": "orox_chip_click",
+  "tarea": "T-331",
+  "prompt_used": "TrackType: SFX, Close-up dry recording of a small metal and plastic connector snapping into a steel slot, single crisp click with a tiny rebound, cold, precise and gritty, not toy-like.",
+  "seed": 1239273026,
+  "raw_source": "audio/source/_generated/orox_chip_click_v1.wav",
+  "candidates": {"v1": "elegido", "v2": "transitorio limpio, cola nula, sin cuerpo (alternativa)", "v3": "transitorio a 0,35 s y repunte en la cola (descartado)"},
+  "post": "corte 0-1.0 s, fade in 0 ms, fade out 60 ms, normalizado a pico -12 dBFS (-5.61 dB), 44.1 kHz estéreo",
+  "post_notes": "Elegido por medición de envolvente (v1: transitorio en 0,05 s, cola -70 dB a 0,35 s y -100 dB después, sin repuntes; v2 con onset en 0,00 s también válido). Sin escucha.",
+  "ogg": "game/assets/audio/sfx/orox_chip_click.ogg",
+  "ogg_quality_libvorbis": 6,
+  "measured": {"lufs_I_wav": -37.9, "lufs_I_ogg": -38.0, "wav_peak_dbfs": -12.0, "ogg_peak_dbfs": -11.7, "ref_take_lufs_I": -32.3, "ref_fit_lufs_I": -28.2, "ref_take_peak_dbfs": -12.1, "ref_fit_peak_dbfs": -11.8},
+  "loudness_note": "El pico iguala a take y fit. La loudness integrada queda 6-10 LU por debajo por ser un transitorio de ~0,1 s; el gating BS.1770 apenas lo mide. Ajustar al oído en T-332 si suena flojo.",
+  "seed_status": "verificada por generación (seed registrado en raw)"
+}
