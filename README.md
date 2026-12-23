@@ -47,3 +47,7 @@ Es una copia sin historial del repositorio de trabajo. Los `.blend` y `.xcf` ori
 - Óxido de la lata: [Rust Coarse 01](https://polyhaven.com/a/rust_coarse_01) de Poly Haven, CC0.
 - Tipografías con licencia OFL: [detalle](game/assets/ui/fonts/LICENSES.md).
 - `game/addons/godot_ai`: complemento de terceros, con su [licencia](game/addons/godot_ai/LICENSE).
+
+## Licencia
+
+El código (`.gd`, `.gdshader`, `.py` y demás scripts) va con licencia [MIT](LICENSE). El arte, los modelos, las texturas, el sonido, los personajes, los textos y el diseño del juego no: todos los derechos reservados. Lo de terceros conserva su propia licencia.

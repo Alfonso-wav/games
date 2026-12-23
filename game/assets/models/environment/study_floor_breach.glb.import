@@ -3,12 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-path="res://.godot/imported/study_floor_breach.glb-00000000000000000000000000000000.scn"
+uid="uid://cob48b36ykpxa"
+path="res://.godot/imported/study_floor_breach.glb-fe3f241a28a147f5ac805cabcb515598.scn"
 
 [deps]
 
 source_file="res://assets/models/environment/study_floor_breach.glb"
-dest_files=["res://.godot/imported/study_floor_breach.glb-00000000000000000000000000000000.scn"]
+dest_files=["res://.godot/imported/study_floor_breach.glb-fe3f241a28a147f5ac805cabcb515598.scn"]
 
 [params]
 

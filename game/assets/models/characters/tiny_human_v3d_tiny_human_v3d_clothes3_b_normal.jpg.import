@@ -3,8 +3,9 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqj0tlcj576nc"
-path="res://.godot/imported/tiny_human_v3d_tiny_human_v3d_clothes3_b_normal.jpg-8f61aae791531dca1500659727dbf7f7.ctex"
+path.s3tc="res://.godot/imported/tiny_human_v3d_tiny_human_v3d_clothes3_b_normal.jpg-8f61aae791531dca1500659727dbf7f7.s3tc.ctex"
 metadata={
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -14,7 +15,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/characters/tiny_human_v3d_tiny_human_v3d_clothes3_b_normal.jpg"
-dest_files=["res://.godot/imported/tiny_human_v3d_tiny_human_v3d_clothes3_b_normal.jpg-8f61aae791531dca1500659727dbf7f7.ctex"]
+dest_files=["res://.godot/imported/tiny_human_v3d_tiny_human_v3d_clothes3_b_normal.jpg-8f61aae791531dca1500659727dbf7f7.s3tc.ctex"]
 
 [params]
 

@@ -3,8 +3,9 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvr36gk2kn70"
-path="res://.godot/imported/tiny_human_v3d_tiny_human_v3c_button_albedo.jpg-f4acf05084769ded16676e6448d93841.ctex"
+path.s3tc="res://.godot/imported/tiny_human_v3d_tiny_human_v3c_button_albedo.jpg-f4acf05084769ded16676e6448d93841.s3tc.ctex"
 metadata={
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -14,7 +15,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/characters/tiny_human_v3d_tiny_human_v3c_button_albedo.jpg"
-dest_files=["res://.godot/imported/tiny_human_v3d_tiny_human_v3c_button_albedo.jpg-f4acf05084769ded16676e6448d93841.ctex"]
+dest_files=["res://.godot/imported/tiny_human_v3d_tiny_human_v3c_button_albedo.jpg-f4acf05084769ded16676e6448d93841.s3tc.ctex"]
 
 [params]
 
